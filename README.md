@@ -34,4 +34,4 @@ The author list used for this release candidate is recorded in `AUTHOR_LIST.md`.
 
 Repository URL: <https://github.com/SUST-ICPLab/MPPR_LD>
 
-This is a release candidate. An author-approved software license, a version tag, final citation metadata, and institutional confirmation of the data and code release scope are still required before describing this snapshot as a versioned archival release. See `LICENSE_NOTICE.md` and `CITATION_TODO.md`.
+This is a release candidate. No software license is declared in this snapshot. A version tag and final citation metadata can be added as repository-maintenance steps if desired. The data and code release scope remains subject to the official dataset terms and the author-approved manuscript.
