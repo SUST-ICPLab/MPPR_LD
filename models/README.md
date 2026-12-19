@@ -1,5 +1,5 @@
 # Model weights
 
-Trained weights are intentionally excluded from this public-release candidate. The internal final-model package retains private checkpoint files and their SHA256 identities, but they are not copied here.
+The trained model weights for the MPPR-LD release belong in this directory. Upload the author-approved `.pt` checkpoint files here and retain the filenames used by the reproduction scripts.
 
-The source snapshot under `frozen_release/models/README.md` records the frozen model identities and explains the controlled acquisition boundary. The public package can therefore document the model contract and provenance without distributing weights or latent tensors.
+Raw MRI files, patient-level manifests, latent tensors and generated volumes remain excluded. The source snapshot under `frozen_release/models/README.md` records the frozen model identities and provenance.

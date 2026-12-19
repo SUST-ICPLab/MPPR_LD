@@ -20,7 +20,7 @@ The study data are BONBID-HIE data obtained from the official Zenodo record
 
 ## Model and privacy boundary
 
-Trained weights, latent tensors, generated MRI volumes, reference MRI volumes, condition caches, and private debugging records are excluded. The package therefore documents the public computational workflow and aggregate or pseudonymized evidence. It does not provide a self-contained clinical inference environment.
+The trained model weights for this release are placed under `models/`. Latent tensors, generated MRI volumes, reference MRI volumes, condition caches, and private debugging records are excluded. The package therefore provides the public computational workflow, weights and aggregate or pseudonymized evidence without redistributing patient-level imaging data. It does not provide a self-contained clinical inference environment.
 
 ## Scientific boundary
 
