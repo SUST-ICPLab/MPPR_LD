@@ -1,0 +1,109 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_STAGE1_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_samples_within_finite_range": true,
+    "manifold_fraction_at_least_0p90": true,
+    "no_exact_or_near_training_copy": true,
+    "within_condition_diversity_not_collapsed": true,
+    "within_condition_diversity_not_explosive": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "lesion_condition_response_localized": true,
+    "lesion_condition_response_majority": true,
+    "decoded_support_error_calibrated": true,
+    "decoded_support_matches_own_condition_better_than_shifted": true,
+    "test_unused": true,
+    "random_paired_target_mae_forbidden": true
+  },
+  "stage": "step16c_stage1_low16_v1",
+  "checkpoint": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage1_low16_seed20260725/checkpoints/best.pt",
+  "checkpoint_sha256": "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06",
+  "sample_payload": "code/ultra/16c_multiscale_latent_diffusion/samples/step16c_stage1_low16_seed20260725_val_ddim100_g1p5/stage1_validation_samples.pt",
+  "sample_payload_sha256": "87987CF9D5733286377A9B60B86BB8FF80A3E03C44C1A3A556B605668BC8D035",
+  "phase_a_hashes": {
+    "dataset_sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A",
+    "numeric_audit_sha256": "11185059970DBBB1FBE4F056255CE1DC0962B1531A40F6237BDAF8659641A80A",
+    "support_visual_gate_sha256": "0076D9052B9F1B9A984763E8D2B191877FA23FA4ABB2854583530A1072E3975E",
+    "support_montage_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+    "scale_audit_summary_sha256": "BBDA330EA62511554772CE54CD070D14FEF039B0B63F5B6227F3FF9AA731D0CF",
+    "scale_metrics_sha256": "596B58686A81C7CA9C26A76E6B1C0D310C8E452BA0E984740B24EDA2D61F4B53",
+    "scale_montage_sha256": {
+      "sagittal": "4C8C2548F413D527FA1579877AAAACB00F8445F99561491B038E15C5536B2E7D",
+      "coronal": "73A4C9FAAB86CC393CA4C63BC7FDD72B1861F3DAA653EAD26D5919FBD8C99560",
+      "axial": "D5778D0F1F8F01A883376FF5838AAF2681A5D949D97ACFE0B989CEEEB8EE0505"
+    },
+    "scale_visual_gate_sha256": "3E87C82D9D0B96B810BCE76B569AE37F6D04CB830AF074397F4D4C8133CF1A7B",
+    "autoencoder_sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "latent_sha256": "16F07AA7F0543BA5EFC03194CA94AC7FFA21A4E776423F5FA7032BFDD2FAFEA1"
+  },
+  "implementation_hashes": {
+    "stage1_common_sha256": "70F8531ECCF5F5A17840DE13DB6CC00835F5B5D58F3A7A7A775168794C258B71",
+    "sample_stage1_low16_sha256": "EA518B4B39C3B949A6D2531CAFB5AE283246C166E9389B031BA7F349EB055660",
+    "audit_stage1_low16_sha256": "8759C1188AB8DC4C98B6F7207FC64C2CE0BD27CC5C5188583555E7A90DF24151"
+  },
+  "split": "validation_only",
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "samples_per_subject": 4,
+  "sample_seeds": [
+    20260731,
+    20260732,
+    20260733,
+    20260734
+  ],
+  "test_used": false,
+  "random_generated_to_real_paired_mae_computed": false,
+  "manifold": {
+    "validation_nn_train_median": 0.46544766426086426,
+    "validation_nn_train_max": 0.6095982789993286,
+    "generated_nn_train_median": 0.44784781336784363,
+    "generated_nn_train_max": 0.5673586130142212,
+    "generated_fraction_within_1p5x_validation_max": 1.0,
+    "registered_limit": 0.9143974184989929,
+    "minimum_distance": 0.38531315326690674,
+    "memorization_floor": 0.009308953285217286
+  },
+  "diversity": {
+    "train_pairwise_median": 0.7089875340461731,
+    "within_condition_generated_median": 0.17169934511184692,
+    "registered_lower": 0.03544937670230865,
+    "registered_upper": 1.4105782806873322,
+    "generated_channel_mean": [
+      0.0039096795953810215,
+      -0.01848696544766426
+    ],
+    "generated_channel_std": [
+      1.005867600440979,
+      0.9731423854827881
+    ]
+  },
+  "condition_response": {
+    "lesion_to_nonlesion_ratio_median": 2.2263710498809814,
+    "fraction_ratio_gt_1": 0.8999999761581421
+  },
+  "decoded_support": {
+    "true_low_support_mae_max": 0.3989558219909668,
+    "generated_support_mae_median": 0.3312191963195801,
+    "generated_support_soft_dice_median": 0.5733366012573242,
+    "shifted_support_mae_mean": 0.3336641192436218,
+    "registered_support_mae_limit": 0.5984337329864502
+  },
+  "montage_sha256": {
+    "sagittal": "38A0C9B52118342D9F87FC486F965FCC092D12FC94DC4E2277FD4B61516C3EE3",
+    "coronal": "BF57FCE39E2E1719BC80ADF3C43346039E8F16EA515E2CA66B00529F4A7A01CC",
+    "axial": "731B46B75B8AF43117CAA898C727C783DD22CD3D517519A2E8FDCC7B580396E1"
+  },
+  "next_gate": "Human review must confirm global brain shape and reject artifacts before recording PASS."
+}

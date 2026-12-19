@@ -1,0 +1,7 @@
+{
+  "status": "PASS_NUMERIC_REQUIRES_VISUAL_REVIEW",
+  "samples": 224,
+  "errors": [],
+  "paired_metrics_authorized": false,
+  "note": "This audit does not prove realism and does not use random-generation paired MAE/PSNR/SSIM."
+}

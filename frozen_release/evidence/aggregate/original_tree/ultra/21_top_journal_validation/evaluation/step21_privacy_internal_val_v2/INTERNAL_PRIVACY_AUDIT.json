@@ -1,0 +1,62 @@
+{
+  "status": "PASS_INTERNAL_SCREEN_REQUIRES_PRIVACY_INTERPRETATION",
+  "real_manifest_sha256": "5262C52D2039F88784909D38E23BB48116222DBE370C6B40EEDAC4C19889D11B",
+  "learned_features_sha256": "AF4713C71A7602D6234709542AF484EA9E62D1A112502DDE2576A2137FE67980",
+  "exact_image_hash_matches": 0,
+  "feature_spaces": [
+    {
+      "feature_space": "pooled_voxel_proxy",
+      "n_synthetic": 112,
+      "n_train": 56,
+      "n_val": 10,
+      "source_distance_median": 20.2367469480929,
+      "nearest_non_source_train_distance_median": 21.43008329311789,
+      "nearest_val_distance_median": 24.2213523003175,
+      "source_to_other_distance_ratio_median": 0.9710711237246105,
+      "source_is_nearest_train_fraction": 0.5267857142857143,
+      "matched_train_subset_size": 10,
+      "matched_non_source_train_nearest_median_ci95": [
+        24.286780247415404,
+        25.606231944626625
+      ],
+      "validation_nearest_median_ci95": [
+        24.2213523003175,
+        24.2213523003175
+      ],
+      "matched_distance_attack_auc_median": 0.5195711096938775,
+      "matched_distance_attack_auc_ci95": [
+        0.4911491549744898,
+        0.5503846460459183
+      ]
+    },
+    {
+      "feature_space": "frozen_medical_ae",
+      "n_synthetic": 112,
+      "n_train": 56,
+      "n_val": 10,
+      "source_distance_median": 4.4855257221740725,
+      "nearest_non_source_train_distance_median": 7.37338918315819,
+      "nearest_val_distance_median": 9.799924291543318,
+      "source_to_other_distance_ratio_median": 0.655093844438768,
+      "source_is_nearest_train_fraction": 0.8571428571428571,
+      "matched_train_subset_size": 10,
+      "matched_non_source_train_nearest_median_ci95": [
+        9.061031691468376,
+        10.079456571537948
+      ],
+      "validation_nearest_median_ci95": [
+        9.799924291543318,
+        9.799924291543318
+      ],
+      "matched_distance_attack_auc_median": 0.5011957908163265,
+      "matched_distance_attack_auc_ci95": [
+        0.46938775510204084,
+        0.5311862244897958
+      ]
+    }
+  ],
+  "subsample_repeats": 2000,
+  "test_accessed": false,
+  "external_data_used": false,
+  "claim_boundary": "This is an internal memorization screen, not a formal membership-inference benchmark or differential-privacy guarantee. Generated samples exist only for train sources, so heldout-conditioned attack calibration is unavailable. Train subsets exclude the known source and are size-matched to validation."
+}

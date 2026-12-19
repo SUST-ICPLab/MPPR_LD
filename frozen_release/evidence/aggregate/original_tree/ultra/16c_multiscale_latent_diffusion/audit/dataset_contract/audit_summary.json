@@ -1,0 +1,77 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_VISUAL_REVIEW",
+  "flags": [],
+  "dataset": "code/ultra/16c_multiscale_latent_diffusion/dataset/step16c_multiscale_latents.pt",
+  "dataset_sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A",
+  "conditions_only": "code/ultra/16c_multiscale_latent_diffusion/dataset/step16c_conditions_only.pt",
+  "conditions_only_sha256": "FE4830428AE5BBE245C8D2FEAC420E2CF1E0A21900394AD4FCB0C3E353418343",
+  "schema_version": "step16c_multiscale_v1",
+  "split_counts": {
+    "train": 56,
+    "val": 10
+  },
+  "test_used_for_training": false,
+  "test_physically_excluded_from_payload_and_report": true,
+  "observed_source_hashes": {
+    "latent_sha256": "16F07AA7F0543BA5EFC03194CA94AC7FFA21A4E776423F5FA7032BFDD2FAFEA1",
+    "autoencoder_sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "canonical_split_sha256": "1DA3AA2E19692307C6CAE930BEF43C16DD63FA09C5889119454B56A5E4933582"
+  },
+  "source_file_manifest_sha256": "60A859E2ECF617886E4AD0BC162F9121ABFB43571EBAE3F1055E20D04336437E",
+  "low_recompute_max_abs": 0.0,
+  "reconstruction_max_abs": 4.76837158203125e-07,
+  "residual_block_mean_max_abs": 3.501772880554199e-07,
+  "condition64_recompute_max_abs": 0.0,
+  "condition16_recompute_max_abs": 0.0,
+  "train_val_support_fraction": {
+    "minimum": 0.18277502059936523,
+    "median": 0.24776721000671387,
+    "maximum": 0.33510398864746094
+  },
+  "condition16_train_channel_std": [
+    0.10062610357999802,
+    0.22083058953285217,
+    0.3981766700744629
+  ],
+  "condition64_train_channel_std": [
+    0.11952134966850281,
+    0.1403535157442093,
+    0.41909629106521606
+  ],
+  "low_train_mean": [
+    -3.798465542104168e-08,
+    -4.7663757385407735e-08
+  ],
+  "low_train_std": [
+    0.8427295088768005,
+    0.7980350852012634
+  ],
+  "residual_train_rms_scale": [
+    0.5383372902870178,
+    0.6026109457015991
+  ],
+  "residual_train_channel_mean": [
+    3.637978807091713e-11,
+    1.8397779133483283e-10
+  ],
+  "oof_fold_counts": {
+    "0": 11,
+    "1": 11,
+    "2": 11,
+    "3": 11,
+    "4": 12
+  },
+  "visual_montage_split": "train_only",
+  "visual_montage_subjects": [
+    "309",
+    "214",
+    "348",
+    "444",
+    "456",
+    "173"
+  ],
+  "visual_montage": "code/ultra/16c_multiscale_latent_diffusion/audit/dataset_contract/anatomical_support_train_only_montage.png",
+  "visual_montage_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+  "visual_review_required_before_scale_audit_or_training": true
+}

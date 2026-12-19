@@ -1,0 +1,40 @@
+{
+  "gate": "step16c_stage1_low16_visual",
+  "status": "PASS",
+  "reviewer": "jackey+Codex",
+  "note": "十例四seed三视图均保留全局脑形和主要低频结构，未见空脑、明显脑外泄漏或巨型团块；latent流形、多样性、条件响应和support数值门禁均通过，low16块状平滑属于预期尺度限制，后续由residual阶段恢复高频细节。",
+  "recorded_utc": "2026-07-23T10:46:10.647157+00:00",
+  "manual_decision": true,
+  "training_seed": 20260724,
+  "checkpoint": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage1_low16_seed20260724/checkpoints/best.pt",
+  "checkpoint_sha256": "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89",
+  "sample_payload": "code/ultra/16c_multiscale_latent_diffusion/samples/step16c_stage1_low16_seed20260724_val_ddim100_g1p5/stage1_validation_samples.pt",
+  "sample_payload_sha256": "005982C87BD3F14352379250B9E41A0790DDCE16F8917FED67A69D4FBF0BEABB",
+  "audit_summary": "code/ultra/16c_multiscale_latent_diffusion/evaluation/step16c_stage1_low16_seed20260724_val_gate/stage1_audit_summary.json",
+  "audit_summary_sha256": "366E354D100DD8090CE7CB0E92A257D77118E37D880BDF6B15CD1B08F10A8075",
+  "audit_status": "NUMERIC_PASS_REQUIRES_STAGE1_VISUAL_REVIEW",
+  "montage_sha256": {
+    "sagittal": "F134C34736D529DBE1C1281FB4EF2C83EBE164D9C987D5136EAB47F5FB3D1B05",
+    "coronal": "EF3F8F032F8631221AA3E70BEAE6B9EAB3B3C0BA7B42265CE115AD86DBB9A60F",
+    "axial": "D31D52E11177C64C1928FF9271767B30FAA5F8E2AE3A2962FAF0B6BC24BDFAC9"
+  },
+  "phase_a_hashes": {
+    "dataset_sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A",
+    "numeric_audit_sha256": "11185059970DBBB1FBE4F056255CE1DC0962B1531A40F6237BDAF8659641A80A",
+    "support_visual_gate_sha256": "0076D9052B9F1B9A984763E8D2B191877FA23FA4ABB2854583530A1072E3975E",
+    "support_montage_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+    "scale_audit_summary_sha256": "BBDA330EA62511554772CE54CD070D14FEF039B0B63F5B6227F3FF9AA731D0CF",
+    "scale_metrics_sha256": "596B58686A81C7CA9C26A76E6B1C0D310C8E452BA0E984740B24EDA2D61F4B53",
+    "scale_montage_sha256": {
+      "sagittal": "4C8C2548F413D527FA1579877AAAACB00F8445F99561491B038E15C5536B2E7D",
+      "coronal": "73A4C9FAAB86CC393CA4C63BC7FDD72B1861F3DAA653EAD26D5919FBD8C99560",
+      "axial": "D5778D0F1F8F01A883376FF5838AAF2681A5D949D97ACFE0B989CEEEB8EE0505"
+    },
+    "scale_visual_gate_sha256": "3E87C82D9D0B96B810BCE76B569AE37F6D04CB830AF074397F4D4C8133CF1A7B",
+    "autoencoder_sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "latent_sha256": "16F07AA7F0543BA5EFC03194CA94AC7FFA21A4E776423F5FA7032BFDD2FAFEA1"
+  },
+  "test_used": false,
+  "interpretation": "PASS establishes Stage 1 generation quality for this training seed only. Two independent PASS seeds are required before cross-fitting; this does not authorize Stage 2 or test access."
+}

@@ -1,0 +1,94 @@
+{
+  "status": "READ_ONLY_DIRECTORY_AND_METADATA_AUDIT",
+  "image_voxels_read": false,
+  "datasets": {
+    "BONBID_HIE": {
+      "n_rows": 82,
+      "columns": [
+        "dataset",
+        "subject_id",
+        "group",
+        "split",
+        "image_path",
+        "mask_path",
+        "image_type",
+        "mask_type",
+        "original_shape",
+        "original_spacing",
+        "status"
+      ],
+      "mask_field_nonempty_counts": {
+        "mask_path": 82,
+        "mask_type": 82
+      },
+      "categories": {
+        "dataset": {
+          "BONBID_HIE": 82
+        },
+        "mask_type": {
+          "lesion": 82
+        }
+      },
+      "metadata_sha256": "F442C1757BA3320555292A5BA1C0C63EF33622C1951EAE58B0307BE68B76E417"
+    },
+    "FeTA": {
+      "n_rows": 80,
+      "columns": [
+        "dataset",
+        "subject_id",
+        "group",
+        "split",
+        "image_path",
+        "mask_path",
+        "image_type",
+        "mask_type",
+        "original_shape",
+        "original_spacing",
+        "status"
+      ],
+      "mask_field_nonempty_counts": {
+        "mask_path": 80,
+        "mask_type": 80
+      },
+      "categories": {
+        "dataset": {
+          "FeTA": 80
+        },
+        "mask_type": {
+          "tissue": 80
+        }
+      },
+      "metadata_sha256": "D49B3E4344E78E30C61A8CD8536D3D156DE79F8B19AD525AA31FA7B9AF92B556"
+    },
+    "dHCP": {
+      "n_rows": 378,
+      "columns": [
+        "dataset",
+        "subject_id",
+        "group",
+        "split",
+        "image_path",
+        "mask_path",
+        "image_type",
+        "mask_type",
+        "original_shape",
+        "original_spacing",
+        "status"
+      ],
+      "mask_field_nonempty_counts": {
+        "mask_path": 378,
+        "mask_type": 378
+      },
+      "categories": {
+        "dataset": {
+          "dHCP": 378
+        },
+        "mask_type": {
+          "tissue": 378
+        }
+      },
+      "metadata_sha256": "B048EBFEDE6A6AD8446A0446A44B1A0658DD4D1E5EB1B57100280B48B5D0A0B0"
+    }
+  },
+  "conclusion": "BONBID_HIE contains images and lesion_masks only. FeTA/dHCP tissue masks belong to different datasets; no matched HIE brain/tissue truth identified in requested data root."
+}

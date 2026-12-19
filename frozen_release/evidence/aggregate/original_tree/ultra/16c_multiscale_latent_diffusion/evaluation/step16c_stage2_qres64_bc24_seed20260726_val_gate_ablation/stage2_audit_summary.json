@@ -1,0 +1,149 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_STAGE2_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_sample_tensors_finite": true,
+    "all_residuals_in_Q_subspace": true,
+    "oracle_low_preserved_exactly": true,
+    "end_to_end_low_preserved_exactly": true,
+    "oracle_manifold_fraction_at_least_0p90": true,
+    "end_to_end_manifold_fraction_at_least_0p90": true,
+    "no_exact_or_near_training_copy": true,
+    "end_to_end_diversity_not_collapsed": true,
+    "end_to_end_diversity_not_explosive": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "lesion_condition_response_localized": true,
+    "lesion_condition_response_majority": true,
+    "oracle_gradient_recovery": true,
+    "end_to_end_gradient_recovery": true,
+    "oracle_support_error_calibrated": true,
+    "end_to_end_support_error_calibrated": true,
+    "end_to_end_support_matches_own_better_than_shifted": true,
+    "official_validation_only": true,
+    "test_unused": true,
+    "random_paired_target_error_forbidden": true
+  },
+  "stage": "step16c_stage2_qres64_v1",
+  "checkpoint": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_seed20260726/checkpoints/best.pt",
+  "checkpoint_sha256": "8DECEEF7E81A955312ACF7C839A86C3A1F2820B04DB878DBB17CC1C3048E0D6E",
+  "sample_payload": "code/ultra/16c_multiscale_latent_diffusion/samples/step16c_stage2_qres64_bc24_seed20260726_val_ddim100_g1p0_ablation/stage2_validation_samples.pt",
+  "sample_payload_sha256": "4F2DB50012998C41D10F0E0DB6DB40E21B567A5BDFCC8ACDF3E01EC3F7971958",
+  "input_hashes": {
+    "phase_a_hashes": {
+      "dataset_sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A",
+      "numeric_audit_sha256": "11185059970DBBB1FBE4F056255CE1DC0962B1531A40F6237BDAF8659641A80A",
+      "support_visual_gate_sha256": "0076D9052B9F1B9A984763E8D2B191877FA23FA4ABB2854583530A1072E3975E",
+      "support_montage_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+      "scale_audit_summary_sha256": "BBDA330EA62511554772CE54CD070D14FEF039B0B63F5B6227F3FF9AA731D0CF",
+      "scale_metrics_sha256": "596B58686A81C7CA9C26A76E6B1C0D310C8E452BA0E984740B24EDA2D61F4B53",
+      "scale_montage_sha256": {
+        "sagittal": "4C8C2548F413D527FA1579877AAAACB00F8445F99561491B038E15C5536B2E7D",
+        "coronal": "73A4C9FAAB86CC393CA4C63BC7FDD72B1861F3DAA653EAD26D5919FBD8C99560",
+        "axial": "D5778D0F1F8F01A883376FF5838AAF2681A5D949D97ACFE0B989CEEEB8EE0505"
+      },
+      "scale_visual_gate_sha256": "3E87C82D9D0B96B810BCE76B569AE37F6D04CB830AF074397F4D4C8133CF1A7B",
+      "autoencoder_sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+      "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+      "latent_sha256": "16F07AA7F0543BA5EFC03194CA94AC7FFA21A4E776423F5FA7032BFDD2FAFEA1"
+    },
+    "promotion_sha256": "CB12D3A7F6180CF981BE09C5BA1FE81D448EEB413FF1E6947BC22669223A009E",
+    "oof_payload_sha256": "82CAB9627E0B8DB03E45D59985B442440500E4ECA23E9BACE5390B13A8A42DE2",
+    "oof_audit_sha256": "054E62DAC9B562F8AAB2BE42707EF36B55B1815680036E45ADE9125EE444217B",
+    "oof_visual_gate_sha256": "D05058D9AFC23184F9BF9B86B794149A79651340247132C9824122882F6A3FAA",
+    "oof_montage_sha256": {
+      "sagittal": "A005CD817269089FBD48DE650F57CABEEAA45E4AD4CDF9D049C23F9B33593C8E",
+      "coronal": "54969BD3A561D960A1EAF0CA619CCD4A2D8A74743BDBE0D6C72D71E3F70A2BBA",
+      "axial": "7C79DF47760FAD2835B1330C0A47BC9E91E67ADE0D9E9A28B069D8CFA7B5F9CB"
+    },
+    "stage1_validation_gate_sha256": [
+      "EB840ED8A1C65CEF144FB5978C6C4CC74B022F82419B11FBC78AF587C1062A21",
+      "196F289AC3650E5B8DD1F3734B16E407A3F093EC946D80D90AB493A32ECFF0AD"
+    ],
+    "stage1_validation_sample_sha256": [
+      "005982C87BD3F14352379250B9E41A0790DDCE16F8917FED67A69D4FBF0BEABB",
+      "87987CF9D5733286377A9B60B86BB8FF80A3E03C44C1A3A556B605668BC8D035"
+    ]
+  },
+  "implementation_hashes": {
+    "stage2_common_sha256": "7CC3B4D29E5C46F7ECFE664DA51F911261729B958D5EA1F6007CA3FA7F7159AF",
+    "train_stage2_residual_sha256": "9120FCFB318DB4D2C15BA20C64871808CF05B8D40A81A9E52732E0B322AF6AB1",
+    "sample_stage2_validation_sha256": "CF20E0B8339E7043DB911BFB9934F7166FB6270C598F8D5B6A4FE02AA12C5BB3",
+    "audit_stage2_validation_sha256": "37C56DECF977924FA48FB33400F7D44F0124D02E1009EAD280A8CB3A954951CE"
+  },
+  "split": "validation_only",
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "oracle_samples_per_subject": 2,
+  "end_to_end_samples_per_subject": 4,
+  "q_contract": {
+    "sampled_residual_D_max_abs": 5.550682544708252e-07,
+    "oracle_parent_low_preservation_max_abs": 1.1920928955078125e-06,
+    "end_to_end_parent_low_preservation_max_abs": 1.430511474609375e-06
+  },
+  "manifold": {
+    "validation_nn_train_median": 1.2574952840805054,
+    "registered_limit": 2.1002501249313354,
+    "memorization_floor": 0.02514990568161011,
+    "oracle_nn_train_median": 1.2496325969696045,
+    "oracle_manifold_fraction": 1.0,
+    "end_to_end_nn_train_median": 1.2396267652511597,
+    "end_to_end_manifold_fraction": 1.0,
+    "minimum_generated_nn_train": 1.1848927736282349
+  },
+  "diversity": {
+    "within_condition_end_to_end_median": 0.889447808265686,
+    "registered_lower": 0.06726378202438354,
+    "registered_upper": 2.2402807474136353,
+    "generated_channel_mean": [
+      -2.3283064712331658e-11,
+      3.696186412494029e-10
+    ],
+    "generated_channel_std": [
+      1.0016626119613647,
+      0.9985880255699158
+    ]
+  },
+  "condition_response": {
+    "ratio_median": 8.246180534362793,
+    "fraction_gt_1": 0.800000011920929,
+    "valid_cases": 10
+  },
+  "gradient_recovery": {
+    "true_full_median": 0.026285702362656593,
+    "true_low_only_median": 0.01481729093939066,
+    "oracle_median": 0.02759634517133236,
+    "end_to_end_median": 0.027258971706032753,
+    "registered_lower": 0.015964132081717253,
+    "registered_upper": 0.044941943138837814
+  },
+  "decoded_support": {
+    "true_low_support_mae_max": 0.4054551124572754,
+    "registered_support_mae_limit": 0.6081826686859131,
+    "oracle_support_mae_median": 0.24048852920532227,
+    "end_to_end_support_mae_median": 0.2599978446960449,
+    "end_to_end_support_soft_dice_median": 0.6227739453315735,
+    "end_to_end_own_mae_mean": 0.25705084204673767,
+    "end_to_end_shifted_mae_mean": 0.32257217168807983
+  },
+  "montage_sha256": {
+    "sagittal": "4CB260E5A9B55DF536C6E767E66BD706BDD48A2063F479247B79D7F4B50666F7",
+    "coronal": "72B2FFEB503ED8D172CA58AF760E20A7109E96285C661DF001D5AFA19D93919A",
+    "axial": "34E5E3CB1BA0C772947A0A40E583F551931BFFC7468DBE73D259CA982AA2CE5E"
+  },
+  "official_validation_used": true,
+  "test_access_authorized": false,
+  "test_used": false,
+  "random_generated_to_real_paired_error_computed": false,
+  "next_gate": "Human must review oracle and end-to-end images in all three views before recording Stage 2 PASS."
+}

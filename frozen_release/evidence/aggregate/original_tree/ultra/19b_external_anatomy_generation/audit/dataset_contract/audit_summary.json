@@ -1,0 +1,77 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_VISUAL_REVIEW",
+  "flags": [],
+  "dataset": "code/ultra/19b_external_anatomy_generation/dataset/step19b_multiscale_latents.pt",
+  "dataset_sha256": "D8F5F7EA1050164728096252E5E894A02D6066EBB979EC2E2070430CD9266DED",
+  "conditions_only": "code/ultra/19b_external_anatomy_generation/dataset/step19b_conditions_only.pt",
+  "conditions_only_sha256": "8862DE234405643F2460AB0909AC3B9AB1B2AE99D94B1D0C85BFBD295800D3DD",
+  "schema_version": "step19b_multiscale_v1",
+  "split_counts": {
+    "train": 56,
+    "val": 10
+  },
+  "test_used_for_training": false,
+  "test_physically_excluded_from_payload_and_report": true,
+  "observed_source_hashes": {
+    "latent_sha256": "B7CD44E5E781B34DB7E07B2E946CAE2DF8698842491785C80CD5B264B92469F2",
+    "autoencoder_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "canonical_split_sha256": "1DA3AA2E19692307C6CAE930BEF43C16DD63FA09C5889119454B56A5E4933582"
+  },
+  "source_file_manifest_sha256": "60A859E2ECF617886E4AD0BC162F9121ABFB43571EBAE3F1055E20D04336437E",
+  "low_recompute_max_abs": 0.0,
+  "reconstruction_max_abs": 2.384185791015625e-07,
+  "residual_block_mean_max_abs": 2.60770320892334e-07,
+  "condition64_recompute_max_abs": 0.0,
+  "condition16_recompute_max_abs": 0.0,
+  "train_val_support_fraction": {
+    "minimum": 0.18277502059936523,
+    "median": 0.24776721000671387,
+    "maximum": 0.33510398864746094
+  },
+  "condition16_train_channel_std": [
+    0.10062610357999802,
+    0.22083058953285217,
+    0.3981766700744629
+  ],
+  "condition64_train_channel_std": [
+    0.11952134966850281,
+    0.1403535157442093,
+    0.41909629106521606
+  ],
+  "low_train_mean": [
+    2.0356051066983127e-08,
+    -7.450580596923828e-08
+  ],
+  "low_train_std": [
+    0.8769873380661011,
+    0.8392040133476257
+  ],
+  "residual_train_rms_scale": [
+    0.48051348328590393,
+    0.5438166856765747
+  ],
+  "residual_train_channel_mean": [
+    2.172393098742731e-10,
+    -1.8501720988606252e-10
+  ],
+  "oof_fold_counts": {
+    "0": 11,
+    "1": 11,
+    "2": 11,
+    "3": 11,
+    "4": 12
+  },
+  "visual_montage_split": "train_only",
+  "visual_montage_subjects": [
+    "309",
+    "214",
+    "348",
+    "444",
+    "456",
+    "173"
+  ],
+  "visual_montage": "code/ultra/19b_external_anatomy_generation/audit/dataset_contract/anatomical_support_train_only_montage.png",
+  "visual_montage_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+  "visual_review_required_before_scale_audit_or_training": true
+}

@@ -1,0 +1,28 @@
+{
+  "gate": "step16c_stage2_one_time_final_test",
+  "status": "PASS",
+  "manual_decision": true,
+  "reviewer": "Jackey+Codex",
+  "note": "已逐病例检查16例test的轴位、冠状位和矢状位。19项冻结数值检查全部通过，未见空脑、断裂、严重脑外泄漏、棋盘格、条纹或系统性结构坍缩。077、125、306、415、449存在局部纹理偏弥散或亮度粗糙的剩余风险，病例306条件响应接近边界但方向正确。随机生成结果不解释为真实病例paired重建，综合判定最终人工门控PASS。",
+  "recorded_utc": "2026-07-25T12:20:02.465492+00:00",
+  "protocol": "code/ultra/16c_multiscale_latent_diffusion/final_test/STAGE2_FINAL_TEST_PROTOCOL.json",
+  "protocol_sha256": "C822A1463A70202059BDADB0147122325BE211DE5D5CE75BA973AF7F9ECD9C06",
+  "audit_summary": "code/ultra/16c_multiscale_latent_diffusion/final_test/evaluation/step16c_stage2_final_test_gate/stage2_final_test_audit_summary.json",
+  "audit_summary_sha256": "C3CA1F533CA29CF9D0BFD40947CB7163EBECF2458CD929D7195FCF72EC6B882F",
+  "numeric_status": "NUMERIC_PASS_REQUIRES_FINAL_VISUAL_REVIEW",
+  "numeric_flags": [],
+  "montage_sha256": {
+    "sagittal": "67044F911E0757001878A38ABEC3B3CFDAA927FD1DC13FCFF6357D60532CED48",
+    "coronal": "7462FC9EE967547E5DAAB9A82F55DB575DC6D14CD0F70C40D0FFD82A1646DB01",
+    "axial": "8A84994B7BCE903C9AF68FD5B3A6E34C4FE91B5B2A45B7281C18AFC3D1F09416"
+  },
+  "test_subject_count": 16,
+  "test_access_authorized": true,
+  "test_used": true,
+  "final_test_complete": true,
+  "final_test_passed": true,
+  "rerun_authorized": false,
+  "test_driven_retuning_authorized": false,
+  "random_generated_to_real_paired_metrics_computed": false,
+  "interpretation": "This is the sole locked Step16C final-test conclusion; PASS requires both the frozen numeric checks and human review."
+}

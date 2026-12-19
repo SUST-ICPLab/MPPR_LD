@@ -1,0 +1,26 @@
+{
+  "status": "REGISTERED_AND_PIPELINE_STARTED_NOT_QUALITY_PASS",
+  "started_utc": "2026-09-22T04:28:12.644519+00:00",
+  "protocol_sha256": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+  "trainable_parameters": 4056,
+  "updates": 192,
+  "epochs": 6,
+  "seed": 20260920,
+  "all_zero_initialization": true,
+  "native_inference_unchanged": true,
+  "residual_input_only_transform": true,
+  "diagnostic_coefficients_used": false,
+  "implementation_hashes": {
+    "repair_conditioned_residual_trial.py": "641E34E54514468FD31533DDA5BB8524FA0809DB9FE68A3AA0F3BAD36D476709",
+    "evaluate_conditioned_residual.py": "1BFF5E3C72EF8CFF204AD21950027A801C58F685854703647F544F72C6454ABA",
+    "check_conditioned_residual_safety.py": "00230A28F1E7FE31015C94EF4A36AA32AA8CC71BA39F4D8C6B19F9E6C2E26942",
+    "verify_conditioned_residual_trial.py": "8D4FC925F50BF7B3A75D10B1BAC4A60E570A3D00610061A67F91AB690BCB2CFE",
+    "conditioned_paired_residual.py": "044B047615735188AA4EADF5749946B8D8C41E7F4C69E51E8AA6DCD91240D680",
+    "verify_conditioned_residual_shadow.py": "CEE57CDDCAF05C228F9E1CBF7F0D7E8A5A9E71ED3F67743167A1EF47C75F8655",
+    "run_conditioned_residual_screen.sh": "4A3E4B63C76D74F2EDB278205110FA1E6D26D47DDE2C2A620C3B4E0A8EFB7C1C"
+  },
+  "metric_logic_exactly_unchanged": true,
+  "second_seed_and_audit": "CLOSED",
+  "formal_model_replaced": false,
+  "goal_achieved": false
+}

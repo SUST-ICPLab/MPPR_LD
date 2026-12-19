@@ -1,0 +1,21 @@
+{
+  "status": "PARAMETER_STUDY_COMPLETE",
+  "completed_utc": "2026-07-28T10:59:51.202444+00:00",
+  "protocol_sha256": "1A00D5D56B6041A49E7DDCFD94D15BCFB01748080CBBB9F72BD12397C3F1E657",
+  "summary": {
+    "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/PARAMETER_STUDY_SUMMARY.json",
+    "bytes": 10976,
+    "sha256": "B53C353112C9616A4A0ED3F4DC25A1BA3CEAC56D2C88074E67746EE1362B0A39"
+  },
+  "sample_metrics": {
+    "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/parameter_sample_metrics.csv",
+    "bytes": 98967,
+    "sha256": "544A26E91367F30500B4EE7588469959CD763EF936A54A4F4BFAB2E2BF95351E"
+  },
+  "candidate_summary": {
+    "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/parameter_candidate_summary.csv",
+    "bytes": 14056,
+    "sha256": "C8FDCEB73D2009B5410D6961B68D242A3150842E70A4C9FBF39FFFE3E1C56BED"
+  },
+  "test_used": false
+}

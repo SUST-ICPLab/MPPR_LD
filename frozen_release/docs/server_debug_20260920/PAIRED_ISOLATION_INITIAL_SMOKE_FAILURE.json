@@ -1,0 +1,6 @@
+{
+  "status": "DUPLICATE_GPU_GRADIENT_EXACTNESS_FAILED_AT_FIRST_STEP",
+  "optimizer_step_calls_completed": 0,
+  "log_sha256": "9A83A922382EFB5C6B0A161071DA9ED7606CC5CB3D60D566B9884B3534969E59",
+  "followup": "Zero-update probe found duplicate baseline backward differences and exact unchanged own-core gradients after private backward. Original failed run retained; new shadow check has narrower explicit claim, no historical replay guarantee."
+}

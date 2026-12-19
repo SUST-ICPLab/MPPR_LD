@@ -1,0 +1,197 @@
+{
+  "schema_version": "step20_generation_parameter_evaluation_v1",
+  "status": "NUMERIC_PASS_REQUIRES_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_latents_finite": true,
+    "q_subspace": true,
+    "low_preservation": true,
+    "lesion_low_manifold": true,
+    "null_low_manifold": true,
+    "low_not_memorized": true,
+    "lesion_residual_manifold": true,
+    "null_residual_manifold": true,
+    "residual_not_memorized": true,
+    "variant_diversity": true,
+    "normalized_channel_means": true,
+    "normalized_channel_stds": true,
+    "condition_response_median": true,
+    "condition_response_majority": true,
+    "lesion_gradient": true,
+    "null_gradient": true,
+    "lesion_support": true,
+    "null_support": true,
+    "lesion_support_specific": true,
+    "null_support_specific": true,
+    "all_224_samples_numeric_pass": true,
+    "all_56_sources_present": true,
+    "test_not_used": true
+  },
+  "protocol": {
+    "path": "code/ultra/20_generation_parameter_evaluation/protocol/STEP20_PARAMETER_STUDY.json",
+    "bytes": 8352,
+    "sha256": "1A00D5D56B6041A49E7DDCFD94D15BCFB01748080CBBB9F72BD12397C3F1E657"
+  },
+  "sampling_config": {
+    "path": "code/ultra/20_generation_parameter_evaluation/outputs/step20_new_synthetic_v1/sampling_config.json",
+    "bytes": 2203,
+    "sha256": "F608A6BE3FA958F64F709FB1841838D7134FAD6D12F30BF610345DCF86B891C3"
+  },
+  "latent_payload": {
+    "path": "code/ultra/20_generation_parameter_evaluation/outputs/step20_new_synthetic_v1/new_synthetic_latents.pt",
+    "bytes": 656021025,
+    "sha256": "9CF64952DADF695348D02BDD1C7D0FA3F903523C27CC286C8CE48CF335B3AE9F"
+  },
+  "dataset_manifest": {
+    "path": "code/ultra/20_generation_parameter_evaluation/outputs/step20_new_synthetic_v1/dataset_manifest.csv",
+    "bytes": 161726,
+    "sha256": "700A442BAC4C068B8FF3BADAF1C9995E5A2D386792E35386EE1DB408C1D01D97"
+  },
+  "counts": {
+    "source_subjects": 56,
+    "lesion_conditioned": 112,
+    "lesion_null": 112,
+    "total": 224
+  },
+  "q_max_abs": 6.854534149169922e-07,
+  "low_preservation_max_abs": 1.430511474609375e-06,
+  "manifold": {
+    "lesion_low_fraction": 1.0,
+    "null_low_fraction": 1.0,
+    "lesion_residual_fraction": 1.0,
+    "null_residual_fraction": 1.0
+  },
+  "diversity": {
+    "lesion_variant_median": 0.7890616953372955,
+    "normalized_channel_mean": [
+      -2.494614063930367e-11,
+      9.354802349426095e-11
+    ],
+    "normalized_channel_std": [
+      0.9774512052536011,
+      0.9853975772857666
+    ]
+  },
+  "condition_response": {
+    "ratio_median": 14.68712604292191,
+    "fraction_gt_1": 0.9821428571428571
+  },
+  "decoded": {
+    "lesion_gradient_median": 0.02710145991295576,
+    "null_gradient_median": 0.027018816210329533,
+    "lesion_support_mae_median": 0.2282412052154541,
+    "null_support_mae_median": 0.22568273544311523,
+    "lesion_support_dice_median": 0.6642200101181603,
+    "null_support_dice_median": 0.6703187115084415
+  },
+  "annotation_semantics": "lesion annotation is the exported conditioning mask, not a model prediction",
+  "montages": [
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_sagittal_page_01.png",
+      "bytes": 460996,
+      "sha256": "F7598695B7AFC272FE2888C8D54A9A4154D78729466F0B73EBCDDE7008D975C5"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_sagittal_page_02.png",
+      "bytes": 428501,
+      "sha256": "D0B892510A504438A8732F48755929EDC065D0D9053B388005FBBEE3A93A0004"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_sagittal_page_03.png",
+      "bytes": 436910,
+      "sha256": "3BEA934E2E0F16199B6C10B6B9C1EC29F4D49016A0FB0F8597680DBE5FCD9253"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_sagittal_page_04.png",
+      "bytes": 389086,
+      "sha256": "71822EBBC9700132DDBE7FF33E4AAC6329897081D0CA68E839D0097DA57015AE"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_sagittal_page_05.png",
+      "bytes": 378643,
+      "sha256": "9B03B74A0D27CDEF0A7DB66E41E5C35DCEDE89581B4085D5955D8EC1A19B550E"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_sagittal_page_06.png",
+      "bytes": 411804,
+      "sha256": "AD5C7F04F7C35D4B0C5438A3DEE25E70821796DF17FD37123691CC4B0DC7B927"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_sagittal_page_07.png",
+      "bytes": 393805,
+      "sha256": "A72A1E8407A83C0A732864E1BBC0BAD284C419B412FDA470C596BD85D93FAAED"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_coronal_page_01.png",
+      "bytes": 440609,
+      "sha256": "E496EFD76F9F72F3542FFAA83AB5CF6B12BCB388AFDFA41B2AB0307649A59D2E"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_coronal_page_02.png",
+      "bytes": 426123,
+      "sha256": "C7584714220F0253FCE2157F58E9667F544396C041A3ABF8D9D352EF35589F72"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_coronal_page_03.png",
+      "bytes": 432790,
+      "sha256": "69A28BD4E86DD99302291EB8F3359259904F93186C91F25FDC804A47D492638D"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_coronal_page_04.png",
+      "bytes": 372656,
+      "sha256": "66D129ECADDA38CE0ED70D5D6A16A6FAE533EADA79C645326700F9CAB805403D"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_coronal_page_05.png",
+      "bytes": 370103,
+      "sha256": "C02707858654BFCA7536019EE317E6F5E6B0B6B6F54F582307F8BB74BBEF3EA5"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_coronal_page_06.png",
+      "bytes": 397551,
+      "sha256": "75A3577255088A4E3C3FA2A0512908E08FABCDC45AEA50C07DF8B924636F63F5"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_coronal_page_07.png",
+      "bytes": 365426,
+      "sha256": "7CFC24321D1178D9E1C340D8FE8707AC7600D8C09C71BA280B9C1C3CB09E6417"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_axial_page_01.png",
+      "bytes": 451578,
+      "sha256": "829D13CC9AADF4973FC1B97991D1074C2ADA434586036B9178D5BD35E6132435"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_axial_page_02.png",
+      "bytes": 446622,
+      "sha256": "73E7FD19C56671C4AE19DE7D6BC82AC9F29C13600E0D0AA09F2C457D152E0CE2"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_axial_page_03.png",
+      "bytes": 452301,
+      "sha256": "7F24F189CEBA2DFCCB5811BD83DC78E2A9DD1C48DCB32EEC63430A9BA2310429"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_axial_page_04.png",
+      "bytes": 395546,
+      "sha256": "2BEA3341CD326DDFF1A0182A965E3C7148203CEAA81CF106BE0DF9741AF17BBA"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_axial_page_05.png",
+      "bytes": 397076,
+      "sha256": "2723CEB58812EFB40C28F700429A31343D142362103EE64F51C46DDE27F53D10"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_axial_page_06.png",
+      "bytes": 441840,
+      "sha256": "ED36ED5A07E29ADDAB2385C51DBB3F37C72A9739283E7D040A35B7CA2B6E049B"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/montages/step20_axial_page_07.png",
+      "bytes": 408681,
+      "sha256": "EF46AE61980D0739933641B9D513115C7F167225507B10D22BCA67ADA6E3D5D3"
+    }
+  ],
+  "visual_review_scope": "Review all 21 pages covering 56 subjects, two variants and both branches in three planes.",
+  "test_used": false
+}

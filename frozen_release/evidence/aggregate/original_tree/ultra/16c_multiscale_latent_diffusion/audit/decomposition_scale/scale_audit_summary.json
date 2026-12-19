@@ -1,0 +1,115 @@
+{
+  "status": "READY_REQUIRES_SCALE16_VISUAL_DECISION",
+  "dataset": "code/ultra/16c_multiscale_latent_diffusion/dataset/step16c_multiscale_latents.pt",
+  "dataset_sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A",
+  "autoencoder_checkpoint": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64/best.pt",
+  "autoencoder_sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+  "autoencoder_implementation": "code/ultra/14c_high_resolution_autoencoder/scripts/train_highres_autoencoder.py",
+  "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+  "latent_sha256": "16F07AA7F0543BA5EFC03194CA94AC7FFA21A4E776423F5FA7032BFDD2FAFEA1",
+  "support_visual_gate_sha256": "0076D9052B9F1B9A984763E8D2B191877FA23FA4ABB2854583530A1072E3975E",
+  "numeric_audit_sha256": "11185059970DBBB1FBE4F056255CE1DC0962B1531A40F6237BDAF8659641A80A",
+  "split_used": "train_only",
+  "subjects": [
+    "144",
+    "370",
+    "323",
+    "303",
+    "456",
+    "305"
+  ],
+  "num_cases": 6,
+  "selection_rule": "train lesion_fraction sum ascending, six rounded linspace positions, subject_id tie-break",
+  "precision": "fp32",
+  "amp_enabled": false,
+  "seed": 20260723,
+  "runtime": {
+    "device": "cuda",
+    "torch_version": "2.7.1+cu118",
+    "cuda_runtime": "11.8",
+    "cudnn_version": 90100,
+    "gpu_name": "NVIDIA GeForce RTX 2080 Ti"
+  },
+  "paired_reference": "frozen_autoencoder_full_mu_reconstruction",
+  "interpretation": "Paired errors are valid here because this is deterministic scale decomposition, not random generation.",
+  "aggregate": {
+    "low16_mae_to_full": {
+      "mean": 0.09707791109879811,
+      "median": 0.0940588004887104,
+      "maximum": 0.11573373526334763
+    },
+    "low16_support_mae_to_full": {
+      "mean": 0.2353971948226293,
+      "median": 0.23465855419635773,
+      "maximum": 0.25910118222236633
+    },
+    "low16_support_boundary_mae_to_full": {
+      "mean": 0.27091733117898303,
+      "median": 0.26502953469753265,
+      "maximum": 0.32063260674476624
+    },
+    "low16_outside_mae_to_full": {
+      "mean": 0.04420470135907332,
+      "median": 0.03513152152299881,
+      "maximum": 0.06983135640621185
+    },
+    "low16_gradient_energy": {
+      "mean": 0.03864308757086595,
+      "median": 0.03919124789535999,
+      "maximum": 0.040325723588466644
+    },
+    "low16_full_gradient_energy": {
+      "mean": 0.08802058671911557,
+      "median": 0.08894940093159676,
+      "maximum": 0.09454680979251862
+    },
+    "low16_gradient_ratio_to_full": {
+      "mean": 0.44152579877211057,
+      "median": 0.4212520174229825,
+      "maximum": 0.5006364759452606
+    },
+    "low32_mae_to_full": {
+      "mean": 0.04964863881468773,
+      "median": 0.049829404801130295,
+      "maximum": 0.05848829820752144
+    },
+    "low32_support_mae_to_full": {
+      "mean": 0.12272936974962552,
+      "median": 0.12216322124004364,
+      "maximum": 0.1327737271785736
+    },
+    "low32_support_boundary_mae_to_full": {
+      "mean": 0.1515957216421763,
+      "median": 0.14479372650384903,
+      "maximum": 0.18472149968147278
+    },
+    "low32_outside_mae_to_full": {
+      "mean": 0.021782906260341406,
+      "median": 0.018253790214657784,
+      "maximum": 0.03391726687550545
+    },
+    "low32_gradient_energy": {
+      "mean": 0.05777751964827379,
+      "median": 0.057833921164274216,
+      "maximum": 0.060212306678295135
+    },
+    "low32_full_gradient_energy": {
+      "mean": 0.08802058671911557,
+      "median": 0.08894940093159676,
+      "maximum": 0.09454680979251862
+    },
+    "low32_gradient_ratio_to_full": {
+      "mean": 0.6586406211093605,
+      "median": 0.6352204777958559,
+      "maximum": 0.7178754005608314
+    }
+  },
+  "next_gate": "Human must confirm low16 preserves global brain shape before any diffusion training.",
+  "montage_sha256": {
+    "sagittal": "4C8C2548F413D527FA1579877AAAACB00F8445F99561491B038E15C5536B2E7D",
+    "coronal": "73A4C9FAAB86CC393CA4C63BC7FDD72B1861F3DAA653EAD26D5919FBD8C99560",
+    "axial": "D5778D0F1F8F01A883376FF5838AAF2681A5D949D97ACFE0B989CEEEB8EE0505"
+  },
+  "metrics": "code/ultra/16c_multiscale_latent_diffusion/audit/decomposition_scale/scale_audit_metrics.csv",
+  "metrics_sha256": "596B58686A81C7CA9C26A76E6B1C0D310C8E452BA0E984740B24EDA2D61F4B53"
+}

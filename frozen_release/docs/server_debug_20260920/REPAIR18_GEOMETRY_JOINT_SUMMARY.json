@@ -1,0 +1,532 @@
+{
+  "status": "DESCRIPTIVE_ALL_REGISTERED_ARMS_NO_SELECTION",
+  "n_sources": 16,
+  "arms": {
+    "B0": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "global_l1": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "photo_objective": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "support_absdelta": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "band_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 0,
+        "asd_and_support_no_worse": 0,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 0,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    },
+    "trial17": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 0.8161158104778654,
+          "min": 0.6553478190393249,
+          "max": 0.8722867846322951
+        },
+        "global_l1": {
+          "median": 0.9326182013279276,
+          "min": 0.8676257428785933,
+          "max": 0.9713265651634224
+        },
+        "photo_objective": {
+          "median": 0.8788945097931796,
+          "min": 0.7808957527173853,
+          "max": 0.922656311313032
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 0.9467327196811531,
+          "min": 0.9015115665521386,
+          "max": 0.9693075046696474
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 0.7410980896899733,
+          "min": 0.5087970631463349,
+          "max": 0.7991496723087669
+        },
+        "support_absdelta": {
+          "median": 0.8984219090252682,
+          "min": 0.5310226786478391,
+          "max": 1.0723789778617174
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 0.9601327776908875,
+          "min": 0.9541882872581482,
+          "max": 0.9807394742965698
+        },
+        "band_diversity_ratio": {
+          "median": 0.8457805514335632,
+          "min": 0.8097662925720215,
+          "max": 0.85268634557724
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 11,
+        "asd_and_support_no_worse": 11,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 11,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    },
+    "trial18": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 0.7840070732173239,
+          "min": 0.6595716268710958,
+          "max": 0.8627192960619133
+        },
+        "global_l1": {
+          "median": 0.9199159901750851,
+          "min": 0.8624314441347035,
+          "max": 0.9663927836073652
+        },
+        "photo_objective": {
+          "median": 0.8584869893214905,
+          "min": 0.785526747079127,
+          "max": 0.9104941371953713
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 0.982202917544057,
+          "min": 0.9694454483971577,
+          "max": 0.9875018818173852
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 0.7602472045905373,
+          "min": 0.5636151332287003,
+          "max": 0.8156626468234908
+        },
+        "support_absdelta": {
+          "median": 0.9474980314511879,
+          "min": 0.692757053469136,
+          "max": 1.1145555544858528
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 0.9920324683189392,
+          "min": 0.9909399151802063,
+          "max": 0.9956351518630981
+        },
+        "band_diversity_ratio": {
+          "median": 0.9684250056743622,
+          "min": 0.9568891525268555,
+          "max": 0.9745727181434631
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 0,
+        "asd_and_support_no_worse": 16,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 0,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    },
+    "inner_intensity17": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 0.7942126297411065,
+          "min": 0.6618351685445987,
+          "max": 0.8644780398764802
+        },
+        "global_l1": {
+          "median": 0.920995189871965,
+          "min": 0.8700069745361275,
+          "max": 0.9666570204302641
+        },
+        "photo_objective": {
+          "median": 0.8670253500180936,
+          "min": 0.7908445371663534,
+          "max": 0.9137461007529956
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 0.9715864440737965,
+          "min": 0.9541933436445195,
+          "max": 0.985003655603087
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 0.7602472045905373,
+          "min": 0.5636151332287003,
+          "max": 0.8156626468234908
+        },
+        "support_absdelta": {
+          "median": 0.8769139046369807,
+          "min": 0.5552295372577786,
+          "max": 0.9840282658297311
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 0.9909366965293884,
+          "min": 0.9887058734893799,
+          "max": 0.9946640729904175
+        },
+        "band_diversity_ratio": {
+          "median": 0.9629213213920593,
+          "min": 0.9472973942756653,
+          "max": 0.9749839901924133
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 14,
+        "asd_and_support_no_worse": 14,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 14,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    },
+    "generated_transport17": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 0.7840070732173239,
+          "min": 0.6595716268710958,
+          "max": 0.8627192960619133
+        },
+        "global_l1": {
+          "median": 0.9199159901750851,
+          "min": 0.8624314441347035,
+          "max": 0.9663927836073652
+        },
+        "photo_objective": {
+          "median": 0.8584869893214905,
+          "min": 0.785526747079127,
+          "max": 0.9104941371953713
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 0.9592410498916404,
+          "min": 0.9188673515681538,
+          "max": 0.9724446679380305
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 0.7602472045905373,
+          "min": 0.5636151332287003,
+          "max": 0.8156626468234908
+        },
+        "support_absdelta": {
+          "median": 0.9948146366904095,
+          "min": 0.7164134006471188,
+          "max": 1.174110194375716
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 0.9680355489253998,
+          "min": 0.9627901315689087,
+          "max": 0.9866751432418823
+        },
+        "band_diversity_ratio": {
+          "median": 0.8735895156860352,
+          "min": 0.8638285398483276,
+          "max": 0.882660984992981
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 0,
+        "asd_and_support_no_worse": 0,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 0,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    },
+    "outer_intensity17": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 0.8081451433206396,
+          "min": 0.6467850796729325,
+          "max": 0.877598193091283
+        },
+        "global_l1": {
+          "median": 0.9284884183346787,
+          "min": 0.8648163033601285,
+          "max": 0.9726058593502519
+        },
+        "photo_objective": {
+          "median": 0.8687549273185444,
+          "min": 0.7770002287861355,
+          "max": 0.9197747212172019
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 0.9805142836651113,
+          "min": 0.966906952455323,
+          "max": 0.9860413228562392
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 0.7399602085124728,
+          "min": 0.5047600621493609,
+          "max": 0.7975340785705958
+        },
+        "support_absdelta": {
+          "median": 0.9435542146817153,
+          "min": 0.6444119905827846,
+          "max": 1.0415927067210065
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 0.9852714240550995,
+          "min": 0.9832447171211243,
+          "max": 0.9906743764877319
+        },
+        "band_diversity_ratio": {
+          "median": 0.9430845081806183,
+          "min": 0.9078938364982605,
+          "max": 0.9568924903869629
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 10,
+        "asd_and_support_no_worse": 10,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 10,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    },
+    "outer_transport17": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 0.7907636861292504,
+          "min": 0.6598675374654507,
+          "max": 0.8587243803090453
+        },
+        "global_l1": {
+          "median": 0.9239682498504447,
+          "min": 0.8637463627916016,
+          "max": 0.9654053642815371
+        },
+        "photo_objective": {
+          "median": 0.865500294474032,
+          "min": 0.7859654554933971,
+          "max": 0.9080290216997131
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 0.9818430306062097,
+          "min": 0.969481707054631,
+          "max": 0.9876652719002967
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 0.760538521338336,
+          "min": 0.5663902291307203,
+          "max": 0.8122952207430373
+        },
+        "support_absdelta": {
+          "median": 0.9271058522218754,
+          "min": 0.6787193594279167,
+          "max": 1.0624139557720633
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 0.9908315241336823,
+          "min": 0.9896281957626343,
+          "max": 0.9950088262557983
+        },
+        "band_diversity_ratio": {
+          "median": 0.9628150165081024,
+          "min": 0.9507027864456177,
+          "max": 0.9731928706169128
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 12,
+        "asd_and_support_no_worse": 12,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 12,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    },
+    "generated_inner17": {
+      "paired_vs_B0": {
+        "boundary_l1": {
+          "median": 0.7942126297411065,
+          "min": 0.6618351685445987,
+          "max": 0.8644780398764802
+        },
+        "global_l1": {
+          "median": 0.920995189871965,
+          "min": 0.8700069745361275,
+          "max": 0.9666570204302641
+        },
+        "photo_objective": {
+          "median": 0.8670253500180936,
+          "min": 0.7908445371663534,
+          "max": 0.9137461007529956
+        }
+      },
+      "generated_vs_B0": {
+        "asd": {
+          "median": 0.9473877269572359,
+          "min": 0.9040049824290969,
+          "max": 0.9694200958164534
+        },
+        "hd95": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        },
+        "outer_l1": {
+          "median": 0.7602472045905373,
+          "min": 0.5636151332287003,
+          "max": 0.8156626468234908
+        },
+        "support_absdelta": {
+          "median": 0.9184271413197331,
+          "min": 0.5992267253499602,
+          "max": 1.04460340229708
+        }
+      },
+      "diversity": {
+        "whole_diversity_ratio": {
+          "median": 0.9673216640949249,
+          "min": 0.9622971415519714,
+          "max": 0.9860115647315979
+        },
+        "band_diversity_ratio": {
+          "median": 0.8717392981052399,
+          "min": 0.8618365526199341,
+          "max": 0.8790737986564636
+        },
+        "interior_diversity_ratio": {
+          "median": 1.0,
+          "min": 1.0,
+          "max": 1.0
+        }
+      },
+      "joint_counts_vs18": {
+        "asd_and_support_strictly_better": 14,
+        "asd_and_support_no_worse": 14,
+        "asd_and_support_strictly_better_with_whole_diversity_in_original_interval": 14,
+        "whole_diversity_below_original_interval": 0,
+        "whole_diversity_above_original_interval": 0
+      }
+    }
+  },
+  "diagnostic_result_sha256": "342D6E3E26E93FE171FCF63894F6056535FB1038210B3652B1299F400523DE86",
+  "independent_audit_sha256": "C54CC41D4D2CAA9F92BC9C3381AB87D116E78D7F2F8410EF4FA6C225BDBB90E1",
+  "implementation_sha256": "A411F37149B7F3D745B74E7CFDCA1671EDB18D2595E46F3BB0B37AA8B77014B2",
+  "optimizer_updates": 0,
+  "image_reads": 0,
+  "limits": "Post-diagnostic record analysis of every pre-registered arm, not a pre-registered decision gate. No candidate selection, training, tune/audit access, anatomical proof or generalization claim."
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "step20_generation_parameter_evaluation_v1",
+  "status": "REGISTERED_BEFORE_PARAMETER_STUDY",
+  "registered_utc": "2026-07-28T05:26:21.525592+00:00",
+  "scientific_role": "post-mainline train-only inference-parameter sensitivity and independent synthetic export",
+  "parent_step16d_protocol": {
+    "path": "code/ultra/16d_formal_synthetic_export/protocol/FORMAL_SYNTHESIS_PROTOCOL.json",
+    "bytes": 8352,
+    "sha256": "92804CDA51226BEFAB293F470102E2E62F58AF636CEDAC90414F0E28815027C4"
+  },
+  "parent_step16d_gate": {
+    "path": "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/FORMAL_SYNTHETIC_GATE.json",
+    "bytes": 5591,
+    "sha256": "F146DC3E7231F37BD492DB39B1C3A62AF68B0C50B41AD3CC8506528311763181"
+  },
+  "step18_mainline_closure": {
+    "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/STEP18_FINAL_CLOSURE.json",
+    "bytes": 4069,
+    "sha256": "7F3C083A688CC451DF182363AAF136B62475F65D5CB8A1BFCF06A8236E934741"
+  },
+  "test_policy": {
+    "locked_step18_test_must_not_be_read": true,
+    "test_driven_retuning_authorized": false,
+    "parameter_screen_sources": "fixed Step16D training conditions only",
+    "claim_boundary": "parameter sensitivity and generation capability; no new downstream benefit claim"
+  },
+  "screen": {
+    "subject_count": 8,
+    "subject_ids": [
+      "309",
+      "263",
+      "348",
+      "439",
+      "174",
+      "438",
+      "456",
+      "305"
+    ],
+    "selection": "deterministic evenly-spaced ranks after sorting 56 train conditions by lesion volume",
+    "stage1_model_variants": [
+      0,
+      1
+    ],
+    "stage1_sample_seeds": [
+      20262001,
+      20262002
+    ],
+    "stage2_sample_seeds": [
+      20262101,
+      20262102
+    ],
+    "paired_noise_between_lesion_and_null": true,
+    "common_random_numbers_across_candidates": true,
+    "sample_batch_size": 1,
+    "precision": "fp32"
+  },
+  "parameter_candidates": [
+    {
+      "candidate_id": "baseline",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "s1_steps_50",
+      "stage1_ddim_steps": 50,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "s1_steps_200",
+      "stage1_ddim_steps": 200,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "s1_guidance_1p0",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.0,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "s1_guidance_2p0",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 2.0,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "s2_steps_50",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 50,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "s2_steps_200",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 200,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "s2_guidance_0p5",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 0.5
+    },
+    {
+      "candidate_id": "s2_guidance_1p5",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.5
+    },
+    {
+      "candidate_id": "joint_guidance_low",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.0,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 0.5
+    },
+    {
+      "candidate_id": "joint_guidance_high",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 2.0,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.5
+    },
+    {
+      "candidate_id": "fast_50_50",
+      "stage1_ddim_steps": 50,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 50,
+      "stage2_guidance_scale": 1.0
+    },
+    {
+      "candidate_id": "slow_200_200",
+      "stage1_ddim_steps": 200,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 200,
+      "stage2_guidance_scale": 1.0
+    }
+  ],
+  "parameters_not_scanned": {
+    "checkpoints": "frozen promoted Step16C checkpoints",
+    "autoencoder": "frozen Step14D highres_c2_s64",
+    "training_hyperparameters": "already locked; changing them would require a new training study",
+    "sample_batch_size": "runtime parameter only, fixed by protocol",
+    "precision": "fp32 fixed to preserve the validated numerical contract"
+  },
+  "numeric_thresholds": {
+    "q_residual_D_max_abs_exclusive": 1e-05,
+    "parent_low_preservation_max_abs_exclusive": 1e-05,
+    "manifold_rms_nn_train_max": 2.1002501249313354,
+    "manifold_fraction_min": 0.9,
+    "memorization_rms_nn_train_min": 0.02514990568161011,
+    "diversity_rms_interval_inclusive": [
+      0.06726378202438354,
+      2.2402807474136353
+    ],
+    "normalized_channel_abs_mean_max": 1.0,
+    "normalized_channel_std_interval_inclusive": [
+      0.25,
+      2.0
+    ],
+    "condition_response_ratio_median_min": 1.05,
+    "condition_response_fraction_gt_1_min": 0.6,
+    "decoded_gradient_interval_inclusive": [
+      0.015964132081717253,
+      0.044941943138837814
+    ],
+    "decoded_support_mae_max": 0.6081826686859131,
+    "own_support_mae_must_be_lower_than_shifted": true
+  },
+  "selection_policy": {
+    "numeric_pass_required": true,
+    "all_three_plane_montages_must_be_reviewed": true,
+    "automatic_best_claim_forbidden": true,
+    "baseline_is_default_if_no_candidate_has_a_clear_quality_advantage": true,
+    "selection_must_not_use_step18_test_or_downstream_metrics": true
+  },
+  "new_dataset_export": {
+    "source_subjects": 56,
+    "variants": 2,
+    "stage1_sample_seeds": [
+      20263001,
+      20263002
+    ],
+    "stage2_sample_seeds": [
+      20264001,
+      20264002
+    ],
+    "paired_noise_between_lesion_and_null": true,
+    "lesion_conditioned_images": 112,
+    "lesion_null_images": 112,
+    "total_images": 224,
+    "lesion_annotation_semantics": "exported conditioning mask; not a model-predicted segmentation"
+  },
+  "registered_outputs": {
+    "study_dir": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1",
+    "parameter_gate": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/PARAMETER_SELECTION_GATE.json",
+    "new_dataset_dir": "code/ultra/20_generation_parameter_evaluation/outputs/step20_new_synthetic_v1",
+    "new_dataset_audit_dir": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit",
+    "new_dataset_gate": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/NEW_SYNTHETIC_SET_GATE.json"
+  },
+  "implementation_hashes": {
+    "code/ultra/20_generation_parameter_evaluation/scripts/step20_common.py": "16B28DFE53B0DE59784D82AB0A9AE073ADC42C166296F2663180AE35F4E70152",
+    "code/ultra/20_generation_parameter_evaluation/scripts/register_parameter_study.py": "C7C0A0BF3E70646952AC7991021DDD047F8A1D8882C10205F7FC97ED1095D3F0",
+    "code/ultra/20_generation_parameter_evaluation/scripts/run_parameter_study.py": "6428FA2788E3DA59894C890F150866B39F30214E2235761CB0897A835A0E0216",
+    "code/ultra/20_generation_parameter_evaluation/scripts/record_parameter_gate.py": "B649AD1465516D7A1CA4B0093466D6BB2AD19FDD05E46E7B18A35D052269F982",
+    "code/ultra/20_generation_parameter_evaluation/scripts/export_new_synthetic_set.py": "2F0A52987920A8D866E4BAB6F2A83C67E0B36175FA2E7EF4E17B82178AF553C2",
+    "code/ultra/20_generation_parameter_evaluation/scripts/audit_new_synthetic_set.py": "FE48FBCD456E7C21182F11C707BCEDFFC26DBFB665DC9AE6DDF01C089D7DD6AA",
+    "code/ultra/20_generation_parameter_evaluation/scripts/record_new_dataset_gate.py": "4A02BA873BC95298DD02C70B9F524207C0AD8361033168CD900CDC6ED333C81B"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "FIT_ONLY_ORACLE_CEILING_NOT_REPAIR_PERFORMANCE",
+  "n_fit_sources": 8,
+  "claim_boundary": "An imagewise paired intensity oracle upper bound within the permission gate; no inference method, no generation improvement evidence.",
+  "metrics": {
+    "boundary_oracle_ratio": {
+      "median": 0.368925322123086,
+      "min": 0.20509514911124171,
+      "max": 0.6184507096208178
+    },
+    "boundary_fraction_editable": {
+      "median": 0.9973453333403908,
+      "min": 0.7788881083594701,
+      "max": 0.9999574069341511
+    },
+    "baseline_independent_asd": {
+      "median": 0.17929089946673513,
+      "min": 0.15237427448074722,
+      "max": 2.386879497209752
+    },
+    "oracle_independent_asd": {
+      "median": 0.10098371938688405,
+      "min": 0.0619927455797082,
+      "max": 2.351431276160065
+    }
+  }
+}

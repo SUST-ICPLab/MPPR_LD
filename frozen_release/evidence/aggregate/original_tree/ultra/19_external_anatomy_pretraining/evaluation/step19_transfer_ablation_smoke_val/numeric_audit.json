@@ -1,0 +1,171 @@
+{
+  "schema_version": "step19_external_anatomy_v1",
+  "status": "NUMERIC_COMPLETE_REQUIRES_VISUAL_GATE",
+  "scientific_question": "Does external T2 anatomy pretraining improve BONBID ADC validation reconstruction at fixed 128^3?",
+  "comparison": "scratch vs external_pretrained; paired BONBID validation subjects",
+  "finetune_seed": 20260728,
+  "case_count": 10,
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "metrics": {
+    "global_l1": {
+      "scratch_mean": 0.14469877928495406,
+      "transfer_mean": 0.1534329429268837,
+      "delta_transfer_minus_scratch": {
+        "mean": 0.008734163641929627,
+        "ci95_low": -0.0005922029539942741,
+        "ci95_high": 0.017269279137253752,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "foreground_l1": {
+      "scratch_mean": 0.13253841996192933,
+      "transfer_mean": 0.1509466402232647,
+      "delta_transfer_minus_scratch": {
+        "mean": 0.018408220261335373,
+        "ci95_low": 0.006344240866601468,
+        "ci95_high": 0.029809932261705394,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "gradient_l1": {
+      "scratch_mean": 0.03907463364303112,
+      "transfer_mean": 0.03690607063472271,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.0021685630083084105,
+        "ci95_low": -0.0024259361997246744,
+        "ci95_high": -0.001959457825869322,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "high_frequency_l1": {
+      "scratch_mean": 0.037545842304825786,
+      "transfer_mean": 0.03446964919567108,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.0030761931091547014,
+        "ci95_low": -0.0031818167120218274,
+        "ci95_high": -0.0029750571586191657,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "support_dice": {
+      "scratch_mean": 0.6797742226681632,
+      "transfer_mean": 0.8985391886980437,
+      "delta_transfer_minus_scratch": {
+        "mean": 0.21876496602988066,
+        "ci95_low": 0.2093900205431115,
+        "ci95_high": 0.23074344408846398,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "higher_is_better"
+    },
+    "lesion_l1": {
+      "scratch_mean": 0.1919204495847225,
+      "transfer_mean": 0.3297493427991867,
+      "delta_transfer_minus_scratch": {
+        "mean": 0.13782889321446418,
+        "ci95_low": 0.10307854475453496,
+        "ci95_high": 0.17166060691699384,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "lesion_boundary_l1": {
+      "scratch_mean": 0.21880363076925277,
+      "transfer_mean": 0.3083601638674736,
+      "delta_transfer_minus_scratch": {
+        "mean": 0.08955653309822083,
+        "ci95_low": 0.05838149588555097,
+        "ci95_high": 0.12312717437744138,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "lesion_contrast_l1": {
+      "scratch_mean": 0.14682593792676926,
+      "transfer_mean": 0.13777713775634765,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.0090488001704216,
+        "ci95_low": -0.03718402814120054,
+        "ci95_high": 0.01559371048584578,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    }
+  },
+  "scratch_checkpoint": "code/ultra/19_external_anatomy_pretraining/outputs/step19_bonbid_scratch_smoke/best.pt",
+  "scratch_checkpoint_sha256": "682C662FEFFC883B7942869DF0045F5CD07BF7E32B12061CE02431CE867274AB",
+  "transfer_checkpoint": "code/ultra/19_external_anatomy_pretraining/outputs/step19_bonbid_transfer_smoke/best.pt",
+  "transfer_checkpoint_sha256": "41318074C0B5872B5BB84555F97FC5EBB2C7BFB4FE66694EF3F1DC0E832D4722",
+  "external_pretrain_checkpoint_sha256": "733244FDDEEFB7F18E23B8DA554E1BE5D036DC6DDF694FBE02176B1D4F147CEB",
+  "manifest_sha256": "617DD8BEF07D7D62B3A080A4684CEA21F346F98B5E2A23F1BB4B9CC57F3293C1",
+  "controlled_fields": [
+    "target_shape",
+    "base_channels",
+    "latent_channels",
+    "epochs",
+    "patience",
+    "batch_size",
+    "gradient_accumulation_steps",
+    "learning_rate",
+    "weight_decay",
+    "foreground_loss_weight",
+    "lesion_loss_weight",
+    "gradient_loss_weight",
+    "high_frequency_loss_weight",
+    "anatomy_bce_weight",
+    "anatomy_dice_weight",
+    "lesion_boundary_loss_weight",
+    "lesion_contrast_loss_weight",
+    "kl_weight",
+    "percentile_low",
+    "percentile_high",
+    "seed",
+    "diagnostic_subset",
+    "max_train_cases",
+    "max_val_cases"
+  ],
+  "only_planned_arm_difference": "initialization",
+  "montages": [
+    "<PROJECT_ROOT>/code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_smoke_val/paired_axial.png",
+    "<PROJECT_ROOT>/code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_smoke_val/paired_coronal.png",
+    "<PROJECT_ROOT>/code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_smoke_val/paired_sagittal.png"
+  ],
+  "montage_sha256": {
+    "paired_axial.png": "C17F79A1644A224DAC4CB030D85080E6093D4C0D6823F4F55854A7286A542D4A",
+    "paired_coronal.png": "0027C619C8F12534BC64EA1B44009F19790C9ABD4D744B30FE21BD934ACCDEF2",
+    "paired_sagittal.png": "92E467802BEF8D15628FCABD9566E83D19700DC0194958EF91A30730C0405AD1"
+  },
+  "test_subjects_loaded": [],
+  "test_used": false,
+  "automatic_winner_declared": false,
+  "required_human_review": [
+    "brain contour continuity",
+    "ventricular and cortical structure",
+    "lesion boundary and local ADC contrast",
+    "new checkerboard, ringing, blur, or collapse artifacts"
+  ],
+  "next_required_step": "record_transfer_visual_gate"
+}

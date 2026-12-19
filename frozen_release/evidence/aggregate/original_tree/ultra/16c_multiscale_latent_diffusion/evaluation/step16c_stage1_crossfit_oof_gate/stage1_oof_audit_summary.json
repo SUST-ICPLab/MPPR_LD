@@ -1,0 +1,155 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_OOF_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_tensors_finite": true,
+    "exact_56_train_coverage_once": true,
+    "fold_counts_frozen": true,
+    "zero_subject_leakage": true,
+    "all_fold_manifold_fraction_at_least_0p90": true,
+    "no_exact_or_near_fit_copy": true,
+    "all_oof_samples_unique": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "lesion_condition_response_localized": true,
+    "lesion_condition_response_majority": true,
+    "decoded_support_error_calibrated": true,
+    "decoded_support_matches_own_better_than_shifted": true,
+    "official_validation_unused": true,
+    "test_unused": true,
+    "paired_target_error_forbidden": true
+  },
+  "stage": "step16c_stage1_low16_crossfit_v1",
+  "oof_payload": "code/ultra/16c_multiscale_latent_diffusion/oof/step16c_stage1_crossfit_v1/stage1_train_oof_low.pt",
+  "oof_payload_sha256": "82CAB9627E0B8DB03E45D59985B442440500E4ECA23E9BACE5390B13A8A42DE2",
+  "promotion_sha256": "CB12D3A7F6180CF981BE09C5BA1FE81D448EEB413FF1E6947BC22669223A009E",
+  "phase_a_hashes": {
+    "dataset_sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A",
+    "numeric_audit_sha256": "11185059970DBBB1FBE4F056255CE1DC0962B1531A40F6237BDAF8659641A80A",
+    "support_visual_gate_sha256": "0076D9052B9F1B9A984763E8D2B191877FA23FA4ABB2854583530A1072E3975E",
+    "support_montage_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+    "scale_audit_summary_sha256": "BBDA330EA62511554772CE54CD070D14FEF039B0B63F5B6227F3FF9AA731D0CF",
+    "scale_metrics_sha256": "596B58686A81C7CA9C26A76E6B1C0D310C8E452BA0E984740B24EDA2D61F4B53",
+    "scale_montage_sha256": {
+      "sagittal": "4C8C2548F413D527FA1579877AAAACB00F8445F99561491B038E15C5536B2E7D",
+      "coronal": "73A4C9FAAB86CC393CA4C63BC7FDD72B1861F3DAA653EAD26D5919FBD8C99560",
+      "axial": "D5778D0F1F8F01A883376FF5838AAF2681A5D949D97ACFE0B989CEEEB8EE0505"
+    },
+    "scale_visual_gate_sha256": "3E87C82D9D0B96B810BCE76B569AE37F6D04CB830AF074397F4D4C8133CF1A7B",
+    "autoencoder_sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "latent_sha256": "16F07AA7F0543BA5EFC03194CA94AC7FFA21A4E776423F5FA7032BFDD2FAFEA1"
+  },
+  "fold_metrics": [
+    {
+      "fold": 0,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 0.5041967034339905,
+      "generated_nn_fit_min": 0.3675190210342407,
+      "heldout_real_nn_fit_median": 0.5054512023925781,
+      "manifold_limit": 0.9291472434997559,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.010109024047851562,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 1,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 0.4948762357234955,
+      "generated_nn_fit_min": 0.35677358508110046,
+      "heldout_real_nn_fit_median": 0.49397581815719604,
+      "manifold_limit": 0.9312569797039032,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.00987951636314392,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 2,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 0.5086752772331238,
+      "generated_nn_fit_min": 0.3586883544921875,
+      "heldout_real_nn_fit_median": 0.5309414863586426,
+      "manifold_limit": 1.1170662939548492,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.010618829727172851,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 3,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 0.4750877618789673,
+      "generated_nn_fit_min": 0.4284907877445221,
+      "heldout_real_nn_fit_median": 0.46133124828338623,
+      "manifold_limit": 0.8645150363445282,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.009226624965667726,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 4,
+      "fit_count": 44,
+      "heldout_count": 12,
+      "generated_nn_fit_median": 0.3997228741645813,
+      "generated_nn_fit_min": 0.34235620498657227,
+      "heldout_real_nn_fit_median": 0.43335121870040894,
+      "manifold_limit": 1.2086812555789948,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.00866702437400818,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    }
+  ],
+  "generated_normalized_channel_mean": [
+    -0.0015809939941391349,
+    -0.00022775374236516654
+  ],
+  "generated_normalized_channel_std": [
+    1.011697769165039,
+    1.0138365030288696
+  ],
+  "condition_response": {
+    "ratio_median": 5.184373378753662,
+    "fraction_gt_1": 1.0,
+    "valid_cases": 56
+  },
+  "decoded_support": {
+    "true_low_mae_max": 0.4180622100830078,
+    "registered_mae_limit": 0.6270933151245117,
+    "oof_mae_median": 0.3199892044067383,
+    "oof_soft_dice_median": 0.6019626601554398,
+    "oof_mae_mean": 0.2940625718661717,
+    "shifted_mae_mean": 0.3397936735834394
+  },
+  "montage_subjects": [
+    "015",
+    "437",
+    "062",
+    "454",
+    "010",
+    "438",
+    "105",
+    "452",
+    "072",
+    "456"
+  ],
+  "montage_sha256": {
+    "sagittal": "A005CD817269089FBD48DE650F57CABEEAA45E4AD4CDF9D049C23F9B33593C8E",
+    "coronal": "54969BD3A561D960A1EAF0CA619CCD4A2D8A74743BDBE0D6C72D71E3F70A2BBA",
+    "axial": "7C79DF47760FAD2835B1330C0A47BC9E91E67ADE0D9E9A28B069D8CFA7B5F9CB"
+  },
+  "implementation_hashes": {
+    "audit_oof_sha256": "81D958E6D9FF1C979AE3A52202AF0847E0D7E8AFA2DDEFCC6C5F3968C4F9B807"
+  },
+  "official_validation_used": false,
+  "test_used": false,
+  "random_generated_to_real_paired_error_computed": false,
+  "next_gate": "Human review of all five folds in three views is required before Stage 2 authorization."
+}

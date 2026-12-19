@@ -1,0 +1,4336 @@
+{
+  "status": "FIT_ONLY_ACTUAL_BRANCH_GRADIENT_AUDIT",
+  "n_fit_sources": 8,
+  "optimizer_updates": 0,
+  "metrics": {
+    "zero_paired_photometric_loss": {
+      "median": 0.14708338677883148,
+      "min": 0.12754347920417786,
+      "max": 0.18364942073822021
+    },
+    "zero_paired_displacement_loss": {
+      "median": 0.057798054069280624,
+      "min": 0.03998033329844475,
+      "max": 0.07313374429941177
+    },
+    "zero_paired_total_loss": {
+      "median": 0.21436364948749542,
+      "min": 0.17330677807331085,
+      "max": 0.2567831575870514
+    },
+    "zero_generated0_photometric_loss": {
+      "median": 0.1565716341137886,
+      "min": 0.11427147686481476,
+      "max": 0.17652185261249542
+    },
+    "zero_generated0_displacement_loss": {
+      "median": 0.08515533059835434,
+      "min": 0.058335915207862854,
+      "max": 0.09850604087114334
+    },
+    "zero_generated0_total_loss": {
+      "median": 0.24182521551847458,
+      "min": 0.1726073920726776,
+      "max": 0.27502790093421936
+    },
+    "zero_generated1_photometric_loss": {
+      "median": 0.15673908591270447,
+      "min": 0.11217294633388519,
+      "max": 0.17473703622817993
+    },
+    "zero_generated1_displacement_loss": {
+      "median": 0.08706202730536461,
+      "min": 0.05779116600751877,
+      "max": 0.09802873432636261
+    },
+    "zero_generated1_total_loss": {
+      "median": 0.24448609352111816,
+      "min": 0.16996410489082336,
+      "max": 0.27276575565338135
+    },
+    "zero_generated0_photometric_intensity_inner_cosine": {
+      "median": 0.9834300717486153,
+      "min": 0.8085010696845875,
+      "max": 0.9866664692195753
+    },
+    "zero_generated0_photometric_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_photometric_intensity_inner_paired_norm": {
+      "median": 2.2365059544802426,
+      "min": 1.6997434322606926,
+      "max": 3.8154716741960963
+    },
+    "zero_generated0_photometric_intensity_inner_generated_norm": {
+      "median": 1.7416189012934646,
+      "min": 1.0641550744250308,
+      "max": 2.2436608780597274
+    },
+    "zero_generated0_photometric_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_photometric_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.6307033301434863,
+      "min": 1.466338830994514,
+      "max": 2.0027072125830157
+    },
+    "zero_generated0_photometric_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.510494018485132,
+      "min": 1.9686694133623595,
+      "max": 3.0152132213839353
+    },
+    "zero_generated0_photometric_intensity_outer_cosine": {
+      "median": 0.906662302825388,
+      "min": 0.3319347338772539,
+      "max": 0.999334896818226
+    },
+    "zero_generated0_photometric_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_photometric_intensity_outer_paired_norm": {
+      "median": 1.9691106806355587,
+      "min": 1.1034927553586882,
+      "max": 6.009770064781949
+    },
+    "zero_generated0_photometric_intensity_outer_generated_norm": {
+      "median": 5.212281898237679,
+      "min": 1.646854680696639,
+      "max": 11.99650079362241
+    },
+    "zero_generated0_photometric_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_photometric_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.1386326185942193,
+      "min": 1.3161471550564294,
+      "max": 3.8450784053618556
+    },
+    "zero_generated0_photometric_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.341486969653221,
+      "min": 1.1916112039857432,
+      "max": 1.532289304707257
+    },
+    "zero_generated0_photometric_intensity_cosine": {
+      "median": 0.7559758327448132,
+      "min": 0.6885466611693867,
+      "max": 0.9806665138161667
+    },
+    "zero_generated0_photometric_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_photometric_intensity_paired_norm": {
+      "median": 3.908671883479884,
+      "min": 2.2678563519206287,
+      "max": 6.245515508511894
+    },
+    "zero_generated0_photometric_intensity_generated_norm": {
+      "median": 5.681959021884515,
+      "min": 2.4659570997199833,
+      "max": 12.043606491155698
+    },
+    "zero_generated0_photometric_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_photometric_intensity_paired_joint_descent_ratio": {
+      "median": 2.308521939032963,
+      "min": 1.4407490983551252,
+      "max": 2.8910787388741173
+    },
+    "zero_generated0_photometric_intensity_generated_joint_descent_ratio": {
+      "median": 1.500490854994357,
+      "min": 1.352666574359207,
+      "max": 2.2718559147291524
+    },
+    "zero_generated0_photometric_transport_inner_cosine": {
+      "median": 0.37574776239476504,
+      "min": -0.67496587230423,
+      "max": 0.76550736592663
+    },
+    "zero_generated0_photometric_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_photometric_transport_inner_paired_norm": {
+      "median": 0.19967696688323644,
+      "min": 0.10245463002380314,
+      "max": 0.5070303931440476
+    },
+    "zero_generated0_photometric_transport_inner_generated_norm": {
+      "median": 0.16030574528721042,
+      "min": 0.09822670561959859,
+      "max": 0.4101970669789136
+    },
+    "zero_generated0_photometric_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated0_photometric_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.1904909922848357,
+      "min": 0.4034223237158847,
+      "max": 2.1137979047030124
+    },
+    "zero_generated0_photometric_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.3404471942790905,
+      "min": -0.3066976848672886,
+      "max": 4.103440816727974
+    },
+    "zero_generated0_photometric_transport_outer_cosine": {
+      "median": 0.9966654883872652,
+      "min": 0.9898872971195829,
+      "max": 0.9990448193362823
+    },
+    "zero_generated0_photometric_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_photometric_transport_outer_paired_norm": {
+      "median": 0.4804113976335457,
+      "min": 0.2890628257266708,
+      "max": 0.5561878712879059
+    },
+    "zero_generated0_photometric_transport_outer_generated_norm": {
+      "median": 0.9327451679542482,
+      "min": 0.6575681447230626,
+      "max": 1.1589146915713002
+    },
+    "zero_generated0_photometric_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_photometric_transport_outer_paired_joint_descent_ratio": {
+      "median": 2.9830602009614267,
+      "min": 2.8049636739496133,
+      "max": 3.2518231177444457
+    },
+    "zero_generated0_photometric_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.5000061122491102,
+      "min": 1.435148237566818,
+      "max": 1.552892226893838
+    },
+    "zero_generated0_photometric_transport_cosine": {
+      "median": 0.936371049612996,
+      "min": 0.5620518141612447,
+      "max": 0.9743702759374814
+    },
+    "zero_generated0_photometric_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_photometric_transport_paired_norm": {
+      "median": 0.5550843941953036,
+      "min": 0.44698109492973354,
+      "max": 0.609145583031099
+    },
+    "zero_generated0_photometric_transport_generated_norm": {
+      "median": 0.9463461889634769,
+      "min": 0.664864159547956,
+      "max": 1.2293676814110193
+    },
+    "zero_generated0_photometric_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_photometric_transport_paired_joint_descent_ratio": {
+      "median": 2.746666234435706,
+      "min": 1.6402701859034803,
+      "max": 2.9151396660239057
+    },
+    "zero_generated0_photometric_transport_generated_joint_descent_ratio": {
+      "median": 1.4915549181443444,
+      "min": 1.470196147628367,
+      "max": 1.5422976481787962
+    },
+    "zero_generated0_displacement_transport_inner_cosine": {
+      "median": 0.039251959749970915,
+      "min": -0.5016125863551684,
+      "max": 0.8419747483654144
+    },
+    "zero_generated0_displacement_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_displacement_transport_inner_paired_norm": {
+      "median": 0.17524927722453532,
+      "min": 0.070420331870764,
+      "max": 0.21386055733421777
+    },
+    "zero_generated0_displacement_transport_inner_generated_norm": {
+      "median": 0.14264205300706728,
+      "min": 0.09072159343591693,
+      "max": 0.3355592262520764
+    },
+    "zero_generated0_displacement_transport_inner_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated0_displacement_transport_inner_paired_joint_descent_ratio": {
+      "median": 0.99918046344624,
+      "min": 0.22230253872875452,
+      "max": 2.210567747634033
+    },
+    "zero_generated0_displacement_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.0950624843171708,
+      "min": 0.6764613499205409,
+      "max": 1.6201584667680584
+    },
+    "zero_generated0_displacement_transport_outer_cosine": {
+      "median": 0.9970202496386427,
+      "min": 0.9949945249525095,
+      "max": 0.9990419200577946
+    },
+    "zero_generated0_displacement_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_displacement_transport_outer_paired_norm": {
+      "median": 0.42673669524651464,
+      "min": 0.23694178647798245,
+      "max": 0.4874242910957306
+    },
+    "zero_generated0_displacement_transport_outer_generated_norm": {
+      "median": 0.39105199807465385,
+      "min": 0.2635425785479688,
+      "max": 0.47173123233936115
+    },
+    "zero_generated0_displacement_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_displacement_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.9092598170552963,
+      "min": 1.8856231359539422,
+      "max": 2.1066997790677267
+    },
+    "zero_generated0_displacement_transport_outer_generated_joint_descent_ratio": {
+      "median": 2.0936088463014664,
+      "min": 1.894564292331791,
+      "max": 2.126985867366355
+    },
+    "zero_generated0_displacement_transport_cosine": {
+      "median": 0.9103094359671623,
+      "min": 0.7698371636057364,
+      "max": 0.9487848474053169
+    },
+    "zero_generated0_displacement_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_displacement_transport_paired_norm": {
+      "median": 0.46164303330357825,
+      "min": 0.2962898006469201,
+      "max": 0.5322769744535994
+    },
+    "zero_generated0_displacement_transport_generated_norm": {
+      "median": 0.4487158279207431,
+      "min": 0.28552116400332483,
+      "max": 0.5789044393397794
+    },
+    "zero_generated0_displacement_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_displacement_transport_paired_joint_descent_ratio": {
+      "median": 1.8734480440311443,
+      "min": 1.741857473884708,
+      "max": 1.9926180501680097
+    },
+    "zero_generated0_displacement_transport_generated_joint_descent_ratio": {
+      "median": 1.9275043773357918,
+      "min": 1.798872127506029,
+      "max": 2.0467289255060757
+    },
+    "zero_generated0_total_intensity_inner_cosine": {
+      "median": 0.9834300717514236,
+      "min": 0.8085010696315245,
+      "max": 0.9866664692178031
+    },
+    "zero_generated0_total_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_total_intensity_inner_paired_norm": {
+      "median": 2.2365059551431585,
+      "min": 1.699743431958638,
+      "max": 3.8154716719952555
+    },
+    "zero_generated0_total_intensity_inner_generated_norm": {
+      "median": 1.7416189013088275,
+      "min": 1.0641550744250308,
+      "max": 2.243660878059737
+    },
+    "zero_generated0_total_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_total_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.6307033300720781,
+      "min": 1.4663388312915284,
+      "max": 2.002707212582836
+    },
+    "zero_generated0_total_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.5104940190366563,
+      "min": 1.96866941336119,
+      "max": 3.0152132202751365
+    },
+    "zero_generated0_total_intensity_outer_cosine": {
+      "median": 0.9066623027258645,
+      "min": 0.3319347341057566,
+      "max": 0.999334896806717
+    },
+    "zero_generated0_total_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_total_intensity_outer_paired_norm": {
+      "median": 1.969110681508892,
+      "min": 1.1034927553131029,
+      "max": 6.009770067090564
+    },
+    "zero_generated0_total_intensity_outer_generated_norm": {
+      "median": 5.212281898302695,
+      "min": 1.6468546804083288,
+      "max": 11.99650079362241
+    },
+    "zero_generated0_total_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_total_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.1386326176529593,
+      "min": 1.3161471550625483,
+      "max": 3.8450784043405863
+    },
+    "zero_generated0_total_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.3414869699581131,
+      "min": 1.1916112039262055,
+      "max": 1.5322893045687134
+    },
+    "zero_generated0_total_intensity_cosine": {
+      "median": 0.7559758328546371,
+      "min": 0.6885466610838282,
+      "max": 0.980666513833222
+    },
+    "zero_generated0_total_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_total_intensity_paired_norm": {
+      "median": 3.9086718839937835,
+      "min": 2.267856351898448,
+      "max": 6.245515510651162
+    },
+    "zero_generated0_total_intensity_generated_norm": {
+      "median": 5.681959021946168,
+      "min": 2.465957099550309,
+      "max": 12.043606491155698
+    },
+    "zero_generated0_total_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_total_intensity_paired_joint_descent_ratio": {
+      "median": 2.308521938992418,
+      "min": 1.4407490985571112,
+      "max": 2.891078738259257
+    },
+    "zero_generated0_total_intensity_generated_joint_descent_ratio": {
+      "median": 1.5004908551430431,
+      "min": 1.3526665743118982,
+      "max": 2.2718559144838593
+    },
+    "zero_generated0_total_transport_inner_cosine": {
+      "median": 0.2205355418265189,
+      "min": -0.4948012683186713,
+      "max": 0.8250763076706558
+    },
+    "zero_generated0_total_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_total_transport_inner_paired_norm": {
+      "median": 0.3285652274547525,
+      "min": 0.1648238356166978,
+      "max": 0.6773196972916268
+    },
+    "zero_generated0_total_transport_inner_generated_norm": {
+      "median": 0.28009261031808735,
+      "min": 0.1924446164348944,
+      "max": 0.7406673104541425
+    },
+    "zero_generated0_total_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated0_total_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.0842289477745037,
+      "min": 0.5274934151806923,
+      "max": 2.132871578881619
+    },
+    "zero_generated0_total_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.281769523994535,
+      "min": 0.3126124674320413,
+      "max": 2.226091374920931
+    },
+    "zero_generated0_total_transport_outer_cosine": {
+      "median": 0.9965727132351534,
+      "min": 0.9937241642681041,
+      "max": 0.998921174733022
+    },
+    "zero_generated0_total_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_total_transport_outer_paired_norm": {
+      "median": 0.9020783214961016,
+      "min": 0.5227953937879148,
+      "max": 1.040868072527901
+    },
+    "zero_generated0_total_transport_outer_generated_norm": {
+      "median": 1.320025950124092,
+      "min": 0.9188446094322335,
+      "max": 1.6273570388747791
+    },
+    "zero_generated0_total_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_total_transport_outer_paired_joint_descent_ratio": {
+      "median": 2.465139219160914,
+      "min": 2.3648740214961586,
+      "max": 2.7478388272897805
+    },
+    "zero_generated0_total_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.6773952337340892,
+      "min": 1.5658231915871133,
+      "max": 1.7310883624528046
+    },
+    "zero_generated0_total_transport_cosine": {
+      "median": 0.937861855346189,
+      "min": 0.651264685786408,
+      "max": 0.9703408992376068
+    },
+    "zero_generated0_total_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated0_total_transport_paired_norm": {
+      "median": 0.9675422327970234,
+      "min": 0.8556149812299231,
+      "max": 1.1385942827287796
+    },
+    "zero_generated0_total_transport_generated_norm": {
+      "median": 1.373598555995808,
+      "min": 0.9387813092927698,
+      "max": 1.7879818222651656
+    },
+    "zero_generated0_total_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated0_total_transport_paired_joint_descent_ratio": {
+      "median": 2.3596481982030433,
+      "min": 1.7145680333224702,
+      "max": 2.4869786231405038
+    },
+    "zero_generated0_total_transport_generated_joint_descent_ratio": {
+      "median": 1.6490785932943504,
+      "min": 1.5935693610311004,
+      "max": 1.6889464262920617
+    },
+    "zero_generated1_photometric_intensity_inner_cosine": {
+      "median": 0.9719268616858909,
+      "min": 0.6480992749556785,
+      "max": 0.9897030976023868
+    },
+    "zero_generated1_photometric_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_intensity_inner_paired_norm": {
+      "median": 2.2365059544802426,
+      "min": 1.6997434322606926,
+      "max": 3.8154716741960963
+    },
+    "zero_generated1_photometric_intensity_inner_generated_norm": {
+      "median": 1.7051224478755123,
+      "min": 0.7029202476509454,
+      "max": 2.1648242365251664
+    },
+    "zero_generated1_photometric_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_photometric_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.615868337952024,
+      "min": 1.268018157451173,
+      "max": 1.8570561101084835
+    },
+    "zero_generated1_photometric_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.5113356813546996,
+      "min": 2.1411371280704055,
+      "max": 3.1384891131017003
+    },
+    "zero_generated1_photometric_intensity_outer_cosine": {
+      "median": 0.8627757367629966,
+      "min": -0.005159015809666419,
+      "max": 0.9992509584742831
+    },
+    "zero_generated1_photometric_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_intensity_outer_paired_norm": {
+      "median": 1.9691106806355587,
+      "min": 1.1034927553586882,
+      "max": 6.009770064781949
+    },
+    "zero_generated1_photometric_intensity_outer_generated_norm": {
+      "median": 5.620118307929967,
+      "min": 1.9021336910532594,
+      "max": 13.081231397721595
+    },
+    "zero_generated1_photometric_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.29981335281452,
+      "min": 0.9943246951249081,
+      "max": 3.847853640123914
+    },
+    "zero_generated1_photometric_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.291220176258708,
+      "min": 0.9953103058408017,
+      "max": 1.4590751676856184
+    },
+    "zero_generated1_photometric_intensity_cosine": {
+      "median": 0.7205902067869828,
+      "min": 0.5564211812897298,
+      "max": 0.9696119740195244
+    },
+    "zero_generated1_photometric_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_intensity_paired_norm": {
+      "median": 3.908671883479884,
+      "min": 2.2678563519206287,
+      "max": 6.245515508511894
+    },
+    "zero_generated1_photometric_intensity_generated_norm": {
+      "median": 5.94610371465733,
+      "min": 2.5727454080678545,
+      "max": 13.100103501701616
+    },
+    "zero_generated1_photometric_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_photometric_intensity_paired_joint_descent_ratio": {
+      "median": 2.263441582913291,
+      "min": 1.3647473635608636,
+      "max": 3.033782031096336
+    },
+    "zero_generated1_photometric_intensity_generated_joint_descent_ratio": {
+      "median": 1.456610264474828,
+      "min": 1.247506221022179,
+      "max": 1.9669767972608254
+    },
+    "zero_generated1_photometric_transport_inner_cosine": {
+      "median": 0.2492536698596105,
+      "min": -0.4850966666473362,
+      "max": 0.7871083458864322
+    },
+    "zero_generated1_photometric_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_transport_inner_paired_norm": {
+      "median": 0.19967696688323644,
+      "min": 0.10245463002380314,
+      "max": 0.5070303931440476
+    },
+    "zero_generated1_photometric_transport_inner_generated_norm": {
+      "median": 0.1543100528589622,
+      "min": 0.08978183896714455,
+      "max": 0.3711326452484753
+    },
+    "zero_generated1_photometric_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.0912771900435203,
+      "min": 0.5411173365074143,
+      "max": 2.291485137304775
+    },
+    "zero_generated1_photometric_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.3924555743846234,
+      "min": 0.3797284927709102,
+      "max": 4.39259572863735
+    },
+    "zero_generated1_photometric_transport_outer_cosine": {
+      "median": 0.9966364712629734,
+      "min": 0.9877796757274496,
+      "max": 0.9987673797645111
+    },
+    "zero_generated1_photometric_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_transport_outer_paired_norm": {
+      "median": 0.4804113976335457,
+      "min": 0.2890628257266708,
+      "max": 0.5561878712879059
+    },
+    "zero_generated1_photometric_transport_outer_generated_norm": {
+      "median": 0.9416119428276314,
+      "min": 0.6572210756591575,
+      "max": 1.2199758514420305
+    },
+    "zero_generated1_photometric_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_photometric_transport_outer_paired_joint_descent_ratio": {
+      "median": 3.04986425088837,
+      "min": 2.784212864601627,
+      "max": 3.309335843900675
+    },
+    "zero_generated1_photometric_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.4838309183291916,
+      "min": 1.4291774944538893,
+      "max": 1.5588787006121405
+    },
+    "zero_generated1_photometric_transport_cosine": {
+      "median": 0.9434211596127536,
+      "min": 0.5553581326085548,
+      "max": 0.9713294989852641
+    },
+    "zero_generated1_photometric_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_photometric_transport_paired_norm": {
+      "median": 0.5550843941953036,
+      "min": 0.44698109492973354,
+      "max": 0.609145583031099
+    },
+    "zero_generated1_photometric_transport_generated_norm": {
+      "median": 0.9658586385086887,
+      "min": 0.6633251999576847,
+      "max": 1.2382676745411183
+    },
+    "zero_generated1_photometric_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_photometric_transport_paired_joint_descent_ratio": {
+      "median": 2.773035735450483,
+      "min": 1.631180591113344,
+      "max": 2.9559841498085966
+    },
+    "zero_generated1_photometric_transport_generated_joint_descent_ratio": {
+      "median": 1.4851680732769195,
+      "min": 1.3984013533704605,
+      "max": 1.5468058009817827
+    },
+    "zero_generated1_displacement_transport_inner_cosine": {
+      "median": 0.2112354034251602,
+      "min": -0.5405872763823356,
+      "max": 0.8584575283607822
+    },
+    "zero_generated1_displacement_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_displacement_transport_inner_paired_norm": {
+      "median": 0.17524927722453532,
+      "min": 0.070420331870764,
+      "max": 0.21386055733421777
+    },
+    "zero_generated1_displacement_transport_inner_generated_norm": {
+      "median": 0.19614029403528133,
+      "min": 0.10198744547447482,
+      "max": 0.3486244711148105
+    },
+    "zero_generated1_displacement_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated1_displacement_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.206862053767055,
+      "min": 0.04953568102330065,
+      "max": 2.5154104658867382
+    },
+    "zero_generated1_displacement_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.2664156519729057,
+      "min": 0.6925349036762358,
+      "max": 1.6154096536441185
+    },
+    "zero_generated1_displacement_transport_outer_cosine": {
+      "median": 0.997450377652864,
+      "min": 0.9937903592903079,
+      "max": 0.9988082445052265
+    },
+    "zero_generated1_displacement_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_displacement_transport_outer_paired_norm": {
+      "median": 0.42673669524651464,
+      "min": 0.23694178647798245,
+      "max": 0.4874242910957306
+    },
+    "zero_generated1_displacement_transport_outer_generated_norm": {
+      "median": 0.39468774356618497,
+      "min": 0.26132845522603304,
+      "max": 0.4700272575572645
+    },
+    "zero_generated1_displacement_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_displacement_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.9442330643637729,
+      "min": 1.875174776692197,
+      "max": 2.096073863847538
+    },
+    "zero_generated1_displacement_transport_outer_generated_joint_descent_ratio": {
+      "median": 2.055817150647409,
+      "min": 1.9010517546249377,
+      "max": 2.139907062977981
+    },
+    "zero_generated1_displacement_transport_cosine": {
+      "median": 0.9046471186768013,
+      "min": 0.790626930395447,
+      "max": 0.956282815838186
+    },
+    "zero_generated1_displacement_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_displacement_transport_paired_norm": {
+      "median": 0.46164303330357825,
+      "min": 0.2962898006469201,
+      "max": 0.5322769744535994
+    },
+    "zero_generated1_displacement_transport_generated_norm": {
+      "median": 0.46459854590131733,
+      "min": 0.2805245097050055,
+      "max": 0.5694775568451441
+    },
+    "zero_generated1_displacement_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_displacement_transport_paired_joint_descent_ratio": {
+      "median": 1.9281808324306933,
+      "min": 1.7485584435390578,
+      "max": 2.033624553104884
+    },
+    "zero_generated1_displacement_transport_generated_joint_descent_ratio": {
+      "median": 1.9063312006229318,
+      "min": 1.7375020288075158,
+      "max": 1.9871803709625948
+    },
+    "zero_generated1_total_intensity_inner_cosine": {
+      "median": 0.9719268616961863,
+      "min": 0.648099274929098,
+      "max": 0.9897030976811684
+    },
+    "zero_generated1_total_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_intensity_inner_paired_norm": {
+      "median": 2.2365059551431585,
+      "min": 1.699743431958638,
+      "max": 3.8154716719952555
+    },
+    "zero_generated1_total_intensity_inner_generated_norm": {
+      "median": 1.7051224478755123,
+      "min": 0.7029202476509454,
+      "max": 2.1648242365188177
+    },
+    "zero_generated1_total_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_total_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.615868337891158,
+      "min": 1.2680181574878093,
+      "max": 1.8570561101084835
+    },
+    "zero_generated1_total_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.511335681499113,
+      "min": 2.1411371280704055,
+      "max": 3.138489111962276
+    },
+    "zero_generated1_total_intensity_outer_cosine": {
+      "median": 0.8627757366308504,
+      "min": -0.005159015803195838,
+      "max": 0.9992509584679103
+    },
+    "zero_generated1_total_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_intensity_outer_paired_norm": {
+      "median": 1.969110681508892,
+      "min": 1.1034927553131029,
+      "max": 6.009770067090564
+    },
+    "zero_generated1_total_intensity_outer_generated_norm": {
+      "median": 5.6201183080013335,
+      "min": 1.9021336910514672,
+      "max": 13.081231397721595
+    },
+    "zero_generated1_total_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.299813352423708,
+      "min": 0.994324695134835,
+      "max": 3.847853639189828
+    },
+    "zero_generated1_total_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.2912201763056013,
+      "min": 0.9953103058443626,
+      "max": 1.4590751678590412
+    },
+    "zero_generated1_total_intensity_cosine": {
+      "median": 0.7205902067656412,
+      "min": 0.5564211811853227,
+      "max": 0.9696119740480454
+    },
+    "zero_generated1_total_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_intensity_paired_norm": {
+      "median": 3.9086718839937835,
+      "min": 2.267856351898448,
+      "max": 6.245515510651162
+    },
+    "zero_generated1_total_intensity_generated_norm": {
+      "median": 5.946103714723971,
+      "min": 2.5727454080665293,
+      "max": 13.100103501701616
+    },
+    "zero_generated1_total_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_total_intensity_paired_joint_descent_ratio": {
+      "median": 2.2634415828499073,
+      "min": 1.364747363654437,
+      "max": 3.033782030459531
+    },
+    "zero_generated1_total_intensity_generated_joint_descent_ratio": {
+      "median": 1.4566102644809793,
+      "min": 1.24750622097339,
+      "max": 1.966976796747184
+    },
+    "zero_generated1_total_transport_inner_cosine": {
+      "median": 0.3063414651549415,
+      "min": -0.4429197996378396,
+      "max": 0.8461200671853213
+    },
+    "zero_generated1_total_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_transport_inner_paired_norm": {
+      "median": 0.3285652274547525,
+      "min": 0.1648238356166978,
+      "max": 0.6773196972916268
+    },
+    "zero_generated1_total_transport_inner_generated_norm": {
+      "median": 0.34843622531123697,
+      "min": 0.18072205103200517,
+      "max": 0.6866007469217809
+    },
+    "zero_generated1_total_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.1304376091573722,
+      "min": 0.4298275711359546,
+      "max": 2.4718160409513437
+    },
+    "zero_generated1_total_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.407833348071077,
+      "min": 0.655932242633918,
+      "max": 2.440297850736865
+    },
+    "zero_generated1_total_transport_outer_cosine": {
+      "median": 0.9965099851284178,
+      "min": 0.992570568375371,
+      "max": 0.9987787548954096
+    },
+    "zero_generated1_total_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_transport_outer_paired_norm": {
+      "median": 0.9020783214961016,
+      "min": 0.5227953937879148,
+      "max": 1.040868072527901
+    },
+    "zero_generated1_total_transport_outer_generated_norm": {
+      "median": 1.331792316399624,
+      "min": 0.9163921505969096,
+      "max": 1.6705457621343585
+    },
+    "zero_generated1_total_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_total_transport_outer_paired_joint_descent_ratio": {
+      "median": 2.514293815210528,
+      "min": 2.3746559761372414,
+      "max": 2.7407100450147985
+    },
+    "zero_generated1_total_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.6534667729878607,
+      "min": 1.566535618291368,
+      "max": 1.7256790197308476
+    },
+    "zero_generated1_total_transport_cosine": {
+      "median": 0.9484129282338942,
+      "min": 0.6541737906799979,
+      "max": 0.9671570589550903
+    },
+    "zero_generated1_total_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated1_total_transport_paired_norm": {
+      "median": 0.9675422327970234,
+      "min": 0.8556149812299231,
+      "max": 1.1385942827287796
+    },
+    "zero_generated1_total_transport_generated_norm": {
+      "median": 1.4157349962486674,
+      "min": 0.9340423081450024,
+      "max": 1.7392956694320205
+    },
+    "zero_generated1_total_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated1_total_transport_paired_joint_descent_ratio": {
+      "median": 2.411582528100398,
+      "min": 1.7141366277813155,
+      "max": 2.494266270003716
+    },
+    "zero_generated1_total_transport_generated_joint_descent_ratio": {
+      "median": 1.6273976163160921,
+      "min": 1.5083349375508315,
+      "max": 1.6875185497471032
+    },
+    "zero_generated_mean_photometric_intensity_inner_cosine": {
+      "median": 0.9806334069039935,
+      "min": 0.8012623347068174,
+      "max": 0.989909667458936
+    },
+    "zero_generated_mean_photometric_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_photometric_intensity_inner_paired_norm": {
+      "median": 2.2365059544802426,
+      "min": 1.6997434322606926,
+      "max": 3.8154716741960963
+    },
+    "zero_generated_mean_photometric_intensity_inner_generated_norm": {
+      "median": 1.6950862184749913,
+      "min": 0.8473770963786296,
+      "max": 2.198976917947662
+    },
+    "zero_generated_mean_photometric_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_photometric_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.623285834495357,
+      "min": 1.4309905402172909,
+      "max": 1.929881663871693
+    },
+    "zero_generated_mean_photometric_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.4853681287768206,
+      "min": 2.05133246813933,
+      "max": 3.0751747543858965
+    },
+    "zero_generated_mean_photometric_intensity_outer_cosine": {
+      "median": 0.8850526097879043,
+      "min": 0.15388891072887861,
+      "max": 0.9993461595394725
+    },
+    "zero_generated_mean_photometric_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_photometric_intensity_outer_paired_norm": {
+      "median": 1.9691106806355587,
+      "min": 1.1034927553586882,
+      "max": 6.009770064781949
+    },
+    "zero_generated_mean_photometric_intensity_outer_generated_norm": {
+      "median": 5.399645328748454,
+      "min": 1.7442294152989952,
+      "max": 12.538175379324155
+    },
+    "zero_generated_mean_photometric_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_photometric_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.1857745152628176,
+      "min": 1.1552359242740438,
+      "max": 3.8464660243738193
+    },
+    "zero_generated_mean_photometric_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.3059633457694284,
+      "min": 1.1525535854929714,
+      "max": 1.4790043568746811
+    },
+    "zero_generated_mean_photometric_intensity_cosine": {
+      "median": 0.7306516711885898,
+      "min": 0.6208269636921921,
+      "max": 0.9753009186487004
+    },
+    "zero_generated_mean_photometric_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_photometric_intensity_paired_norm": {
+      "median": 3.908671883479884,
+      "min": 2.2678563519206287,
+      "max": 6.245515508511894
+    },
+    "zero_generated_mean_photometric_intensity_generated_norm": {
+      "median": 5.766577733383411,
+      "min": 2.4948557965116227,
+      "max": 12.566777223542937
+    },
+    "zero_generated_mean_photometric_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_photometric_intensity_paired_joint_descent_ratio": {
+      "median": 2.2859817620707865,
+      "min": 1.402748231695686,
+      "max": 2.962430379665376
+    },
+    "zero_generated_mean_photometric_intensity_generated_joint_descent_ratio": {
+      "median": 1.4715515956470497,
+      "min": 1.2970282391988819,
+      "max": 2.1354297282776202
+    },
+    "zero_generated_mean_photometric_transport_inner_cosine": {
+      "median": 0.13203631492242676,
+      "min": -0.47938480397865485,
+      "max": 0.7831606242063472
+    },
+    "zero_generated_mean_photometric_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_photometric_transport_inner_paired_norm": {
+      "median": 0.19967696688323644,
+      "min": 0.10245463002380314,
+      "max": 0.5070303931440476
+    },
+    "zero_generated_mean_photometric_transport_inner_generated_norm": {
+      "median": 0.13503965729887973,
+      "min": 0.09279359223788067,
+      "max": 0.38984607783297465
+    },
+    "zero_generated_mean_photometric_transport_inner_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_photometric_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.0389727675714715,
+      "min": 0.4722698306759374,
+      "max": 2.114124459923857
+    },
+    "zero_generated_mean_photometric_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.1403704583732721,
+      "min": 0.16433570114631085,
+      "max": 4.250684995855659
+    },
+    "zero_generated_mean_photometric_transport_outer_cosine": {
+      "median": 0.9965629666250212,
+      "min": 0.9889365796458376,
+      "max": 0.9989974579937795
+    },
+    "zero_generated_mean_photometric_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_photometric_transport_outer_paired_norm": {
+      "median": 0.4804113976335457,
+      "min": 0.2890628257266708,
+      "max": 0.5561878712879059
+    },
+    "zero_generated_mean_photometric_transport_outer_generated_norm": {
+      "median": 0.937113806455107,
+      "min": 0.6573262644078651,
+      "max": 1.1671784003202772
+    },
+    "zero_generated_mean_photometric_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_photometric_transport_outer_paired_joint_descent_ratio": {
+      "median": 3.019338530221559,
+      "min": 2.798985321465096,
+      "max": 3.2488328826120356
+    },
+    "zero_generated_mean_photometric_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.4911109037946395,
+      "min": 1.434890278474432,
+      "max": 1.5543241108909769
+    },
+    "zero_generated_mean_photometric_transport_cosine": {
+      "median": 0.9404361971557307,
+      "min": 0.5587923968737009,
+      "max": 0.9737273609205939
+    },
+    "zero_generated_mean_photometric_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_photometric_transport_paired_norm": {
+      "median": 0.5550843941953036,
+      "min": 0.44698109492973354,
+      "max": 0.609145583031099
+    },
+    "zero_generated_mean_photometric_transport_generated_norm": {
+      "median": 0.9552017482894534,
+      "min": 0.6639953905109409,
+      "max": 1.2095130849353428
+    },
+    "zero_generated_mean_photometric_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_photometric_transport_paired_joint_descent_ratio": {
+      "median": 2.755020543231602,
+      "min": 1.635725388635185,
+      "max": 2.9004598414601186
+    },
+    "zero_generated_mean_photometric_transport_generated_joint_descent_ratio": {
+      "median": 1.487551324560373,
+      "min": 1.4400424139347507,
+      "max": 1.545516759091112
+    },
+    "zero_generated_mean_displacement_transport_inner_cosine": {
+      "median": 0.13109640861745112,
+      "min": -0.5281185129511365,
+      "max": 0.8518686523846577
+    },
+    "zero_generated_mean_displacement_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_displacement_transport_inner_paired_norm": {
+      "median": 0.17524927722453532,
+      "min": 0.070420331870764,
+      "max": 0.21386055733421777
+    },
+    "zero_generated_mean_displacement_transport_inner_generated_norm": {
+      "median": 0.15993380532711127,
+      "min": 0.09132335028369244,
+      "max": 0.327848852180067
+    },
+    "zero_generated_mean_displacement_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_displacement_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.1030212592259692,
+      "min": 0.13591911361094342,
+      "max": 2.362989102106948
+    },
+    "zero_generated_mean_displacement_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.1880088871328134,
+      "min": 0.6772186862189895,
+      "max": 1.6204683307422718
+    },
+    "zero_generated_mean_displacement_transport_outer_cosine": {
+      "median": 0.9973521169677988,
+      "min": 0.9944584078435452,
+      "max": 0.9990144079325011
+    },
+    "zero_generated_mean_displacement_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_displacement_transport_outer_paired_norm": {
+      "median": 0.42673669524651464,
+      "min": 0.23694178647798245,
+      "max": 0.4874242910957306
+    },
+    "zero_generated_mean_displacement_transport_outer_generated_norm": {
+      "median": 0.3928200885649641,
+      "min": 0.2624187791761053,
+      "max": 0.4708464736888552
+    },
+    "zero_generated_mean_displacement_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_displacement_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.9242265538284515,
+      "min": 1.880398954652139,
+      "max": 2.1013868225053094
+    },
+    "zero_generated_mean_displacement_transport_outer_generated_joint_descent_ratio": {
+      "median": 2.0787344377815167,
+      "min": 1.8979111650175493,
+      "max": 2.133610827208518
+    },
+    "zero_generated_mean_displacement_transport_cosine": {
+      "median": 0.9107259147489797,
+      "min": 0.7804387285483949,
+      "max": 0.956425949190689
+    },
+    "zero_generated_mean_displacement_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_displacement_transport_paired_norm": {
+      "median": 0.46164303330357825,
+      "min": 0.2962898006469201,
+      "max": 0.5322769744535994
+    },
+    "zero_generated_mean_displacement_transport_generated_norm": {
+      "median": 0.4606372961340559,
+      "min": 0.28291460914722705,
+      "max": 0.5737432105576651
+    },
+    "zero_generated_mean_displacement_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_displacement_transport_paired_joint_descent_ratio": {
+      "median": 1.9098548207578978,
+      "min": 1.7452079598033343,
+      "max": 1.9955470546607088
+    },
+    "zero_generated_mean_displacement_transport_generated_joint_descent_ratio": {
+      "median": 1.9052367365315517,
+      "min": 1.8173350821144973,
+      "max": 2.0241515583365906
+    },
+    "zero_generated_mean_total_intensity_inner_cosine": {
+      "median": 0.9806334069014406,
+      "min": 0.8012623346670382,
+      "max": 0.989909667499615
+    },
+    "zero_generated_mean_total_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_total_intensity_inner_paired_norm": {
+      "median": 2.2365059551431585,
+      "min": 1.699743431958638,
+      "max": 3.8154716719952555
+    },
+    "zero_generated_mean_total_intensity_inner_generated_norm": {
+      "median": 1.6950862184749826,
+      "min": 0.8473770963786296,
+      "max": 2.1989769179473604
+    },
+    "zero_generated_mean_total_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_total_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.6232858344242658,
+      "min": 1.4309905402896133,
+      "max": 1.929881663871513
+    },
+    "zero_generated_mean_total_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.485368129341319,
+      "min": 2.0513324681370193,
+      "max": 3.0751747532802347
+    },
+    "zero_generated_mean_total_intensity_outer_cosine": {
+      "median": 0.8850526096755567,
+      "min": 0.15388891074962827,
+      "max": 0.9993461595306423
+    },
+    "zero_generated_mean_total_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_total_intensity_outer_paired_norm": {
+      "median": 1.969110681508892,
+      "min": 1.1034927553131029,
+      "max": 6.009770067090564
+    },
+    "zero_generated_mean_total_intensity_outer_generated_norm": {
+      "median": 5.399645328816511,
+      "min": 1.7442294153004079,
+      "max": 12.538175379324155
+    },
+    "zero_generated_mean_total_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_total_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.185774514932206,
+      "min": 1.1552359242184183,
+      "max": 3.846466023426107
+    },
+    "zero_generated_mean_total_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.305963345823606,
+      "min": 1.1525535855887752,
+      "max": 1.4790043570544549
+    },
+    "zero_generated_mean_total_intensity_cosine": {
+      "median": 0.7306516711671223,
+      "min": 0.6208269635979939,
+      "max": 0.9753009186717387
+    },
+    "zero_generated_mean_total_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_total_intensity_paired_norm": {
+      "median": 3.9086718839937835,
+      "min": 2.267856351898448,
+      "max": 6.245515510651162
+    },
+    "zero_generated_mean_total_intensity_generated_norm": {
+      "median": 5.76657773344745,
+      "min": 2.4948557965125975,
+      "max": 12.566777223542937
+    },
+    "zero_generated_mean_total_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_total_intensity_paired_joint_descent_ratio": {
+      "median": 2.285981762024875,
+      "min": 1.4027482318295075,
+      "max": 2.9624303790395436
+    },
+    "zero_generated_mean_total_intensity_generated_joint_descent_ratio": {
+      "median": 1.4715515957981635,
+      "min": 1.2970282391508625,
+      "max": 2.1354297277584267
+    },
+    "zero_generated_mean_total_transport_inner_cosine": {
+      "median": 0.10552942330429438,
+      "min": -0.34037019920244765,
+      "max": 0.8389382335257317
+    },
+    "zero_generated_mean_total_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_total_transport_inner_paired_norm": {
+      "median": 0.3285652274547525,
+      "min": 0.1648238356166978,
+      "max": 0.6773196972916268
+    },
+    "zero_generated_mean_total_transport_inner_generated_norm": {
+      "median": 0.28133360962522125,
+      "min": 0.17970058384862833,
+      "max": 0.7121470605285432
+    },
+    "zero_generated_mean_total_transport_inner_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_total_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.0009207392226525,
+      "min": 0.48759655930992196,
+      "max": 2.2935723357694844
+    },
+    "zero_generated_mean_total_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.1337354154638632,
+      "min": 0.6520120978700203,
+      "max": 2.3313029252392754
+    },
+    "zero_generated_mean_total_transport_outer_cosine": {
+      "median": 0.9963506303974566,
+      "min": 0.993196148474176,
+      "max": 0.9988505016902154
+    },
+    "zero_generated_mean_total_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_total_transport_outer_paired_norm": {
+      "median": 0.9020783214961016,
+      "min": 0.5227953937879148,
+      "max": 1.040868072527901
+    },
+    "zero_generated_mean_total_transport_outer_generated_norm": {
+      "median": 1.3258207671013342,
+      "min": 0.9175394388847485,
+      "max": 1.6125520973401457
+    },
+    "zero_generated_mean_total_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_total_transport_outer_paired_joint_descent_ratio": {
+      "median": 2.4914066830620705,
+      "min": 2.385276513953973,
+      "max": 2.744274433295874
+    },
+    "zero_generated_mean_total_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.6649968263443649,
+      "min": 1.5662768904969426,
+      "max": 1.7202188983043314
+    },
+    "zero_generated_mean_total_transport_cosine": {
+      "median": 0.943441242391323,
+      "min": 0.652815029567115,
+      "max": 0.9698476969739102
+    },
+    "zero_generated_mean_total_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "zero_generated_mean_total_transport_paired_norm": {
+      "median": 0.9675422327970234,
+      "min": 0.8556149812299231,
+      "max": 1.1385942827287796
+    },
+    "zero_generated_mean_total_transport_generated_norm": {
+      "median": 1.3931313596374655,
+      "min": 0.9362691227288047,
+      "max": 1.762803931937851
+    },
+    "zero_generated_mean_total_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_mean_total_transport_paired_joint_descent_ratio": {
+      "median": 2.385615361928836,
+      "min": 1.7143523295470855,
+      "max": 2.4771518702611837
+    },
+    "zero_generated_mean_total_transport_generated_joint_descent_ratio": {
+      "median": 1.6399213052802444,
+      "min": 1.5633416206782422,
+      "max": 1.6896470049725485
+    },
+    "final11_paired_photometric_loss": {
+      "median": 0.13588367402553558,
+      "min": 0.10822553932666779,
+      "max": 0.16682486236095428
+    },
+    "final11_paired_displacement_loss": {
+      "median": 0.04763980954885483,
+      "min": 0.035967737436294556,
+      "max": 0.06186420097947121
+    },
+    "final11_paired_total_loss": {
+      "median": 0.1866774559020996,
+      "min": 0.14540719985961914,
+      "max": 0.2286890596151352
+    },
+    "final11_generated0_photometric_loss": {
+      "median": 0.1139017790555954,
+      "min": 0.09144704043865204,
+      "max": 0.13538795709609985
+    },
+    "final11_generated0_displacement_loss": {
+      "median": 0.07376633584499359,
+      "min": 0.050757333636283875,
+      "max": 0.08591455221176147
+    },
+    "final11_generated0_total_loss": {
+      "median": 0.18868504464626312,
+      "min": 0.1422043740749359,
+      "max": 0.22130250930786133
+    },
+    "final11_generated1_photometric_loss": {
+      "median": 0.11312664300203323,
+      "min": 0.09174290299415588,
+      "max": 0.1348842978477478
+    },
+    "final11_generated1_displacement_loss": {
+      "median": 0.07502739131450653,
+      "min": 0.05159131437540054,
+      "max": 0.08578482270240784
+    },
+    "final11_generated1_total_loss": {
+      "median": 0.18945547938346863,
+      "min": 0.14486151933670044,
+      "max": 0.22066912055015564
+    },
+    "final11_generated0_photometric_intensity_inner_cosine": {
+      "median": 0.9052307604428607,
+      "min": 0.33365008622179265,
+      "max": 0.9852465816263126
+    },
+    "final11_generated0_photometric_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_intensity_inner_paired_norm": {
+      "median": 1.0651605910443518,
+      "min": 0.4791222754402417,
+      "max": 2.542585045645267
+    },
+    "final11_generated0_photometric_intensity_inner_generated_norm": {
+      "median": 0.9074139154980394,
+      "min": 0.37193820529820387,
+      "max": 1.393099317277892
+    },
+    "final11_generated0_photometric_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_photometric_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.59029967334331,
+      "min": 1.2606516325839008,
+      "max": 2.190323726700769
+    },
+    "final11_generated0_photometric_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.3554436637011538,
+      "min": 1.3851363235759095,
+      "max": 2.9067492402432706
+    },
+    "final11_generated0_photometric_intensity_outer_cosine": {
+      "median": 0.9820238595335595,
+      "min": 0.6087449794426001,
+      "max": 0.9979858393186515
+    },
+    "final11_generated0_photometric_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_intensity_outer_paired_norm": {
+      "median": 1.6632596219356786,
+      "min": 0.37415867760452715,
+      "max": 3.885676484002116
+    },
+    "final11_generated0_photometric_intensity_outer_generated_norm": {
+      "median": 3.3278439878262067,
+      "min": 1.8599299271733563,
+      "max": 8.884700794751929
+    },
+    "final11_generated0_photometric_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_photometric_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.294115887637148,
+      "min": 2.120460336317491,
+      "max": 6.2342814293121185
+    },
+    "final11_generated0_photometric_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.451722659815555,
+      "min": 1.0888037850186056,
+      "max": 1.8496088438411542
+    },
+    "final11_generated0_photometric_intensity_cosine": {
+      "median": 0.9263049031372335,
+      "min": 0.3743773872251143,
+      "max": 0.9552245955365035
+    },
+    "final11_generated0_photometric_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_intensity_paired_norm": {
+      "median": 2.394012481203068,
+      "min": 0.6998618206522114,
+      "max": 4.643621480339023
+    },
+    "final11_generated0_photometric_intensity_generated_norm": {
+      "median": 3.398227207220803,
+      "min": 2.1644554412791197,
+      "max": 8.892482569048195
+    },
+    "final11_generated0_photometric_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_photometric_intensity_paired_joint_descent_ratio": {
+      "median": 2.4208454047392065,
+      "min": 1.8010580699676124,
+      "max": 4.29643161284023
+    },
+    "final11_generated0_photometric_intensity_generated_joint_descent_ratio": {
+      "median": 1.4802501497592608,
+      "min": 1.100176198946543,
+      "max": 2.0683683206096983
+    },
+    "final11_generated0_photometric_transport_inner_cosine": {
+      "median": 0.4521522700020115,
+      "min": -0.8818704237672501,
+      "max": 0.7454712160907828
+    },
+    "final11_generated0_photometric_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_transport_inner_paired_norm": {
+      "median": 0.2655094771621231,
+      "min": 0.09015484360518489,
+      "max": 0.4973989672501149
+    },
+    "final11_generated0_photometric_transport_inner_generated_norm": {
+      "median": 0.1834312591523392,
+      "min": 0.07137054118111573,
+      "max": 0.31856760904681436
+    },
+    "final11_generated0_photometric_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.2596887526844127,
+      "min": -0.353354395058026,
+      "max": 1.6577752875224645
+    },
+    "final11_generated0_photometric_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.72636627621065,
+      "min": 0.4253571369367111,
+      "max": 3.218111424726043
+    },
+    "final11_generated0_photometric_transport_outer_cosine": {
+      "median": 0.7783872636940803,
+      "min": 0.19102571392577328,
+      "max": 0.9893776802176328
+    },
+    "final11_generated0_photometric_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_transport_outer_paired_norm": {
+      "median": 0.006751401367291287,
+      "min": 0.0031336922192145007,
+      "max": 0.04270009144304783
+    },
+    "final11_generated0_photometric_transport_outer_generated_norm": {
+      "median": 0.015835987526463074,
+      "min": 0.007767149322086265,
+      "max": 0.06913345016675704
+    },
+    "final11_generated0_photometric_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_photometric_transport_outer_paired_joint_descent_ratio": {
+      "median": 3.1586500754613356,
+      "min": 1.2989660960915803,
+      "max": 4.2260128596499325
+    },
+    "final11_generated0_photometric_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.266161037058989,
+      "min": 1.0865155890150082,
+      "max": 2.7070439336728835
+    },
+    "final11_generated0_photometric_transport_cosine": {
+      "median": 0.45098712809622654,
+      "min": -0.8770448729292946,
+      "max": 0.741946305032024
+    },
+    "final11_generated0_photometric_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_transport_paired_norm": {
+      "median": 0.2655312574496371,
+      "min": 0.09021839192941072,
+      "max": 0.4974941294608632
+    },
+    "final11_generated0_photometric_transport_generated_norm": {
+      "median": 0.19127890611930606,
+      "min": 0.07357364044573511,
+      "max": 0.3188664675747978
+    },
+    "final11_generated0_photometric_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated0_photometric_transport_paired_joint_descent_ratio": {
+      "median": 1.2804051911502619,
+      "min": -0.3489899307145076,
+      "max": 1.6581101018172153
+    },
+    "final11_generated0_photometric_transport_generated_joint_descent_ratio": {
+      "median": 1.6862632402279358,
+      "min": 0.4297898808450386,
+      "max": 3.1879627228530465
+    },
+    "final11_generated0_displacement_transport_inner_cosine": {
+      "median": 0.023662377507305543,
+      "min": -0.5327769982441998,
+      "max": 0.4867440452328677
+    },
+    "final11_generated0_displacement_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_displacement_transport_inner_paired_norm": {
+      "median": 0.1663478238289481,
+      "min": 0.08162917691842014,
+      "max": 0.2409154237087027
+    },
+    "final11_generated0_displacement_transport_inner_generated_norm": {
+      "median": 0.16239143238838152,
+      "min": 0.0840637534031409,
+      "max": 0.26941355471168477
+    },
+    "final11_generated0_displacement_transport_inner_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated0_displacement_transport_inner_paired_joint_descent_ratio": {
+      "median": 0.9959073626413135,
+      "min": 0.32392591029924195,
+      "max": 1.6013165688194797
+    },
+    "final11_generated0_displacement_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.0521160169005668,
+      "min": 0.5328406314538626,
+      "max": 1.460504901479261
+    },
+    "final11_generated0_displacement_transport_outer_cosine": {
+      "median": 0.8482141257589847,
+      "min": 0.6024136001285536,
+      "max": 0.965012329682945
+    },
+    "final11_generated0_displacement_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_displacement_transport_outer_paired_norm": {
+      "median": 0.04760357018380884,
+      "min": 0.028617831105612338,
+      "max": 0.1199446446392103
+    },
+    "final11_generated0_displacement_transport_outer_generated_norm": {
+      "median": 0.03642015431781671,
+      "min": 0.028722692940940278,
+      "max": 0.058304800507854755
+    },
+    "final11_generated0_displacement_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_displacement_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.6250051823041514,
+      "min": 1.2535225641163894,
+      "max": 2.1691237210860757
+    },
+    "final11_generated0_displacement_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.844733686021279,
+      "min": 1.7561344337254134,
+      "max": 3.867898905716957
+    },
+    "final11_generated0_displacement_transport_cosine": {
+      "median": 0.0759399825882916,
+      "min": -0.37336405561360675,
+      "max": 0.5001149701253618
+    },
+    "final11_generated0_displacement_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_displacement_transport_paired_norm": {
+      "median": 0.18064799517383773,
+      "min": 0.09423368964416583,
+      "max": 0.24361568499818864
+    },
+    "final11_generated0_displacement_transport_generated_norm": {
+      "median": 0.165701015536452,
+      "min": 0.08883528424001144,
+      "max": 0.27565034595415744
+    },
+    "final11_generated0_displacement_transport_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated0_displacement_transport_paired_joint_descent_ratio": {
+      "median": 1.0475187240765498,
+      "min": 0.5893910618073855,
+      "max": 1.5710189466292208
+    },
+    "final11_generated0_displacement_transport_generated_joint_descent_ratio": {
+      "median": 1.0828118896221066,
+      "min": 0.660502475572394,
+      "max": 1.4775266991808504
+    },
+    "final11_generated0_total_intensity_inner_cosine": {
+      "median": 0.905230760435459,
+      "min": 0.3336500866781756,
+      "max": 0.9852465815871002
+    },
+    "final11_generated0_total_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_intensity_inner_paired_norm": {
+      "median": 1.0651605911277442,
+      "min": 0.47912227544024144,
+      "max": 2.5425850441621254
+    },
+    "final11_generated0_total_intensity_inner_generated_norm": {
+      "median": 0.9074139154980394,
+      "min": 0.37193820529820387,
+      "max": 1.393099317277892
+    },
+    "final11_generated0_total_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_total_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.5902996733200108,
+      "min": 1.260651632686606,
+      "max": 2.1903237255030814
+    },
+    "final11_generated0_total_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.3554436640188596,
+      "min": 1.3851363238738372,
+      "max": 2.9067492392596805
+    },
+    "final11_generated0_total_intensity_outer_cosine": {
+      "median": 0.9820238595173152,
+      "min": 0.6087449788704874,
+      "max": 0.9979858393848382
+    },
+    "final11_generated0_total_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_intensity_outer_paired_norm": {
+      "median": 1.6632596217041427,
+      "min": 0.37415867778472006,
+      "max": 3.885676486808767
+    },
+    "final11_generated0_total_intensity_outer_generated_norm": {
+      "median": 3.3278439878192985,
+      "min": 1.8599299271753422,
+      "max": 8.884700794751929
+    },
+    "final11_generated0_total_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_total_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.294115886388129,
+      "min": 2.1204603370050297,
+      "max": 6.2342814273548495
+    },
+    "final11_generated0_total_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.451722659963719,
+      "min": 1.0888037849779133,
+      "max": 1.8496088433155502
+    },
+    "final11_generated0_total_intensity_cosine": {
+      "median": 0.9263049032287254,
+      "min": 0.37437738722896907,
+      "max": 0.9552245955686778
+    },
+    "final11_generated0_total_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_intensity_paired_norm": {
+      "median": 2.3940124809153396,
+      "min": 0.6998618204515047,
+      "max": 4.64362148187548
+    },
+    "final11_generated0_total_intensity_generated_norm": {
+      "median": 3.39822720724987,
+      "min": 2.1644554412808263,
+      "max": 8.892482569048195
+    },
+    "final11_generated0_total_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_total_intensity_paired_joint_descent_ratio": {
+      "median": 2.4208454049013035,
+      "min": 1.80105807009557,
+      "max": 4.296431612940837
+    },
+    "final11_generated0_total_intensity_generated_joint_descent_ratio": {
+      "median": 1.4802501498930931,
+      "min": 1.1001761989188459,
+      "max": 2.068368320214271
+    },
+    "final11_generated0_total_transport_inner_cosine": {
+      "median": 0.01850869571568464,
+      "min": -0.4271311269968602,
+      "max": 0.6330685711936038
+    },
+    "final11_generated0_total_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_transport_inner_paired_norm": {
+      "median": 0.42384686642645175,
+      "min": 0.09415022789667936,
+      "max": 0.7353464273849852
+    },
+    "final11_generated0_total_transport_inner_generated_norm": {
+      "median": 0.32217839492445316,
+      "min": 0.1411356593647043,
+      "max": 0.4783939590244524
+    },
+    "final11_generated0_total_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.0085196452610121,
+      "min": 0.14198319123145042,
+      "max": 1.564969719506364
+    },
+    "final11_generated0_total_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.0527256337820423,
+      "min": 0.6468413925071927,
+      "max": 2.2800046467206103
+    },
+    "final11_generated0_total_transport_outer_cosine": {
+      "median": 0.8235478416901761,
+      "min": 0.6318805506797571,
+      "max": 0.9653425488466523
+    },
+    "final11_generated0_total_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_transport_outer_paired_norm": {
+      "median": 0.046972609857637015,
+      "min": 0.028696113958261542,
+      "max": 0.14196012662996982
+    },
+    "final11_generated0_total_transport_outer_generated_norm": {
+      "median": 0.040668075218113366,
+      "min": 0.0335488448349471,
+      "max": 0.10615632074997987
+    },
+    "final11_generated0_total_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated0_total_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.7611485264193831,
+      "min": 1.2607660704157146,
+      "max": 2.235954443913599
+    },
+    "final11_generated0_total_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.8781802885345753,
+      "min": 1.5191871495889846,
+      "max": 3.868681751789714
+    },
+    "final11_generated0_total_transport_cosine": {
+      "median": 0.10522952117399631,
+      "min": -0.40198267760228024,
+      "max": 0.6339885153541486
+    },
+    "final11_generated0_total_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_transport_paired_norm": {
+      "median": 0.4369911154937729,
+      "min": 0.10497579855507977,
+      "max": 0.7360933843445885
+    },
+    "final11_generated0_total_transport_generated_norm": {
+      "median": 0.3312995000185222,
+      "min": 0.14696680330477,
+      "max": 0.4822615761952699
+    },
+    "final11_generated0_total_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated0_total_transport_paired_joint_descent_ratio": {
+      "median": 1.0554903208165172,
+      "min": 0.4175920073163743,
+      "max": 1.566059991392621
+    },
+    "final11_generated0_total_transport_generated_joint_descent_ratio": {
+      "median": 1.2538311481231807,
+      "min": 0.7225483250191633,
+      "max": 2.269799777109869
+    },
+    "final11_generated1_photometric_intensity_inner_cosine": {
+      "median": 0.8975186912383488,
+      "min": 0.19233133500366678,
+      "max": 0.9749209712410509
+    },
+    "final11_generated1_photometric_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_intensity_inner_paired_norm": {
+      "median": 1.0651605910443518,
+      "min": 0.4791222754402417,
+      "max": 2.542585045645267
+    },
+    "final11_generated1_photometric_intensity_inner_generated_norm": {
+      "median": 0.7725551034630349,
+      "min": 0.2430460915374751,
+      "max": 1.2154585961714521
+    },
+    "final11_generated1_photometric_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_photometric_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.4783300579141132,
+      "min": 1.1413145098341542,
+      "max": 1.8593943265842479
+    },
+    "final11_generated1_photometric_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.6106371980862635,
+      "min": 1.2617660597464868,
+      "max": 3.0531498348010664
+    },
+    "final11_generated1_photometric_intensity_outer_cosine": {
+      "median": 0.9586663957746384,
+      "min": 0.6365157123076862,
+      "max": 0.9980437622074438
+    },
+    "final11_generated1_photometric_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_intensity_outer_paired_norm": {
+      "median": 1.6632596219356786,
+      "min": 0.37415867760452715,
+      "max": 3.885676484002116
+    },
+    "final11_generated1_photometric_intensity_outer_generated_norm": {
+      "median": 3.26205365494996,
+      "min": 1.1100322681627082,
+      "max": 8.77395537786757
+    },
+    "final11_generated1_photometric_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_photometric_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.3076068700025014,
+      "min": 1.6399367968481708,
+      "max": 6.962471584705486
+    },
+    "final11_generated1_photometric_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.497757096331951,
+      "min": 1.0898011715693963,
+      "max": 2.362327670616752
+    },
+    "final11_generated1_photometric_intensity_cosine": {
+      "median": 0.9349284114128255,
+      "min": 0.36209714665044357,
+      "max": 0.9551964190613099
+    },
+    "final11_generated1_photometric_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_intensity_paired_norm": {
+      "median": 2.394012481203068,
+      "min": 0.6998618206522114,
+      "max": 4.643621480339023
+    },
+    "final11_generated1_photometric_intensity_generated_norm": {
+      "median": 3.2835477955429804,
+      "min": 1.4857154805187454,
+      "max": 8.781610893824734
+    },
+    "final11_generated1_photometric_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_photometric_intensity_paired_joint_descent_ratio": {
+      "median": 2.2754488722564643,
+      "min": 1.5620276720723076,
+      "max": 4.547032271660774
+    },
+    "final11_generated1_photometric_intensity_generated_joint_descent_ratio": {
+      "median": 1.527481686268581,
+      "min": 1.0942976744642363,
+      "max": 2.5908920188054467
+    },
+    "final11_generated1_photometric_transport_inner_cosine": {
+      "median": 0.22690333549307934,
+      "min": -0.7976558718861513,
+      "max": 0.7602427202373468
+    },
+    "final11_generated1_photometric_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_transport_inner_paired_norm": {
+      "median": 0.2655094771621231,
+      "min": 0.09015484360518489,
+      "max": 0.4973989672501149
+    },
+    "final11_generated1_photometric_transport_inner_generated_norm": {
+      "median": 0.1351245281972932,
+      "min": 0.0700890073174544,
+      "max": 0.324919146203871
+    },
+    "final11_generated1_photometric_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.0372225479578892,
+      "min": 0.2688335494296537,
+      "max": 1.821699864556315
+    },
+    "final11_generated1_photometric_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.4106569060691327,
+      "min": 0.12980841850970357,
+      "max": 3.696392922302217
+    },
+    "final11_generated1_photometric_transport_outer_cosine": {
+      "median": 0.7030684411572512,
+      "min": 0.024524738188263805,
+      "max": 0.9876628388029053
+    },
+    "final11_generated1_photometric_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_transport_outer_paired_norm": {
+      "median": 0.006751401367291287,
+      "min": 0.0031336922192145007,
+      "max": 0.04270009144304783
+    },
+    "final11_generated1_photometric_transport_outer_generated_norm": {
+      "median": 0.017740867910627522,
+      "min": 0.006173201442757932,
+      "max": 0.06941171357684593
+    },
+    "final11_generated1_photometric_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_photometric_transport_outer_paired_joint_descent_ratio": {
+      "median": 2.8956781917856382,
+      "min": 1.0494807956452274,
+      "max": 4.3618760188442245
+    },
+    "final11_generated1_photometric_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.3047042727963944,
+      "min": 1.0121554792189542,
+      "max": 2.2614273010212993
+    },
+    "final11_generated1_photometric_transport_cosine": {
+      "median": 0.22738826046874255,
+      "min": -0.7859718068487862,
+      "max": 0.7599972340721883
+    },
+    "final11_generated1_photometric_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_transport_paired_norm": {
+      "median": 0.2655312574496371,
+      "min": 0.09021839192941072,
+      "max": 0.4974941294608632
+    },
+    "final11_generated1_photometric_transport_generated_norm": {
+      "median": 0.1476227470241956,
+      "min": 0.07284093662609689,
+      "max": 0.32500293976434325
+    },
+    "final11_generated1_photometric_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated1_photometric_transport_paired_joint_descent_ratio": {
+      "median": 1.0387554092855287,
+      "min": 0.2719111017272184,
+      "max": 1.8215855622829875
+    },
+    "final11_generated1_photometric_transport_generated_joint_descent_ratio": {
+      "median": 1.3938135183721574,
+      "min": 0.1515436059708984,
+      "max": 3.590015135558894
+    },
+    "final11_generated1_displacement_transport_inner_cosine": {
+      "median": -0.16149468615411602,
+      "min": -0.7418402956487805,
+      "max": 0.5641391441554918
+    },
+    "final11_generated1_displacement_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_displacement_transport_inner_paired_norm": {
+      "median": 0.1663478238289481,
+      "min": 0.08162917691842014,
+      "max": 0.2409154237087027
+    },
+    "final11_generated1_displacement_transport_inner_generated_norm": {
+      "median": 0.1670648172669817,
+      "min": 0.0780396777043278,
+      "max": 0.2566744404234458
+    },
+    "final11_generated1_displacement_transport_inner_opposed": {
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated1_displacement_transport_inner_paired_joint_descent_ratio": {
+      "median": 0.8439838503993453,
+      "min": -0.06413384420523463,
+      "max": 1.661155013247389
+    },
+    "final11_generated1_displacement_transport_inner_generated_joint_descent_ratio": {
+      "median": 0.7656650908413085,
+      "min": -0.11216239379194247,
+      "max": 1.4813590876447125
+    },
+    "final11_generated1_displacement_transport_outer_cosine": {
+      "median": 0.8071960503873103,
+      "min": 0.5337369788368109,
+      "max": 0.966212964200905
+    },
+    "final11_generated1_displacement_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_displacement_transport_outer_paired_norm": {
+      "median": 0.04760357018380884,
+      "min": 0.028617831105612338,
+      "max": 0.1199446446392103
+    },
+    "final11_generated1_displacement_transport_outer_generated_norm": {
+      "median": 0.035363449566439165,
+      "min": 0.02491204011833547,
+      "max": 0.0657881601369623
+    },
+    "final11_generated1_displacement_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_displacement_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.5125530548808142,
+      "min": 1.1868757769804803,
+      "max": 2.3208207940909507
+    },
+    "final11_generated1_displacement_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.8132427382170864,
+      "min": 1.6707915341632933,
+      "max": 3.8101658553322393
+    },
+    "final11_generated1_displacement_transport_cosine": {
+      "median": -0.047653733518174625,
+      "min": -0.6947663141526218,
+      "max": 0.5673730259382436
+    },
+    "final11_generated1_displacement_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_displacement_transport_paired_norm": {
+      "median": 0.18064799517383773,
+      "min": 0.09423368964416583,
+      "max": 0.24361568499818864
+    },
+    "final11_generated1_displacement_transport_generated_norm": {
+      "median": 0.17325545139939177,
+      "min": 0.08191947899646893,
+      "max": 0.2593118860728044
+    },
+    "final11_generated1_displacement_transport_opposed": {
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated1_displacement_transport_paired_joint_descent_ratio": {
+      "median": 0.9569311391866571,
+      "min": 0.31473931909969444,
+      "max": 1.6569789371152044
+    },
+    "final11_generated1_displacement_transport_generated_joint_descent_ratio": {
+      "median": 0.9467838180767891,
+      "min": -0.03085069170065335,
+      "max": 1.4899885405395725
+    },
+    "final11_generated1_total_intensity_inner_cosine": {
+      "median": 0.8975186913420612,
+      "min": 0.19233133537599803,
+      "max": 0.9749209712351042
+    },
+    "final11_generated1_total_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_intensity_inner_paired_norm": {
+      "median": 1.0651605911277442,
+      "min": 0.47912227544024144,
+      "max": 2.5425850441621254
+    },
+    "final11_generated1_total_intensity_inner_generated_norm": {
+      "median": 0.772555103502824,
+      "min": 0.24304609157069584,
+      "max": 1.2154585961690758
+    },
+    "final11_generated1_total_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_total_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.4783300580686753,
+      "min": 1.1413145101917037,
+      "max": 1.8593943264798185
+    },
+    "final11_generated1_total_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.6106371981043788,
+      "min": 1.2617660600976723,
+      "max": 3.0531498338020753
+    },
+    "final11_generated1_total_intensity_outer_cosine": {
+      "median": 0.9586663957662264,
+      "min": 0.636515711707795,
+      "max": 0.9980437622762642
+    },
+    "final11_generated1_total_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_intensity_outer_paired_norm": {
+      "median": 1.6632596217041427,
+      "min": 0.37415867778472006,
+      "max": 3.885676486808767
+    },
+    "final11_generated1_total_intensity_outer_generated_norm": {
+      "median": 3.262053654949975,
+      "min": 1.1100322679822217,
+      "max": 8.77395537784122
+    },
+    "final11_generated1_total_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_total_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.3076068689648723,
+      "min": 1.639936797120453,
+      "max": 6.962471582089348
+    },
+    "final11_generated1_total_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.497757096650004,
+      "min": 1.08980117152801,
+      "max": 2.362327669963579
+    },
+    "final11_generated1_total_intensity_cosine": {
+      "median": 0.9349284114395344,
+      "min": 0.3620971466347816,
+      "max": 0.9551964190918372
+    },
+    "final11_generated1_total_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_intensity_paired_norm": {
+      "median": 2.3940124809153396,
+      "min": 0.6998618204515047,
+      "max": 4.64362148187548
+    },
+    "final11_generated1_total_intensity_generated_norm": {
+      "median": 3.2835477955440364,
+      "min": 1.4857154803843198,
+      "max": 8.781610893798407
+    },
+    "final11_generated1_total_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_total_intensity_paired_joint_descent_ratio": {
+      "median": 2.275448872426503,
+      "min": 1.5620276721484458,
+      "max": 4.547032271755388
+    },
+    "final11_generated1_total_intensity_generated_joint_descent_ratio": {
+      "median": 1.5274816865534415,
+      "min": 1.0942976744331152,
+      "max": 2.5908920184684106
+    },
+    "final11_generated1_total_transport_inner_cosine": {
+      "median": -0.23752462724930448,
+      "min": -0.653469941704207,
+      "max": 0.6972262920253514
+    },
+    "final11_generated1_total_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_transport_inner_paired_norm": {
+      "median": 0.42384686642645175,
+      "min": 0.09415022789667936,
+      "max": 0.7353464273849852
+    },
+    "final11_generated1_total_transport_inner_generated_norm": {
+      "median": 0.31425494036522483,
+      "min": 0.13494364177385024,
+      "max": 0.5030044342731013
+    },
+    "final11_generated1_total_transport_inner_opposed": {
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_transport_inner_paired_joint_descent_ratio": {
+      "median": 0.9034973656294378,
+      "min": -0.09575364934587988,
+      "max": 1.7682660057816957
+    },
+    "final11_generated1_total_transport_inner_generated_joint_descent_ratio": {
+      "median": 0.8041248867928545,
+      "min": -0.32964500862408924,
+      "max": 1.6327554501084534
+    },
+    "final11_generated1_total_transport_outer_cosine": {
+      "median": 0.7475383332246179,
+      "min": 0.487710909397056,
+      "max": 0.9809298405786067
+    },
+    "final11_generated1_total_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_transport_outer_paired_norm": {
+      "median": 0.046972609857637015,
+      "min": 0.028696113958261542,
+      "max": 0.14196012662996982
+    },
+    "final11_generated1_total_transport_outer_generated_norm": {
+      "median": 0.0429556926917868,
+      "min": 0.02944674773449687,
+      "max": 0.1116381508144766
+    },
+    "final11_generated1_total_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated1_total_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.7384802679376414,
+      "min": 1.2027662110980808,
+      "max": 2.3630484303200934
+    },
+    "final11_generated1_total_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.8679862502093076,
+      "min": 1.337128643618305,
+      "max": 3.6018917810042916
+    },
+    "final11_generated1_total_transport_cosine": {
+      "median": -0.1542807013380774,
+      "min": -0.49770622392273905,
+      "max": 0.6971348836748883
+    },
+    "final11_generated1_total_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_transport_paired_norm": {
+      "median": 0.4369911154937729,
+      "min": 0.10497579855507977,
+      "max": 0.7360933843445885
+    },
+    "final11_generated1_total_transport_generated_norm": {
+      "median": 0.3265145797888301,
+      "min": 0.1401785935602924,
+      "max": 0.5038656287647945
+    },
+    "final11_generated1_total_transport_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated1_total_transport_paired_joint_descent_ratio": {
+      "median": 0.9374316490580701,
+      "min": 0.2312132905240458,
+      "max": 1.767249460683456
+    },
+    "final11_generated1_total_transport_generated_joint_descent_ratio": {
+      "median": 0.9150882737121941,
+      "min": -0.27303645462706666,
+      "max": 1.7151077595166104
+    },
+    "final11_generated_mean_photometric_intensity_inner_cosine": {
+      "median": 0.9096801597039891,
+      "min": 0.270413625818237,
+      "max": 0.9796937300208799
+    },
+    "final11_generated_mean_photometric_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_intensity_inner_paired_norm": {
+      "median": 1.0651605910443518,
+      "min": 0.4791222754402417,
+      "max": 2.542585045645267
+    },
+    "final11_generated_mean_photometric_intensity_inner_generated_norm": {
+      "median": 0.8635484018251027,
+      "min": 0.31219874944399506,
+      "max": 1.3028657074098222
+    },
+    "final11_generated_mean_photometric_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_photometric_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.5528418961689399,
+      "min": 1.2151806018270803,
+      "max": 1.9767658521122284
+    },
+    "final11_generated_mean_photometric_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.4828845844849345,
+      "min": 1.339823982307326,
+      "max": 3.0700381561312384
+    },
+    "final11_generated_mean_photometric_intensity_outer_cosine": {
+      "median": 0.9739778883381423,
+      "min": 0.6234913374750595,
+      "max": 0.9980682207296122
+    },
+    "final11_generated_mean_photometric_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_intensity_outer_paired_norm": {
+      "median": 1.6632596219356786,
+      "min": 0.37415867760452715,
+      "max": 3.885676484002116
+    },
+    "final11_generated_mean_photometric_intensity_outer_generated_norm": {
+      "median": 3.243619847275471,
+      "min": 1.4804562984678877,
+      "max": 8.829166999074735
+    },
+    "final11_generated_mean_photometric_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_photometric_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.3246611916672837,
+      "min": 1.8801985672079766,
+      "max": 6.598376525763456
+    },
+    "final11_generated_mean_photometric_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.482788243467258,
+      "min": 1.0895246109467438,
+      "max": 2.053428770640113
+    },
+    "final11_generated_mean_photometric_intensity_cosine": {
+      "median": 0.9357856167235694,
+      "min": 0.36863969127730095,
+      "max": 0.9554659544382998
+    },
+    "final11_generated_mean_photometric_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_intensity_paired_norm": {
+      "median": 2.394012481203068,
+      "min": 0.6998618206522114,
+      "max": 4.643621480339023
+    },
+    "final11_generated_mean_photometric_intensity_generated_norm": {
+      "median": 3.3446004908183955,
+      "min": 1.812879917390835,
+      "max": 8.83468493816869
+    },
+    "final11_generated_mean_photometric_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_photometric_intensity_paired_joint_descent_ratio": {
+      "median": 2.3322186710744313,
+      "min": 1.6815428707791888,
+      "max": 4.421731952434115
+    },
+    "final11_generated_mean_photometric_intensity_generated_joint_descent_ratio": {
+      "median": 1.513033072105085,
+      "min": 1.0974316676164095,
+      "max": 2.2957147550206303
+    },
+    "final11_generated_mean_photometric_transport_inner_cosine": {
+      "median": 0.44730920702280863,
+      "min": -0.8773317515182154,
+      "max": 0.7413475472738253
+    },
+    "final11_generated_mean_photometric_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_transport_inner_paired_norm": {
+      "median": 0.2655094771621231,
+      "min": 0.09015484360518489,
+      "max": 0.4973989672501149
+    },
+    "final11_generated_mean_photometric_transport_inner_generated_norm": {
+      "median": 0.1538311162291245,
+      "min": 0.07049396377398459,
+      "max": 0.28741062701233555
+    },
+    "final11_generated_mean_photometric_transport_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.1278366205983132,
+      "min": -0.04226041899987113,
+      "max": 1.7087781470846246
+    },
+    "final11_generated_mean_photometric_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.7520112498763218,
+      "min": 0.26149838544131193,
+      "max": 3.4695603124342855
+    },
+    "final11_generated_mean_photometric_transport_outer_cosine": {
+      "median": 0.7408477023990088,
+      "min": 0.11379778803993006,
+      "max": 0.9887903070983324
+    },
+    "final11_generated_mean_photometric_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_transport_outer_paired_norm": {
+      "median": 0.006751401367291287,
+      "min": 0.0031336922192145007,
+      "max": 0.04270009144304783
+    },
+    "final11_generated_mean_photometric_transport_outer_generated_norm": {
+      "median": 0.016671314851205005,
+      "min": 0.006861613052537824,
+      "max": 0.06860528026663126
+    },
+    "final11_generated_mean_photometric_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_photometric_transport_outer_paired_joint_descent_ratio": {
+      "median": 3.0787490800375066,
+      "min": 1.2356320014381144,
+      "max": 4.221886638919746
+    },
+    "final11_generated_mean_photometric_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.2743071556521608,
+      "min": 1.054958309922865,
+      "max": 2.4920337174551483
+    },
+    "final11_generated_mean_photometric_transport_cosine": {
+      "median": 0.44675892058974037,
+      "min": -0.8698730099275529,
+      "max": 0.741071910714374
+    },
+    "final11_generated_mean_photometric_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_transport_paired_norm": {
+      "median": 0.2655312574496371,
+      "min": 0.09021839192941072,
+      "max": 0.4974941294608632
+    },
+    "final11_generated_mean_photometric_transport_generated_norm": {
+      "median": 0.16352287599239596,
+      "min": 0.07292695354689159,
+      "max": 0.2875103970333368
+    },
+    "final11_generated_mean_photometric_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_photometric_transport_paired_joint_descent_ratio": {
+      "median": 1.1294232667762851,
+      "min": -0.03853941068302419,
+      "max": 1.708708112968348
+    },
+    "final11_generated_mean_photometric_transport_generated_joint_descent_ratio": {
+      "median": 1.7194259045330007,
+      "min": 0.2714007329748135,
+      "max": 3.4054238181360574
+    },
+    "final11_generated_mean_displacement_transport_inner_cosine": {
+      "median": -0.11243282554086922,
+      "min": -0.6020211620282047,
+      "max": 0.5250765619237476
+    },
+    "final11_generated_mean_displacement_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_displacement_transport_inner_paired_norm": {
+      "median": 0.1663478238289481,
+      "min": 0.08162917691842014,
+      "max": 0.2409154237087027
+    },
+    "final11_generated_mean_displacement_transport_inner_generated_norm": {
+      "median": 0.15947999452239925,
+      "min": 0.08081327668777154,
+      "max": 0.2566055621251037
+    },
+    "final11_generated_mean_displacement_transport_inner_opposed": {
+      "median": 1.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_displacement_transport_inner_paired_joint_descent_ratio": {
+      "median": 0.8974424207497571,
+      "min": 0.12989603805167926,
+      "max": 1.5778146970558278
+    },
+    "final11_generated_mean_displacement_transport_inner_generated_joint_descent_ratio": {
+      "median": 0.7985280055659975,
+      "min": 0.06073928992859067,
+      "max": 1.4771519265371416
+    },
+    "final11_generated_mean_displacement_transport_outer_cosine": {
+      "median": 0.8355259424614103,
+      "min": 0.5735248530071874,
+      "max": 0.9684804107631894
+    },
+    "final11_generated_mean_displacement_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_displacement_transport_outer_paired_norm": {
+      "median": 0.04760357018380884,
+      "min": 0.028617831105612338,
+      "max": 0.1199446446392103
+    },
+    "final11_generated_mean_displacement_transport_outer_generated_norm": {
+      "median": 0.03527469510342346,
+      "min": 0.026567665524650508,
+      "max": 0.06186507418726193
+    },
+    "final11_generated_mean_displacement_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_displacement_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.562931319022074,
+      "min": 1.2201991699988464,
+      "max": 2.24497226108464
+    },
+    "final11_generated_mean_displacement_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.8936975963768945,
+      "min": 1.7272168852927954,
+      "max": 3.9114304376720326
+    },
+    "final11_generated_mean_displacement_transport_cosine": {
+      "median": 0.0009044537407385759,
+      "min": -0.43878777758688425,
+      "max": 0.534658187748298
+    },
+    "final11_generated_mean_displacement_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_displacement_transport_paired_norm": {
+      "median": 0.18064799517383773,
+      "min": 0.09423368964416583,
+      "max": 0.24361568499818864
+    },
+    "final11_generated_mean_displacement_transport_generated_norm": {
+      "median": 0.16347307721615223,
+      "min": 0.08506836392245958,
+      "max": 0.26395776540525545
+    },
+    "final11_generated_mean_displacement_transport_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_displacement_transport_paired_joint_descent_ratio": {
+      "median": 1.01794097823621,
+      "min": 0.45206519408833984,
+      "max": 1.582567019629453
+    },
+    "final11_generated_mean_displacement_transport_generated_joint_descent_ratio": {
+      "median": 0.9801767589736247,
+      "min": 0.21620067820056424,
+      "max": 1.4906892565049727
+    },
+    "final11_generated_mean_total_intensity_inner_cosine": {
+      "median": 0.9096801597183137,
+      "min": 0.27041362623856,
+      "max": 0.9796937299694178
+    },
+    "final11_generated_mean_total_intensity_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_intensity_inner_paired_norm": {
+      "median": 1.0651605911277442,
+      "min": 0.47912227544024144,
+      "max": 2.5425850441621254
+    },
+    "final11_generated_mean_total_intensity_inner_generated_norm": {
+      "median": 0.8635484018678052,
+      "min": 0.31219874944399506,
+      "max": 1.3028657074072043
+    },
+    "final11_generated_mean_total_intensity_inner_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_total_intensity_inner_paired_joint_descent_ratio": {
+      "median": 1.5528418961434043,
+      "min": 1.2151806022894291,
+      "max": 1.976765851009679
+    },
+    "final11_generated_mean_total_intensity_inner_generated_joint_descent_ratio": {
+      "median": 2.482884584445708,
+      "min": 1.3398239826335865,
+      "max": 3.070038156512214
+    },
+    "final11_generated_mean_total_intensity_outer_cosine": {
+      "median": 0.9739778883321757,
+      "min": 0.6234913368882333,
+      "max": 0.9980682207979222
+    },
+    "final11_generated_mean_total_intensity_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_intensity_outer_paired_norm": {
+      "median": 1.6632596217041427,
+      "min": 0.37415867778472006,
+      "max": 3.885676486808767
+    },
+    "final11_generated_mean_total_intensity_outer_generated_norm": {
+      "median": 3.2436198472769706,
+      "min": 1.4804562984663903,
+      "max": 8.829166999049695
+    },
+    "final11_generated_mean_total_intensity_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_total_intensity_outer_paired_joint_descent_ratio": {
+      "median": 3.324661189830688,
+      "min": 1.880198567761716,
+      "max": 6.5983765232968015
+    },
+    "final11_generated_mean_total_intensity_outer_generated_joint_descent_ratio": {
+      "median": 1.4827882435207733,
+      "min": 1.0895246109055985,
+      "max": 2.053428770009111
+    },
+    "final11_generated_mean_total_intensity_cosine": {
+      "median": 0.9357856166948028,
+      "min": 0.36863969127125695,
+      "max": 0.9554659544692415
+    },
+    "final11_generated_mean_total_intensity_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_intensity_paired_norm": {
+      "median": 2.3940124809153396,
+      "min": 0.6998618204515047,
+      "max": 4.64362148187548
+    },
+    "final11_generated_mean_total_intensity_generated_norm": {
+      "median": 3.344600490819941,
+      "min": 1.8128799173900403,
+      "max": 8.834684938143667
+    },
+    "final11_generated_mean_total_intensity_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_total_intensity_paired_joint_descent_ratio": {
+      "median": 2.3322186712304678,
+      "min": 1.681542870912557,
+      "max": 4.421731952406341
+    },
+    "final11_generated_mean_total_intensity_generated_joint_descent_ratio": {
+      "median": 1.5130330721697332,
+      "min": 1.0974316675868705,
+      "max": 2.295714754590817
+    },
+    "final11_generated_mean_total_transport_inner_cosine": {
+      "median": 0.026959854565907826,
+      "min": -0.49435987917575147,
+      "max": 0.6703546856325184
+    },
+    "final11_generated_mean_total_transport_inner_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_transport_inner_paired_norm": {
+      "median": 0.42384686642645175,
+      "min": 0.09415022789667936,
+      "max": 0.7353464273849852
+    },
+    "final11_generated_mean_total_transport_inner_generated_norm": {
+      "median": 0.29565224841558957,
+      "min": 0.13755112725686153,
+      "max": 0.4565864014185233
+    },
+    "final11_generated_mean_total_transport_inner_opposed": {
+      "median": 0.5,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_transport_inner_paired_joint_descent_ratio": {
+      "median": 1.0027522565874274,
+      "min": 0.023114776726347687,
+      "max": 1.666617860093906
+    },
+    "final11_generated_mean_total_transport_inner_generated_joint_descent_ratio": {
+      "median": 1.1449521455643175,
+      "min": 0.5274229959517677,
+      "max": 1.674112458502341
+    },
+    "final11_generated_mean_total_transport_outer_cosine": {
+      "median": 0.7929109992537482,
+      "min": 0.5625653150819343,
+      "max": 0.974396458353412
+    },
+    "final11_generated_mean_total_transport_outer_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_transport_outer_paired_norm": {
+      "median": 0.046972609857637015,
+      "min": 0.028696113958261542,
+      "max": 0.14196012662996982
+    },
+    "final11_generated_mean_total_transport_outer_generated_norm": {
+      "median": 0.0412506629003323,
+      "min": 0.030096240612087984,
+      "max": 0.10877831325327228
+    },
+    "final11_generated_mean_total_transport_outer_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final11_generated_mean_total_transport_outer_paired_joint_descent_ratio": {
+      "median": 1.7419671575500764,
+      "min": 1.2317661407221867,
+      "max": 2.2995014391874857
+    },
+    "final11_generated_mean_total_transport_outer_generated_joint_descent_ratio": {
+      "median": 1.9227651876091518,
+      "min": 1.4292451632720309,
+      "max": 3.808686886658681
+    },
+    "final11_generated_mean_total_transport_cosine": {
+      "median": 0.11365022364305541,
+      "min": -0.4012500052486295,
+      "max": 0.6708683170111457
+    },
+    "final11_generated_mean_total_transport_cosine_defined": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_transport_paired_norm": {
+      "median": 0.4369911154937729,
+      "min": 0.10497579855507977,
+      "max": 0.7360933843445885
+    },
+    "final11_generated_mean_total_transport_generated_norm": {
+      "median": 0.31401902850766317,
+      "min": 0.14298721498828912,
+      "max": 0.46103002107347474
+    },
+    "final11_generated_mean_total_transport_opposed": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 1.0
+    },
+    "final11_generated_mean_total_transport_paired_joint_descent_ratio": {
+      "median": 1.0436385202350063,
+      "min": 0.326299069567308,
+      "max": 1.66665472352366
+    },
+    "final11_generated_mean_total_transport_generated_joint_descent_ratio": {
+      "median": 1.335422394859378,
+      "min": 0.6620337769827822,
+      "max": 1.6751085425308532
+    }
+  },
+  "opposed_source_counts": {
+    "zero_generated0_photometric_intensity_inner_opposed": 0,
+    "zero_generated0_photometric_intensity_outer_opposed": 0,
+    "zero_generated0_photometric_intensity_opposed": 0,
+    "zero_generated0_photometric_transport_inner_opposed": 3,
+    "zero_generated0_photometric_transport_outer_opposed": 0,
+    "zero_generated0_photometric_transport_opposed": 0,
+    "zero_generated0_displacement_transport_inner_opposed": 4,
+    "zero_generated0_displacement_transport_outer_opposed": 0,
+    "zero_generated0_displacement_transport_opposed": 0,
+    "zero_generated0_total_intensity_inner_opposed": 0,
+    "zero_generated0_total_intensity_outer_opposed": 0,
+    "zero_generated0_total_intensity_opposed": 0,
+    "zero_generated0_total_transport_inner_opposed": 3,
+    "zero_generated0_total_transport_outer_opposed": 0,
+    "zero_generated0_total_transport_opposed": 0,
+    "zero_generated1_photometric_intensity_inner_opposed": 0,
+    "zero_generated1_photometric_intensity_outer_opposed": 1,
+    "zero_generated1_photometric_intensity_opposed": 0,
+    "zero_generated1_photometric_transport_inner_opposed": 2,
+    "zero_generated1_photometric_transport_outer_opposed": 0,
+    "zero_generated1_photometric_transport_opposed": 0,
+    "zero_generated1_displacement_transport_inner_opposed": 2,
+    "zero_generated1_displacement_transport_outer_opposed": 0,
+    "zero_generated1_displacement_transport_opposed": 0,
+    "zero_generated1_total_intensity_inner_opposed": 0,
+    "zero_generated1_total_intensity_outer_opposed": 1,
+    "zero_generated1_total_intensity_opposed": 0,
+    "zero_generated1_total_transport_inner_opposed": 3,
+    "zero_generated1_total_transport_outer_opposed": 0,
+    "zero_generated1_total_transport_opposed": 0,
+    "zero_generated_mean_photometric_intensity_inner_opposed": 0,
+    "zero_generated_mean_photometric_intensity_outer_opposed": 0,
+    "zero_generated_mean_photometric_intensity_opposed": 0,
+    "zero_generated_mean_photometric_transport_inner_opposed": 4,
+    "zero_generated_mean_photometric_transport_outer_opposed": 0,
+    "zero_generated_mean_photometric_transport_opposed": 0,
+    "zero_generated_mean_displacement_transport_inner_opposed": 3,
+    "zero_generated_mean_displacement_transport_outer_opposed": 0,
+    "zero_generated_mean_displacement_transport_opposed": 0,
+    "zero_generated_mean_total_intensity_inner_opposed": 0,
+    "zero_generated_mean_total_intensity_outer_opposed": 0,
+    "zero_generated_mean_total_intensity_opposed": 0,
+    "zero_generated_mean_total_transport_inner_opposed": 4,
+    "zero_generated_mean_total_transport_outer_opposed": 0,
+    "zero_generated_mean_total_transport_opposed": 0,
+    "final11_generated0_photometric_intensity_inner_opposed": 0,
+    "final11_generated0_photometric_intensity_outer_opposed": 0,
+    "final11_generated0_photometric_intensity_opposed": 0,
+    "final11_generated0_photometric_transport_inner_opposed": 2,
+    "final11_generated0_photometric_transport_outer_opposed": 0,
+    "final11_generated0_photometric_transport_opposed": 2,
+    "final11_generated0_displacement_transport_inner_opposed": 4,
+    "final11_generated0_displacement_transport_outer_opposed": 0,
+    "final11_generated0_displacement_transport_opposed": 4,
+    "final11_generated0_total_intensity_inner_opposed": 0,
+    "final11_generated0_total_intensity_outer_opposed": 0,
+    "final11_generated0_total_intensity_opposed": 0,
+    "final11_generated0_total_transport_inner_opposed": 3,
+    "final11_generated0_total_transport_outer_opposed": 0,
+    "final11_generated0_total_transport_opposed": 3,
+    "final11_generated1_photometric_intensity_inner_opposed": 0,
+    "final11_generated1_photometric_intensity_outer_opposed": 0,
+    "final11_generated1_photometric_intensity_opposed": 0,
+    "final11_generated1_photometric_transport_inner_opposed": 3,
+    "final11_generated1_photometric_transport_outer_opposed": 0,
+    "final11_generated1_photometric_transport_opposed": 3,
+    "final11_generated1_displacement_transport_inner_opposed": 7,
+    "final11_generated1_displacement_transport_outer_opposed": 0,
+    "final11_generated1_displacement_transport_opposed": 5,
+    "final11_generated1_total_intensity_inner_opposed": 0,
+    "final11_generated1_total_intensity_outer_opposed": 0,
+    "final11_generated1_total_intensity_opposed": 0,
+    "final11_generated1_total_transport_inner_opposed": 5,
+    "final11_generated1_total_transport_outer_opposed": 0,
+    "final11_generated1_total_transport_opposed": 4,
+    "final11_generated_mean_photometric_intensity_inner_opposed": 0,
+    "final11_generated_mean_photometric_intensity_outer_opposed": 0,
+    "final11_generated_mean_photometric_intensity_opposed": 0,
+    "final11_generated_mean_photometric_transport_inner_opposed": 2,
+    "final11_generated_mean_photometric_transport_outer_opposed": 0,
+    "final11_generated_mean_photometric_transport_opposed": 2,
+    "final11_generated_mean_displacement_transport_inner_opposed": 5,
+    "final11_generated_mean_displacement_transport_outer_opposed": 0,
+    "final11_generated_mean_displacement_transport_opposed": 4,
+    "final11_generated_mean_total_intensity_inner_opposed": 0,
+    "final11_generated_mean_total_intensity_outer_opposed": 0,
+    "final11_generated_mean_total_intensity_opposed": 0,
+    "final11_generated_mean_total_transport_inner_opposed": 4,
+    "final11_generated_mean_total_transport_outer_opposed": 0,
+    "final11_generated_mean_total_transport_opposed": 3
+  },
+  "negative_joint_descent_source_counts": {
+    "zero_generated0_photometric_intensity_inner_paired_joint_descent_ratio": 0,
+    "zero_generated0_photometric_intensity_inner_generated_joint_descent_ratio": 0,
+    "zero_generated0_photometric_intensity_outer_paired_joint_descent_ratio": 0,
+    "zero_generated0_photometric_intensity_outer_generated_joint_descent_ratio": 0,
+    "zero_generated0_photometric_intensity_paired_joint_descent_ratio": 0,
+    "zero_generated0_photometric_intensity_generated_joint_descent_ratio": 0,
+    "zero_generated0_photometric_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated0_photometric_transport_inner_generated_joint_descent_ratio": 1,
+    "zero_generated0_photometric_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated0_photometric_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated0_photometric_transport_paired_joint_descent_ratio": 0,
+    "zero_generated0_photometric_transport_generated_joint_descent_ratio": 0,
+    "zero_generated0_displacement_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated0_displacement_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated0_displacement_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated0_displacement_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated0_displacement_transport_paired_joint_descent_ratio": 0,
+    "zero_generated0_displacement_transport_generated_joint_descent_ratio": 0,
+    "zero_generated0_total_intensity_inner_paired_joint_descent_ratio": 0,
+    "zero_generated0_total_intensity_inner_generated_joint_descent_ratio": 0,
+    "zero_generated0_total_intensity_outer_paired_joint_descent_ratio": 0,
+    "zero_generated0_total_intensity_outer_generated_joint_descent_ratio": 0,
+    "zero_generated0_total_intensity_paired_joint_descent_ratio": 0,
+    "zero_generated0_total_intensity_generated_joint_descent_ratio": 0,
+    "zero_generated0_total_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated0_total_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated0_total_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated0_total_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated0_total_transport_paired_joint_descent_ratio": 0,
+    "zero_generated0_total_transport_generated_joint_descent_ratio": 0,
+    "zero_generated1_photometric_intensity_inner_paired_joint_descent_ratio": 0,
+    "zero_generated1_photometric_intensity_inner_generated_joint_descent_ratio": 0,
+    "zero_generated1_photometric_intensity_outer_paired_joint_descent_ratio": 0,
+    "zero_generated1_photometric_intensity_outer_generated_joint_descent_ratio": 0,
+    "zero_generated1_photometric_intensity_paired_joint_descent_ratio": 0,
+    "zero_generated1_photometric_intensity_generated_joint_descent_ratio": 0,
+    "zero_generated1_photometric_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated1_photometric_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated1_photometric_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated1_photometric_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated1_photometric_transport_paired_joint_descent_ratio": 0,
+    "zero_generated1_photometric_transport_generated_joint_descent_ratio": 0,
+    "zero_generated1_displacement_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated1_displacement_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated1_displacement_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated1_displacement_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated1_displacement_transport_paired_joint_descent_ratio": 0,
+    "zero_generated1_displacement_transport_generated_joint_descent_ratio": 0,
+    "zero_generated1_total_intensity_inner_paired_joint_descent_ratio": 0,
+    "zero_generated1_total_intensity_inner_generated_joint_descent_ratio": 0,
+    "zero_generated1_total_intensity_outer_paired_joint_descent_ratio": 0,
+    "zero_generated1_total_intensity_outer_generated_joint_descent_ratio": 0,
+    "zero_generated1_total_intensity_paired_joint_descent_ratio": 0,
+    "zero_generated1_total_intensity_generated_joint_descent_ratio": 0,
+    "zero_generated1_total_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated1_total_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated1_total_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated1_total_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated1_total_transport_paired_joint_descent_ratio": 0,
+    "zero_generated1_total_transport_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_intensity_inner_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_intensity_inner_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_intensity_outer_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_intensity_outer_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_intensity_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_intensity_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_transport_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_photometric_transport_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_displacement_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_displacement_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_displacement_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_displacement_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_displacement_transport_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_displacement_transport_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_total_intensity_inner_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_total_intensity_inner_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_total_intensity_outer_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_total_intensity_outer_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_total_intensity_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_total_intensity_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_total_transport_inner_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_total_transport_inner_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_total_transport_outer_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_total_transport_outer_generated_joint_descent_ratio": 0,
+    "zero_generated_mean_total_transport_paired_joint_descent_ratio": 0,
+    "zero_generated_mean_total_transport_generated_joint_descent_ratio": 0,
+    "final11_generated0_photometric_intensity_inner_paired_joint_descent_ratio": 0,
+    "final11_generated0_photometric_intensity_inner_generated_joint_descent_ratio": 0,
+    "final11_generated0_photometric_intensity_outer_paired_joint_descent_ratio": 0,
+    "final11_generated0_photometric_intensity_outer_generated_joint_descent_ratio": 0,
+    "final11_generated0_photometric_intensity_paired_joint_descent_ratio": 0,
+    "final11_generated0_photometric_intensity_generated_joint_descent_ratio": 0,
+    "final11_generated0_photometric_transport_inner_paired_joint_descent_ratio": 1,
+    "final11_generated0_photometric_transport_inner_generated_joint_descent_ratio": 0,
+    "final11_generated0_photometric_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated0_photometric_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated0_photometric_transport_paired_joint_descent_ratio": 1,
+    "final11_generated0_photometric_transport_generated_joint_descent_ratio": 0,
+    "final11_generated0_displacement_transport_inner_paired_joint_descent_ratio": 0,
+    "final11_generated0_displacement_transport_inner_generated_joint_descent_ratio": 0,
+    "final11_generated0_displacement_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated0_displacement_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated0_displacement_transport_paired_joint_descent_ratio": 0,
+    "final11_generated0_displacement_transport_generated_joint_descent_ratio": 0,
+    "final11_generated0_total_intensity_inner_paired_joint_descent_ratio": 0,
+    "final11_generated0_total_intensity_inner_generated_joint_descent_ratio": 0,
+    "final11_generated0_total_intensity_outer_paired_joint_descent_ratio": 0,
+    "final11_generated0_total_intensity_outer_generated_joint_descent_ratio": 0,
+    "final11_generated0_total_intensity_paired_joint_descent_ratio": 0,
+    "final11_generated0_total_intensity_generated_joint_descent_ratio": 0,
+    "final11_generated0_total_transport_inner_paired_joint_descent_ratio": 0,
+    "final11_generated0_total_transport_inner_generated_joint_descent_ratio": 0,
+    "final11_generated0_total_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated0_total_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated0_total_transport_paired_joint_descent_ratio": 0,
+    "final11_generated0_total_transport_generated_joint_descent_ratio": 0,
+    "final11_generated1_photometric_intensity_inner_paired_joint_descent_ratio": 0,
+    "final11_generated1_photometric_intensity_inner_generated_joint_descent_ratio": 0,
+    "final11_generated1_photometric_intensity_outer_paired_joint_descent_ratio": 0,
+    "final11_generated1_photometric_intensity_outer_generated_joint_descent_ratio": 0,
+    "final11_generated1_photometric_intensity_paired_joint_descent_ratio": 0,
+    "final11_generated1_photometric_intensity_generated_joint_descent_ratio": 0,
+    "final11_generated1_photometric_transport_inner_paired_joint_descent_ratio": 0,
+    "final11_generated1_photometric_transport_inner_generated_joint_descent_ratio": 0,
+    "final11_generated1_photometric_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated1_photometric_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated1_photometric_transport_paired_joint_descent_ratio": 0,
+    "final11_generated1_photometric_transport_generated_joint_descent_ratio": 0,
+    "final11_generated1_displacement_transport_inner_paired_joint_descent_ratio": 1,
+    "final11_generated1_displacement_transport_inner_generated_joint_descent_ratio": 1,
+    "final11_generated1_displacement_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated1_displacement_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated1_displacement_transport_paired_joint_descent_ratio": 0,
+    "final11_generated1_displacement_transport_generated_joint_descent_ratio": 1,
+    "final11_generated1_total_intensity_inner_paired_joint_descent_ratio": 0,
+    "final11_generated1_total_intensity_inner_generated_joint_descent_ratio": 0,
+    "final11_generated1_total_intensity_outer_paired_joint_descent_ratio": 0,
+    "final11_generated1_total_intensity_outer_generated_joint_descent_ratio": 0,
+    "final11_generated1_total_intensity_paired_joint_descent_ratio": 0,
+    "final11_generated1_total_intensity_generated_joint_descent_ratio": 0,
+    "final11_generated1_total_transport_inner_paired_joint_descent_ratio": 1,
+    "final11_generated1_total_transport_inner_generated_joint_descent_ratio": 1,
+    "final11_generated1_total_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated1_total_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated1_total_transport_paired_joint_descent_ratio": 0,
+    "final11_generated1_total_transport_generated_joint_descent_ratio": 1,
+    "final11_generated_mean_photometric_intensity_inner_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_intensity_inner_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_intensity_outer_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_intensity_outer_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_intensity_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_intensity_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_transport_inner_paired_joint_descent_ratio": 1,
+    "final11_generated_mean_photometric_transport_inner_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_photometric_transport_paired_joint_descent_ratio": 1,
+    "final11_generated_mean_photometric_transport_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_displacement_transport_inner_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_displacement_transport_inner_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_displacement_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_displacement_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_displacement_transport_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_displacement_transport_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_total_intensity_inner_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_total_intensity_inner_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_total_intensity_outer_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_total_intensity_outer_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_total_intensity_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_total_intensity_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_total_transport_inner_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_total_transport_inner_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_total_transport_outer_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_total_transport_outer_generated_joint_descent_ratio": 0,
+    "final11_generated_mean_total_transport_paired_joint_descent_ratio": 0,
+    "final11_generated_mean_total_transport_generated_joint_descent_ratio": 0
+  },
+  "mean_source_gradient_relations": {
+    "zero_generated0_photometric_intensity_inner": {
+      "cosine": 0.983265630618547,
+      "cosine_defined": 1.0,
+      "paired_norm": 2.5403214063265875,
+      "generated_norm": 1.6577625710916584,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.6416593411450808,
+      "generated_joint_descent_ratio": 2.5067361111432653
+    },
+    "zero_generated0_photometric_intensity_outer": {
+      "cosine": 0.9822307212604141,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.9704323043579117,
+      "generated_norm": 5.422778119653501,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 3.703172929068541,
+      "generated_joint_descent_ratio": 1.3569054644684517
+    },
+    "zero_generated0_photometric_intensity": {
+      "cosine": 0.8028438663569158,
+      "cosine_defined": 1.0,
+      "paired_norm": 3.2149395505200906,
+      "generated_norm": 5.670511377036925,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.416056260661177,
+      "generated_joint_descent_ratio": 1.4551784358101478
+    },
+    "zero_generated0_photometric_transport_inner": {
+      "cosine": -0.23153242508164892,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.07616745112169276,
+      "generated_norm": 0.10154287442667041,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.6913318271842172,
+      "generated_joint_descent_ratio": 0.826327206413397
+    },
+    "zero_generated0_photometric_transport_outer": {
+      "cosine": 0.9990486708038079,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4629486931071785,
+      "generated_norm": 0.9262123341286127,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.9987770028741756,
+      "generated_joint_descent_ratio": 1.4993544778630246
+    },
+    "zero_generated0_photometric_transport": {
+      "cosine": 0.9758277783597465,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4691726473911496,
+      "generated_norm": 0.9317619026547519,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.9379628213274835,
+      "generated_joint_descent_ratio": 1.491361259637708
+    },
+    "zero_generated0_displacement_transport_inner": {
+      "cosine": 0.3555209491718984,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.09877136078614869,
+      "generated_norm": 0.15085226993594741,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.5429827205527826,
+      "generated_joint_descent_ratio": 1.2327793141767223
+    },
+    "zero_generated0_displacement_transport_outer": {
+      "cosine": 0.9989226856844889,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4116939469871299,
+      "generated_norm": 0.38566118857889464,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.9357575283261206,
+      "generated_joint_descent_ratio": 2.0663515940502837
+    },
+    "zero_generated0_displacement_transport": {
+      "cosine": 0.9348307920276017,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4233765318217217,
+      "generated_norm": 0.4141146697726533,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.9143802635164304,
+      "generated_joint_descent_ratio": 1.9557387058663804
+    },
+    "zero_generated0_total_intensity_inner": {
+      "cosine": 0.9832656306187637,
+      "cosine_defined": 1.0,
+      "paired_norm": 2.5403214063513047,
+      "generated_norm": 1.6577625710943817,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.641659341140033,
+      "generated_joint_descent_ratio": 2.5067361111557824
+    },
+    "zero_generated0_total_intensity_outer": {
+      "cosine": 0.9822307212532895,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.9704323045924408,
+      "generated_norm": 5.422778119612178,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 3.703172928706591,
+      "generated_joint_descent_ratio": 1.3569054645110634
+    },
+    "zero_generated0_total_intensity": {
+      "cosine": 0.8028438663842187,
+      "cosine_defined": 1.0,
+      "paired_norm": 3.214939550683364,
+      "generated_norm": 5.670511376998201,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.4160562606277476,
+      "generated_joint_descent_ratio": 1.4551784358518525
+    },
+    "zero_generated0_total_transport_inner": {
+      "cosine": 0.05998271946400688,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.14911619160546336,
+      "generated_norm": 0.24849165225665246,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.0999569859314475,
+      "generated_joint_descent_ratio": 1.0359947491490518
+    },
+    "zero_generated0_total_transport_outer": {
+      "cosine": 0.9988673625190819,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.8725926212649372,
+      "generated_norm": 1.309711279001119,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.4992423944874687,
+      "generated_joint_descent_ratio": 1.6654934596129223
+    },
+    "zero_generated0_total_transport": {
+      "cosine": 0.9692207680821562,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.8852420693149029,
+      "generated_norm": 1.3330760426862334,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.4595386175040215,
+      "generated_joint_descent_ratio": 1.6436204469109752
+    },
+    "zero_generated1_photometric_intensity_inner": {
+      "cosine": 0.9705317944892824,
+      "cosine_defined": 1.0,
+      "paired_norm": 2.5403214063265875,
+      "generated_norm": 1.5276548238953795,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.5836417289178177,
+      "generated_joint_descent_ratio": 2.613887282975991
+    },
+    "zero_generated1_photometric_intensity_outer": {
+      "cosine": 0.9706377430461676,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.9704323043579117,
+      "generated_norm": 6.102941965200285,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 4.00631785316475,
+      "generated_joint_descent_ratio": 1.3133859007070627
+    },
+    "zero_generated1_photometric_intensity": {
+      "cosine": 0.7633127295926947,
+      "cosine_defined": 1.0,
+      "paired_norm": 3.2149395505200906,
+      "generated_norm": 6.29123436946785,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.493707487684805,
+      "generated_joint_descent_ratio": 1.3900672172845114
+    },
+    "zero_generated1_photometric_transport_inner": {
+      "cosine": -0.2580249034002627,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.07616745112169276,
+      "generated_norm": 0.12758828210527784,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.5677818585182539,
+      "generated_joint_descent_ratio": 0.8459647007261804
+    },
+    "zero_generated1_photometric_transport_outer": {
+      "cosine": 0.9988410467383168,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4629486931071785,
+      "generated_norm": 0.953519680927686,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 3.057278939035474,
+      "generated_joint_descent_ratio": 1.4849529238446615
+    },
+    "zero_generated1_photometric_transport": {
+      "cosine": 0.9713285637224799,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4691726473911496,
+      "generated_norm": 0.9620179580688772,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.9916666640355865,
+      "generated_joint_descent_ratio": 1.4737133957905708
+    },
+    "zero_generated1_displacement_transport_inner": {
+      "cosine": 0.47194678965153586,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.09877136078614869,
+      "generated_norm": 0.17476571411991562,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.8350610649035317,
+      "generated_joint_descent_ratio": 1.2667275264331979
+    },
+    "zero_generated1_displacement_transport_outer": {
+      "cosine": 0.9986447398017697,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4116939469871299,
+      "generated_norm": 0.39548717588923715,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.9593320250423567,
+      "generated_joint_descent_ratio": 2.0395684604500843
+    },
+    "zero_generated1_displacement_transport": {
+      "cosine": 0.9327313080558305,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4233765318217217,
+      "generated_norm": 0.4323808056848598,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.9525684211388823,
+      "generated_joint_descent_ratio": 1.9133073002644692
+    },
+    "zero_generated1_total_intensity_inner": {
+      "cosine": 0.9705317944912154,
+      "cosine_defined": 1.0,
+      "paired_norm": 2.5403214063513047,
+      "generated_norm": 1.527654823901445,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.5836417289156186,
+      "generated_joint_descent_ratio": 2.6138872829885007
+    },
+    "zero_generated1_total_intensity_outer": {
+      "cosine": 0.9706377430434961,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.9704323045924408,
+      "generated_norm": 6.102941965214804,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 4.006317852805803,
+      "generated_joint_descent_ratio": 1.313385900742755
+    },
+    "zero_generated1_total_intensity": {
+      "cosine": 0.7633127296234371,
+      "cosine_defined": 1.0,
+      "paired_norm": 3.214939550683364,
+      "generated_norm": 6.291234369483408,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.4937074876727983,
+      "generated_joint_descent_ratio": 1.3900672173190667
+    },
+    "zero_generated1_total_transport_inner": {
+      "cosine": 0.1813379874045029,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.14911619160546336,
+      "generated_norm": 0.3011231616950031,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.366191407618084,
+      "generated_joint_descent_ratio": 1.089798572527434
+    },
+    "zero_generated1_total_transport_outer": {
+      "cosine": 0.9985043035020266,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.8725926212649372,
+      "generated_norm": 1.346732486068886,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.541060685404858,
+      "generated_joint_descent_ratio": 1.6469640381813637
+    },
+    "zero_generated1_total_transport": {
+      "cosine": 0.967184048803561,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.8852420693149029,
+      "generated_norm": 1.379986792524652,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.507724564335686,
+      "generated_joint_descent_ratio": 1.620434929819037
+    },
+    "zero_generated_mean_photometric_intensity_inner": {
+      "cosine": 0.977751496381606,
+      "cosine_defined": 1.0,
+      "paired_norm": 2.5403214063265875,
+      "generated_norm": 1.5917431743885824,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.6126505357698662,
+      "generated_joint_descent_ratio": 2.5604295317805406
+    },
+    "zero_generated_mean_photometric_intensity_outer": {
+      "cosine": 0.9765854108682375,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.9704323043579117,
+      "generated_norm": 5.759949380308954,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 3.8547453874505315,
+      "generated_joint_descent_ratio": 1.3340820056714116
+    },
+    "zero_generated_mean_photometric_intensity": {
+      "cosine": 0.7827112688727628,
+      "cosine_defined": 1.0,
+      "paired_norm": 3.2149395505200906,
+      "generated_norm": 5.975839957439804,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.454881873256869,
+      "generated_joint_descent_ratio": 1.421090496542495
+    },
+    "zero_generated_mean_photometric_transport_inner": {
+      "cosine": -0.2516790834352885,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.07616745112169276,
+      "generated_norm": 0.11210987688497993,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.6295568429436541,
+      "generated_joint_descent_ratio": 0.8290092289943629
+    },
+    "zero_generated_mean_photometric_transport_outer": {
+      "cosine": 0.9989648794858639,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4629486931071785,
+      "generated_norm": 0.939845753446281,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 3.028027973305897,
+      "generated_joint_descent_ratio": 1.4920695589910802
+    },
+    "zero_generated_mean_photometric_transport": {
+      "cosine": 0.9739343796049836,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4691726473911496,
+      "generated_norm": 0.9465086712577825,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.964814744973079,
+      "generated_joint_descent_ratio": 1.4827672319761327
+    },
+    "zero_generated_mean_displacement_transport_inner": {
+      "cosine": 0.41954874351023413,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.09877136078614869,
+      "generated_norm": 0.16221149665424522,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.6890218891643234,
+      "generated_joint_descent_ratio": 1.255465248563442
+    },
+    "zero_generated_mean_displacement_transport_outer": {
+      "cosine": 0.9987934502106071,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4116939469871299,
+      "generated_norm": 0.39056969065716024,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.9475447762445472,
+      "generated_joint_descent_ratio": 2.0528139473655282
+    },
+    "zero_generated_mean_displacement_transport": {
+      "cosine": 0.9344926458986399,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.4233765318217217,
+      "generated_norm": 0.4229151840580332,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.9334743417179294,
+      "generated_joint_descent_ratio": 1.935512060922314
+    },
+    "zero_generated_mean_total_intensity_inner": {
+      "cosine": 0.9777514963819581,
+      "cosine_defined": 1.0,
+      "paired_norm": 2.5403214063513047,
+      "generated_norm": 1.591743174387757,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.6126505357638081,
+      "generated_joint_descent_ratio": 2.5604295317970944
+    },
+    "zero_generated_mean_total_intensity_outer": {
+      "cosine": 0.9765854108646703,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.9704323045924408,
+      "generated_norm": 5.759949380327814,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 3.8547453871096677,
+      "generated_joint_descent_ratio": 1.3340820057088612
+    },
+    "zero_generated_mean_total_intensity": {
+      "cosine": 0.7827112689010792,
+      "cosine_defined": 1.0,
+      "paired_norm": 3.214939550683364,
+      "generated_norm": 5.9758399574577625,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.4548818732399873,
+      "generated_joint_descent_ratio": 1.421090496577849
+    },
+    "zero_generated_mean_total_transport_inner": {
+      "cosine": 0.12761069039718692,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.14911619160546336,
+      "generated_norm": 0.2723528594818085,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.2330741957391047,
+      "generated_joint_descent_ratio": 1.0698682591266988
+    },
+    "zero_generated_mean_total_transport_outer": {
+      "cosine": 0.9987012337829272,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.8725926212649372,
+      "generated_norm": 1.3281980353844973,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.5201515395851746,
+      "generated_joint_descent_ratio": 1.6561215302467258
+    },
+    "zero_generated_mean_total_transport": {
+      "cosine": 0.9686827475863413,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.8852420693149029,
+      "generated_norm": 1.355834097988082,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.483631590539722,
+      "generated_joint_descent_ratio": 1.6324658166183075
+    },
+    "final11_generated0_photometric_intensity_inner": {
+      "cosine": 0.9625466236141383,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.0869652373173468,
+      "generated_norm": 0.7797946274010676,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.6905360539126453,
+      "generated_joint_descent_ratio": 2.3417054726995934
+    },
+    "final11_generated0_photometric_intensity_outer": {
+      "cosine": -0.8310852559524988,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.583228439032147,
+      "generated_norm": 0.690650239244505,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.015841491185349818,
+      "generated_joint_descent_ratio": 0.29817941269081394
+    },
+    "final11_generated0_photometric_intensity": {
+      "cosine": 0.3744079282261635,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.2335513119575656,
+      "generated_norm": 1.0416704919944992,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.3161681942383643,
+      "generated_joint_descent_ratio": 1.4433757072127342
+    },
+    "final11_generated0_photometric_transport_inner": {
+      "cosine": 0.5475619398347492,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.25693958320245275,
+      "generated_norm": 0.1450010067840547,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.3090105135342598,
+      "generated_joint_descent_ratio": 1.9702714465161786
+    },
+    "final11_generated0_photometric_transport_outer": {
+      "cosine": 0.9773859706398472,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.01240778996510243,
+      "generated_norm": 0.025749659519171873,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 3.028351223995241,
+      "generated_joint_descent_ratio": 1.470965444397729
+    },
+    "final11_generated0_photometric_transport": {
+      "cosine": 0.5467424949407544,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.25723899911962844,
+      "generated_norm": 0.14726960627958086,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.3130106719502341,
+      "generated_joint_descent_ratio": 1.9550069136989923
+    },
+    "final11_generated0_displacement_transport_inner": {
+      "cosine": -0.39495736363208117,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.14316177089491053,
+      "generated_norm": 0.10694323263999159,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.7049630152117308,
+      "generated_joint_descent_ratio": 0.47128215400130313
+    },
+    "final11_generated0_displacement_transport_outer": {
+      "cosine": 0.7804524276039401,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.04972748730511334,
+      "generated_norm": 0.02875885406478239,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.4513583670988923,
+      "generated_joint_descent_ratio": 2.3494952927712727
+    },
+    "final11_generated0_displacement_transport": {
+      "cosine": -0.29378840150496627,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.1515523528007634,
+      "generated_norm": 0.11074261462784239,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.7853223976485146,
+      "generated_joint_descent_ratio": 0.5979476949927559
+    },
+    "final11_generated0_total_intensity_inner": {
+      "cosine": 0.9625466235087062,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.0869652371603384,
+      "generated_norm": 0.7797946274015143,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.6905360539371488,
+      "generated_joint_descent_ratio": 2.3417054723580573
+    },
+    "final11_generated0_total_intensity_outer": {
+      "cosine": -0.8310852558320053,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.5832284390621785,
+      "generated_norm": 0.6906502393340159,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.015841491251161705,
+      "generated_joint_descent_ratio": 0.29817941284738697
+    },
+    "final11_generated0_total_intensity": {
+      "cosine": 0.3744079280720881,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.2335513118334138,
+      "generated_norm": 1.041670492054181,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.3161681941581913,
+      "generated_joint_descent_ratio": 1.4433757069602506
+    },
+    "final11_generated0_total_transport_inner": {
+      "cosine": 0.16174734913409883,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.39849817872337145,
+      "generated_norm": 0.21816639851206523,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.0885520650119607,
+      "generated_joint_descent_ratio": 1.2954443236120392
+    },
+    "final11_generated0_total_transport_outer": {
+      "cosine": 0.9520985159941857,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.0605161062955378,
+      "generated_norm": 0.04722945902322673,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.7430599984014181,
+      "generated_joint_descent_ratio": 2.2199439965931567
+    },
+    "final11_generated0_total_transport": {
+      "cosine": 0.18653861989034823,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.403066988932382,
+      "generated_norm": 0.22322006907836917,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.10330581456943,
+      "generated_joint_descent_ratio": 1.3368315409507716
+    },
+    "final11_generated1_photometric_intensity_inner": {
+      "cosine": 0.9405587326063304,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.0869652373173468,
+      "generated_norm": 0.6304902788432718,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.545567712039263,
+      "generated_joint_descent_ratio": 2.621523249928618
+    },
+    "final11_generated1_photometric_intensity_outer": {
+      "cosine": -0.8971883470282788,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.583228439032147,
+      "generated_norm": 1.1377948466115997,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": -0.7502854959932581,
+      "generated_joint_descent_ratio": 0.5401053531632329
+    },
+    "final11_generated1_photometric_intensity": {
+      "cosine": 0.030671358918631094,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.2335513119575656,
+      "generated_norm": 1.3008055599096202,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.0323435870276236,
+      "generated_joint_descent_ratio": 1.0290855883459074
+    },
+    "final11_generated1_photometric_transport_inner": {
+      "cosine": 0.3282173166952864,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.25693958320245275,
+      "generated_norm": 0.11091408576475426,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.1416828157019872,
+      "generated_joint_descent_ratio": 1.7603364349085493
+    },
+    "final11_generated1_photometric_transport_outer": {
+      "cosine": 0.9749895218321251,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.01240778996510243,
+      "generated_norm": 0.0249344636058949,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.9593207828813615,
+      "generated_joint_descent_ratio": 1.4851704611046306
+    },
+    "final11_generated1_photometric_transport": {
+      "cosine": 0.33016728823209796,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.25723899911962844,
+      "generated_norm": 0.11368228488355149,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.1459116691033921,
+      "generated_joint_descent_ratio": 1.7470988364973954
+    },
+    "final11_generated1_displacement_transport_inner": {
+      "cosine": -0.6431381468057197,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.14316177089491053,
+      "generated_norm": 0.11657427862648288,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.47630317051550847,
+      "generated_joint_descent_ratio": 0.21017914833692103
+    },
+    "final11_generated1_displacement_transport_outer": {
+      "cosine": 0.8056916754244808,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.04972748730511334,
+      "generated_norm": 0.029883641791170045,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.4841789265317868,
+      "generated_joint_descent_ratio": 2.3407008035193586
+    },
+    "final11_generated1_displacement_transport": {
+      "cosine": -0.5228556263208831,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.1515523528007634,
+      "generated_norm": 0.12034365161481443,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.5848143946565705,
+      "generated_joint_descent_ratio": 0.3415523022546204
+    },
+    "final11_generated1_total_intensity_inner": {
+      "cosine": 0.9405587324961358,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.0869652371603384,
+      "generated_norm": 0.6304902788636314,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.5455677120717677,
+      "generated_joint_descent_ratio": 2.6215232494520575
+    },
+    "final11_generated1_total_intensity_outer": {
+      "cosine": -0.8971883470544242,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.5832284390621785,
+      "generated_norm": 1.1377948466103054,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": -0.7502854959521476,
+      "generated_joint_descent_ratio": 0.5401053531256269
+    },
+    "final11_generated1_total_intensity": {
+      "cosine": 0.03067135879989919,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.2335513118334138,
+      "generated_norm": 1.3008055599183563,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.0323435869058908,
+      "generated_joint_descent_ratio": 1.0290855882301915
+    },
+    "final11_generated1_total_transport_inner": {
+      "cosine": -0.20894573830290936,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.39849817872337145,
+      "generated_norm": 0.19396513144433325,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.8982976842592025,
+      "generated_joint_descent_ratio": 0.5707244103839563
+    },
+    "final11_generated1_total_transport_outer": {
+      "cosine": 0.9561005954403544,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.0605161062955378,
+      "generated_norm": 0.04793695738660383,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.7573612432548442,
+      "generated_joint_descent_ratio": 2.2069911904559993
+    },
+    "final11_generated1_total_transport": {
+      "cosine": -0.16610299782896684,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.403066988932382,
+      "generated_norm": 0.19980096120815471,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.9176624741368956,
+      "generated_joint_descent_ratio": 0.6649133478501448
+    },
+    "final11_generated_mean_photometric_intensity_inner": {
+      "cosine": 0.9536554285603035,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.0869652373173468,
+      "generated_norm": 0.7044482646961168,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.618051883080784,
+      "generated_joint_descent_ratio": 2.4714924447591455
+    },
+    "final11_generated_mean_photometric_intensity_outer": {
+      "cosine": -0.8745693809913955,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.583228439032147,
+      "generated_norm": 0.9117661482429678,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": -0.36722200515638614,
+      "generated_joint_descent_ratio": 0.44056517574833454
+    },
+    "final11_generated_mean_photometric_intensity": {
+      "cosine": 0.1865592602718924,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.2335513119575656,
+      "generated_norm": 1.1522000115931206,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.1742558900991003,
+      "generated_joint_descent_ratio": 1.1997313122294018
+    },
+    "final11_generated_mean_photometric_transport_inner": {
+      "cosine": 0.4565327093517049,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.25693958320245275,
+      "generated_norm": 0.12682657067331363,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.225346664011871,
+      "generated_joint_descent_ratio": 1.924895496553828
+    },
+    "final11_generated_mean_photometric_transport_outer": {
+      "cosine": 0.9763159064629207,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.01240778996510243,
+      "generated_norm": 0.02533923516658319,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 2.993836003052906,
+      "generated_joint_descent_ratio": 1.4780697849537334
+    },
+    "final11_generated_mean_photometric_transport": {
+      "cosine": 0.4563901481350569,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.25723899911962844,
+      "generated_norm": 0.12933311976280637,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.2294611699210747,
+      "generated_joint_descent_ratio": 1.9077438565591864
+    },
+    "final11_generated_mean_displacement_transport_inner": {
+      "cosine": -0.53031753200342,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.14316177089491053,
+      "generated_norm": 0.1105105672746334,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.5906330933807626,
+      "generated_joint_descent_ratio": 0.3129960429073378
+    },
+    "final11_generated_mean_displacement_transport_outer": {
+      "cosine": 0.7941208803889906,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.04972748730511334,
+      "generated_norm": 0.029291459312025696,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.467768647026577,
+      "generated_joint_descent_ratio": 2.3481621239012958
+    },
+    "final11_generated_mean_displacement_transport": {
+      "cosine": -0.4174760632025903,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.1515523528007634,
+      "generated_norm": 0.11432661574624402,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.6850683966367508,
+      "generated_joint_descent_ratio": 0.4465901119929602
+    },
+    "final11_generated_mean_total_intensity_inner": {
+      "cosine": 0.9536554284456249,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.0869652371603384,
+      "generated_norm": 0.7044482647092921,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.6180518831072972,
+      "generated_joint_descent_ratio": 2.4714924443421227
+    },
+    "final11_generated_mean_total_intensity_outer": {
+      "cosine": -0.8745693809816363,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.5832284390621785,
+      "generated_norm": 0.9117661482143589,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": -0.3672220050278289,
+      "generated_joint_descent_ratio": 0.44056517570821724
+    },
+    "final11_generated_mean_total_intensity": {
+      "cosine": 0.1865592601637143,
+      "cosine_defined": 1.0,
+      "paired_norm": 1.2335513118334138,
+      "generated_norm": 1.1522000115785374,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.1742558900133888,
+      "generated_joint_descent_ratio": 1.1997313120960116
+    },
+    "final11_generated_mean_total_transport_inner": {
+      "cosine": -0.012951191291720274,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.39849817872337145,
+      "generated_norm": 0.20231155998612602,
+      "opposed": 1.0,
+      "paired_joint_descent_ratio": 0.993424874055132,
+      "generated_joint_descent_ratio": 0.974489712093553
+    },
+    "final11_generated_mean_total_transport_outer": {
+      "cosine": 0.9545309784024159,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.0605161062955378,
+      "generated_norm": 0.04756244340049885,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.7502106201706387,
+      "generated_joint_descent_ratio": 2.214498121237784
+    },
+    "final11_generated_mean_total_transport": {
+      "cosine": 0.020333295434473805,
+      "cosine_defined": 1.0,
+      "paired_norm": 0.403066988932382,
+      "generated_norm": 0.20782721988768824,
+      "opposed": 0.0,
+      "paired_joint_descent_ratio": 1.0104841437709766,
+      "generated_joint_descent_ratio": 1.039435066158682
+    }
+  },
+  "protection_and_cap": "PASS",
+  "protocol_sha256": "CB7C341F6CAF9A24D54686F0ABEA749CEFB650DA39E65D431F4830BE3F57ADE4",
+  "limits": "Fixed8 historical fit sources only, no optimizer step, tune/audit, independent anatomy, quality selection or new inference input. Checkpoint contains no optimizer state, so this is not a reconstruction of actual Adam updates or proof that interference caused metric failures. Mean of2 variants is descriptive; historical training alternates them."
+}

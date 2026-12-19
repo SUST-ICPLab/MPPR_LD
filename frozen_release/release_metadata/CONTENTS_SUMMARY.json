@@ -1,0 +1,80 @@
+{
+  "release_name": "GitHub_Paper_Release_Step16C_20260920",
+  "purpose": "GitHub and paper reproducibility package for anatomy-conditioned neonatal MRI synthesis.",
+  "authoritative_final_model": {
+    "method": "Step16C Stage2 multiscale latent diffusion",
+    "stage1_training_seeds": [
+      20260724,
+      20260725
+    ],
+    "stage2_selected_seed": 20260727,
+    "stage2_checkpoint_sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD",
+    "stage1_sampling": "DDIM100 / CFG1.5",
+    "stage2_sampling": "DDIM100 / CFG1.0",
+    "decoder": "Step14D highres_c2_s64"
+  },
+  "scientific_boundary": {
+    "step19_role": "Ablation and negative-result history only; it did not replace Step16C.",
+    "test_data_included": false,
+    "external_generalization_claimed": false,
+    "expert_blinded_review_claimed": false,
+    "clinical_use_claimed": false
+  },
+  "included": [
+    "Runnable source and stage protocols",
+    "Research handoffs and chronological records",
+    "Aggregate paper-facing evidence",
+    "Environment and governed-data layout documentation"
+  ],
+  "excluded": [
+    "Raw MRI and patient-level data",
+    "Model checkpoints",
+    "Latent or feature tensors",
+    "Generated images and montages",
+    "Case-level manifests and tables"
+  ],
+  "content_counts": {
+    "code": {
+      "files": 464,
+      "bytes": 3185095.0
+    },
+    "research_records": {
+      "files": 262,
+      "bytes": 878170.0
+    },
+    "aggregate_evidence": {
+      "files": 251,
+      "bytes": 757988.0
+    },
+    "environment": {
+      "files": 1,
+      "bytes": 129.0
+    },
+    "data_documentation": {
+      "files": 1,
+      "bytes": 980.0
+    },
+    "model_documentation": {
+      "files": 1,
+      "bytes": 756.0
+    },
+    "release_tools": {
+      "files": 1,
+      "bytes": 3272.0
+    }
+  },
+  "local_verification": {
+    "public_release_static_scan": "See refreshed PUBLICATION_STATIC_AUDIT.json",
+    "python_syntax": "Inherited 20260804 PASS (215 files); Python files unchanged, no rerun",
+    "powershell_syntax": "Inherited 20260804 result; packaged PowerShell files unchanged, no rerun",
+    "json_parse": "PASS",
+    "bash_syntax": "NOT RUN (Bash unavailable on this Windows host)",
+    "gpu_or_data_dependent_tests": "NOT RUN (data and checkpoints intentionally excluded)"
+  },
+  "revision": {
+    "based_on": "GitHub_Paper_Release_Step16C_20260804",
+    "original_manifest_sha256": "BCF14459102BB9E1222A3A589768257B80CAD207BC4EDCD884F3553EB66ED7E2",
+    "change_scope": "Navigation, evidence path map, Step18 five-group aggregate table; no new experiments",
+    "private_index_included": false
+  }
+}

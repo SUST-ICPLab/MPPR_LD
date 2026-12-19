@@ -1,0 +1,336 @@
+{
+  "status": "PASS_TWO_VARIANT_STABILITY_REQUIRES_INTERPRETATION",
+  "n_sources": 56,
+  "variants_per_source": 2,
+  "analysis_unit": "source subject",
+  "relative_difference_definition": "2*abs(v0-v1)/(abs(v0)+abs(v1))",
+  "summary": {
+    "learned_feature_l2": {
+      "median": 1.8001101498732066,
+      "iqr": [
+        1.4513606742712497,
+        2.2783728409330095
+      ],
+      "median_ci95": [
+        1.6286463850183166,
+        1.913669512717042
+      ],
+      "maximum_worst_case": 3.424104621410736
+    },
+    "intensity_mean_absdiff": {
+      "median": 0.004311914646533785,
+      "iqr": [
+        0.001803942068047834,
+        0.015834610002001384
+      ],
+      "median_ci95": [
+        0.0023999005319317313,
+        0.0078432786226868
+      ],
+      "maximum_worst_case": 0.07394019780215222
+    },
+    "intensity_mean_symmetric_relative_diff": {
+      "median": 0.013214228799622347,
+      "iqr": [
+        0.006076452691975463,
+        0.04694930383738117
+      ],
+      "median_ci95": [
+        0.009423543165848008,
+        0.030950138877949118
+      ],
+      "maximum_worst_case": 0.18753734898226077
+    },
+    "intensity_std_absdiff": {
+      "median": 0.0030786468408508516,
+      "iqr": [
+        0.0013124313425453005,
+        0.004700691268074569
+      ],
+      "median_ci95": [
+        0.00227547269385478,
+        0.0038294404137923853
+      ],
+      "maximum_worst_case": 0.027707496973069734
+    },
+    "intensity_std_symmetric_relative_diff": {
+      "median": 0.009534538755282818,
+      "iqr": [
+        0.004074133135688104,
+        0.0156348598624017
+      ],
+      "median_ci95": [
+        0.006863819960625638,
+        0.012359322984511945
+      ],
+      "maximum_worst_case": 0.10519672977749762
+    },
+    "gradient_energy_absdiff": {
+      "median": 0.0007344273884774648,
+      "iqr": [
+        0.00034220955268409684,
+        0.0021401468114764736
+      ],
+      "median_ci95": [
+        0.0005203097906468848,
+        0.0014293771534226313
+      ],
+      "maximum_worst_case": 0.012033327845291701
+    },
+    "gradient_energy_symmetric_relative_diff": {
+      "median": 0.019859806896833726,
+      "iqr": [
+        0.009296003904755204,
+        0.03854588637079586
+      ],
+      "median_ci95": [
+        0.012751835147293049,
+        0.028727484797102364
+      ],
+      "maximum_worst_case": 0.22856081723305488
+    },
+    "support_volume_fraction_absdiff": {
+      "median": 0.009530782699585016,
+      "iqr": [
+        0.003612995147705092,
+        0.014102458953857436
+      ],
+      "median_ci95": [
+        0.006690740585327121,
+        0.010724306106567383
+      ],
+      "maximum_worst_case": 0.027584552764892523
+    },
+    "support_volume_fraction_symmetric_relative_diff": {
+      "median": 0.020397841673215192,
+      "iqr": [
+        0.008247825772659477,
+        0.030533130829216142
+      ],
+      "median_ci95": [
+        0.01668362010917041,
+        0.024474592937294606
+      ],
+      "maximum_worst_case": 0.07874432407308112
+    },
+    "largest_component_ratio_absdiff": {
+      "median": 0.0012423651779302491,
+      "iqr": [
+        0.0005078125767491726,
+        0.0031076635855893375
+      ],
+      "median_ci95": [
+        0.0008578504598557024,
+        0.0019738754269974512
+      ],
+      "maximum_worst_case": 0.476591590978527
+    },
+    "largest_component_ratio_symmetric_relative_diff": {
+      "median": 0.0012476594325808036,
+      "iqr": [
+        0.0005088092987786269,
+        0.0031839212762327642
+      ],
+      "median_ci95": [
+        0.000848894357285896,
+        0.001980265399827613
+      ],
+      "maximum_worst_case": 0.6265730828984818
+    },
+    "euler_characteristic_absdiff": {
+      "median": 22.5,
+      "iqr": [
+        10.75,
+        34.0
+      ],
+      "median_ci95": [
+        14.5,
+        28.5
+      ],
+      "maximum_worst_case": 147.0
+    },
+    "euler_characteristic_symmetric_relative_diff": {
+      "median": 0.12582447892931667,
+      "iqr": [
+        0.0725532671602703,
+        0.29870877721423666
+      ],
+      "median_ci95": [
+        0.11606501436781609,
+        0.18265937096845947
+      ],
+      "maximum_worst_case": 1.937007874015748
+    },
+    "compactness_absdiff": {
+      "median": 0.0012025731355394505,
+      "iqr": [
+        0.0006104239336924247,
+        0.00305862988600765
+      ],
+      "median_ci95": [
+        0.0010039898991534499,
+        0.0021347987937547497
+      ],
+      "maximum_worst_case": 0.0668933311183465
+    },
+    "compactness_symmetric_relative_diff": {
+      "median": 0.08559328494669279,
+      "iqr": [
+        0.033957046900596394,
+        0.1510628922579427
+      ],
+      "median_ci95": [
+        0.04841737881571001,
+        0.1064696010185943
+      ],
+      "maximum_worst_case": 1.27945270140052
+    },
+    "left_right_symmetry_dice_absdiff": {
+      "median": 0.00866261757036918,
+      "iqr": [
+        0.003067237475504775,
+        0.012641033870610885
+      ],
+      "median_ci95": [
+        0.0040641237680273945,
+        0.010371964976592152
+      ],
+      "maximum_worst_case": 0.058178654128519636
+    },
+    "left_right_symmetry_dice_symmetric_relative_diff": {
+      "median": 0.00952961501721768,
+      "iqr": [
+        0.003441018641069884,
+        0.014582321335061646
+      ],
+      "median_ci95": [
+        0.004538134052009014,
+        0.011389338942054971
+      ],
+      "maximum_worst_case": 0.06132740752133836
+    },
+    "center_of_mass_shift_absdiff": {
+      "median": 0.0032270872246902473,
+      "iqr": [
+        0.0015610979640151975,
+        0.0061790042031097
+      ],
+      "median_ci95": [
+        0.0025222214806944468,
+        0.004302651066336299
+      ],
+      "maximum_worst_case": 0.032846920987640804
+    },
+    "center_of_mass_shift_symmetric_relative_diff": {
+      "median": 0.07199204287060715,
+      "iqr": [
+        0.03952403175210979,
+        0.18808940206446845
+      ],
+      "median_ci95": [
+        0.054633791315101835,
+        0.10516486370036768
+      ],
+      "maximum_worst_case": 1.4803054102797484
+    },
+    "lesion_abs_delta_absdiff": {
+      "median": 0.008694727994694555,
+      "iqr": [
+        0.0037110071289008575,
+        0.01887918132524292
+      ],
+      "median_ci95": [
+        0.005289880816675835,
+        0.01498438492982835
+      ],
+      "maximum_worst_case": 0.04692431144284771
+    },
+    "lesion_abs_delta_symmetric_relative_diff": {
+      "median": 0.07618746694933179,
+      "iqr": [
+        0.037536403144418626,
+        0.1794438394444343
+      ],
+      "median_ci95": [
+        0.05492064233553681,
+        0.11649839218742147
+      ],
+      "maximum_worst_case": 0.39900146593957764
+    },
+    "outside_abs_delta_absdiff": {
+      "median": 0.00010683206184940023,
+      "iqr": [
+        4.341838770054998e-05,
+        0.0003207600866699761
+      ],
+      "median_ci95": [
+        6.770057378775003e-05,
+        0.00021077030761070003
+      ],
+      "maximum_worst_case": 0.0013721815325657
+    },
+    "outside_abs_delta_symmetric_relative_diff": {
+      "median": 0.06472007680092753,
+      "iqr": [
+        0.031020282195772467,
+        0.12314313053902076
+      ],
+      "median_ci95": [
+        0.04836373566819119,
+        0.09008771560873498
+      ],
+      "maximum_worst_case": 0.4964815341423198
+    },
+    "condition_response_ratio_absdiff": {
+      "median": 7.5690604137880975,
+      "iqr": [
+        1.0411827814646728,
+        34.12585981583351
+      ],
+      "median_ci95": [
+        2.5718793126561383,
+        12.566219808845396
+      ],
+      "maximum_worst_case": 178.34085405885634
+    },
+    "condition_response_ratio_symmetric_relative_diff": {
+      "median": 0.09623517642295965,
+      "iqr": [
+        0.04822333696533358,
+        0.19696100172036507
+      ],
+      "median_ci95": [
+        0.07676658398510489,
+        0.17877444331697906
+      ],
+      "maximum_worst_case": 0.7683481417411513
+    },
+    "global_abs_delta_absdiff": {
+      "median": 0.0001050514223213,
+      "iqr": [
+        4.443377221275003e-05,
+        0.0002945266632403999
+      ],
+      "median_ci95": [
+        6.178457344715007e-05,
+        0.00018794825480809965
+      ],
+      "maximum_worst_case": 0.0039728911519714034
+    },
+    "global_abs_delta_symmetric_relative_diff": {
+      "median": 0.06342027375384661,
+      "iqr": [
+        0.028340150139820774,
+        0.13275811929990555
+      ],
+      "median_ci95": [
+        0.041624395158471265,
+        0.08722466513720002
+      ],
+      "maximum_worst_case": 0.4594693370375593
+    }
+  },
+  "bootstrap_repeats": 10000,
+  "test_accessed": false,
+  "claim_boundary": "Only two variants are available per source. Results quantify two-variant repeatability and must not be described as broad 5-10 seed robustness."
+}

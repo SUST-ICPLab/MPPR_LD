@@ -1,0 +1,51 @@
+{
+  "status": "REGISTERED_AND_RUNNING_FIXED18_GEOMETRY_DECOMPOSITION",
+  "hashes": {
+    "implementation": "70E12587F4F0B2969DF3B9CB227B1CD5B65681E9BB004BDAC1C59CFE6E19502C",
+    "independent": "C27827181F0361A063BA25049124707011976D30FEA4D490C5AAB5B72E1C7C97",
+    "repair_balanced_core_trial.py": "67E0C4117E0041F61C236283E1F6600136CF24E60CEAAC0069955715BFA351AB",
+    "repair_conditioned_residual_trial.py": "641E34E54514468FD31533DDA5BB8524FA0809DB9FE68A3AA0F3BAD36D476709",
+    "repair_paired_intensity_trial.py": "11DEED51922F75472A304F128A2EBDA8CC42560DD567D58CDF2EBFD237BC6D6E",
+    "diagnose_paired_intensity_coupling.py": "59AFA4DB28C6644799CCE14C51EE69A5141EAF46CC375B6E80C4AE510716CCE5",
+    "diagnose_edge_position.py": "94FA02C10F748C954049A49986A4B607C70F16E2F524A36028D3E93482623A7E",
+    "server_diagnosis.py": "D06A13F952E92931319B66401B342E567FBC4949DE88BCC972FBD8C4E25F499F",
+    "independent_boundary_metrics.py": "AA5D51DC8617DCCE603C71A94C3675953C11635477A00CF7202FF8CD22308D90",
+    "current_PROTOCOL.json": "970957B2D1B390FC1381FB4AB46F7456B359637F7E4B28678C64C0C1EF85BC92",
+    "current_SELECTION.json": "A4CE80CAAB984125FA5CCA1878A3EDDDF10229EC163CB37FE38D245F76F0C637",
+    "current_VERIFICATION.json": "A0832CA163BB76903B6FA3CAEDCE33210459FE09245E95E860DE48AA15348864",
+    "current_SUPPLEMENTAL_SAFETY.json": "A32744581F01E2878652A2863083079CCF8B8F89AE63F53D7394FC307E97EC39",
+    "current_B3_boundary_seed20260920/head.pt": "734CEA2F505E5128CFBF990D1FDC3B2B27A5B64C082F4895281FBBC4789B8790",
+    "current_B3_boundary_seed20260920/TRAIN_COMPLETE.json": "381BA39178942FE5823F9F89041BFA8D3C0FD5FDCE1DDB8BA6A82FD8AF582270",
+    "previous_PROTOCOL.json": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+    "previous_SELECTION.json": "F498F60EBDE8A58E2A9482326DDDA6A2CBF4E69DE3D5EEBDA3895CA6D93AA8D8",
+    "previous_VERIFICATION.json": "2C38F71D7E35E56FE2A0D6BEBD04F3471D4E6449D57017081E2FC673B8EA2108",
+    "previous_SUPPLEMENTAL_SAFETY.json": "FEAB96C1ACF0AA7037FCEE2207BB7D6A4C371707C1ADBB366A81C2487B3FCC0F",
+    "previous_B3_boundary_seed20260920/head.pt": "AFF5CE96EB57EABF20FDCF1E19CDF9B7AB64FB042A86194AF9272CE801F3ADB0",
+    "previous_B3_boundary_seed20260920/TRAIN_COMPLETE.json": "6D88FAC1CED95EC4DC7EC69E6B2CD39C95354B3DB21D3FFD1D76436C025FB2EB",
+    "previous_diagnostic": "9FB2C7A5EB6E36290C4BCF838EAECCFD73E22A34FCB9FA76A54A3390CFDE31C4"
+  },
+  "arms": [
+    "B0",
+    "trial17",
+    "trial18",
+    "inner_intensity17",
+    "generated_transport17",
+    "outer_intensity17",
+    "outer_transport17",
+    "generated_inner17"
+  ],
+  "variants": [
+    0,
+    1
+  ],
+  "optimizer_updates": 0,
+  "new_fits": 0,
+  "scale_search": false,
+  "replacements": "18 fixed native final state with separately replaced17 inner intensity, generated inner transport, outer intensity, outer transport; generated inner pair also checked. All18 paired residual and paired transport retained in replacement arms.",
+  "measurements": "Same paired objective/boundary partitions; generated two-variant median automatic ASD/HD95/background, original support delta and whole/band/interior diversity. Exact prior B0/17 scalar replay where available.",
+  "invariants": "Fixed model snapshots and source hashes unchanged. Generated-only transport leaves paired output exact; inner replacement leaves gate<=0 exact; outer replacement leaves gate>=0 exact. Original cap and protection all arms.",
+  "decision": "Locate geometry retreat among intensity/transport and sides before any change to difference-preservation objective or training rule. No replacement checkpoint exported or selected.",
+  "limits": "Seen fit16, not independent generalization/anatomy. Replacements are associations, not trainability proof. No null-condition response assessment, tune/audit images or clinical quality claim.",
+  "n_fit_sources": 16,
+  "protocol_sha256": "5F3B7D38578E55295ED7FE99678ECA7E6AA8A793EFDC405192AE9243A162E8F7"
+}

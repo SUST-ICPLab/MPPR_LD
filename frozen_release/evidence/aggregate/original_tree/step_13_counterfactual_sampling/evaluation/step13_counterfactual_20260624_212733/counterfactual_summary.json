@@ -1,0 +1,117 @@
+{
+  "created_at": "2026-06-24T21:29:19",
+  "num_pairwise_comparisons": 32,
+  "same_foreground_different_lesion": {
+    "count": 24,
+    "global_abs_change": {
+      "mean": 0.12482196527222793,
+      "std": 0.023159460429517074
+    },
+    "foreground_abs_change": {
+      "mean": 0.11999100384612878,
+      "std": 0.024616355953015798
+    },
+    "lesion_union_abs_change": {
+      "mean": 0.29849041625857353,
+      "std": 0.07230925301400268
+    },
+    "nonlesion_foreground_abs_change": {
+      "mean": 0.1102890952800711,
+      "std": 0.0205397369733734
+    },
+    "nonlesion_interior_abs_change": {
+      "mean": 0.10552406109248598,
+      "std": 0.03916331246550904
+    },
+    "nonlesion_boundary_abs_change": {
+      "mean": 0.12092223561679323,
+      "std": 0.04064074342358194
+    },
+    "localization_ratio": {
+      "mean": 2.732577731168773,
+      "std": 0.5691620428077434
+    },
+    "interior_localization_ratio": {
+      "mean": 3.2257325504293113,
+      "std": 1.4131062999547581
+    },
+    "boundary_to_interior_ratio": {
+      "mean": 1.4272511846466764,
+      "std": 0.8791638222279997
+    },
+    "lesion_focus_fraction": {
+      "mean": 0.13866609784434777,
+      "std": 0.0817421464757835
+    },
+    "lesion_vs_interior_change_fraction": {
+      "mean": 0.20937836439701937,
+      "std": 0.13479290823427578
+    },
+    "lesion_union_fraction_of_foreground": {
+      "mean": 0.05431951852217969,
+      "std": 0.0287677732449852
+    }
+  },
+  "same_lesion_different_foreground": {
+    "count": 8,
+    "global_abs_change": {
+      "mean": 0.00045689090620726347,
+      "std": 5.131160352628547e-05
+    },
+    "foreground_abs_change": {
+      "mean": 0.00044081656596972607,
+      "std": 2.7932927661665847e-05
+    },
+    "lesion_union_abs_change": {
+      "mean": 0.000909541646251455,
+      "std": 0.00017974322527475784
+    },
+    "nonlesion_foreground_abs_change": {
+      "mean": 0.0004253610532032326,
+      "std": 2.276774065503769e-05
+    },
+    "nonlesion_interior_abs_change": {
+      "mean": 0.0003002336379722692,
+      "std": 2.6423826088506924e-05
+    },
+    "nonlesion_boundary_abs_change": {
+      "mean": 0.0006252247476368211,
+      "std": 6.6197078628221e-05
+    },
+    "localization_ratio": {
+      "mean": 2.1448229779934076,
+      "std": 0.4332478709193538
+    },
+    "interior_localization_ratio": {
+      "mean": 3.0053882024867375,
+      "std": 0.3341816386166234
+    },
+    "boundary_to_interior_ratio": {
+      "mean": 2.1082666849758054,
+      "std": 0.3499360401734529
+    },
+    "lesion_focus_fraction": {
+      "mean": 0.08330934002559345,
+      "std": 0.046184381858960996
+    },
+    "lesion_vs_interior_change_fraction": {
+      "mean": 0.17250877767069156,
+      "std": 0.09807552456539355
+    },
+    "lesion_union_fraction_of_foreground": {
+      "mean": 0.045707346873256935,
+      "std": 0.030469447405284244
+    }
+  },
+  "interpretation_flags": {
+    "lesion_change_exceeds_nonlesion_change": true,
+    "lesion_change_exceeds_nonlesion_interior_change": true,
+    "focus_exceeds_volume_fraction": true,
+    "boundary_change_is_present": true,
+    "primary_localization_ratio": 2.732577731168773,
+    "primary_interior_localization_ratio": 3.2257325504293113,
+    "primary_boundary_to_interior_ratio": 1.4272511846466764,
+    "primary_lesion_focus_fraction": 0.13866609784434777,
+    "primary_lesion_volume_fraction": 0.05431951852217969
+  }
+}

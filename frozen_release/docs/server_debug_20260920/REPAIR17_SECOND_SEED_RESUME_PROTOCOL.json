@@ -1,0 +1,17 @@
+{
+  "status": "REGISTERED_MAPPING_FIX_BEFORE_CANDIDATE_TRAINING",
+  "replication_protocol_sha256": "AADD219E56C385AC14D415BEDF907D7AE819E3055BC7CCF9D46C1F7D03A6920E",
+  "implementation_sha256": "D23F095FAA3358C927F27B9F532E2D7D55A40557AC06034332DEDF8C3D93135F",
+  "pipeline_sha256": "E8F5C03CC6EF23F7F3D1385066D44391CCCE06A06F46C8E50DDB181E7A619596",
+  "original_failed_exit_sha256": "C306A2CFA6C56996E1DBB0DB76DD79F411AAA35EA35C44CB8A30A27B6A43B2DD",
+  "completed_control_head_sha256": "F3170AF5B7D70FCB6AB2B185BCA753D927BB2D8FF32FD17A0C19898C61BCCFC1",
+  "completed_control_log_sha256": "46DC31D9C91E94FE7C1F87E13730850B406D3985C1EB0650783D3CD70B72BDA1",
+  "original_replication_implementation_sha256": "2D4842CC13ED93FBE75FF0A71B785CAEC4E1872069517FF3DAE88B42AA57581C",
+  "historical_geometry_implementation_sha256": "5BB27DF96DE2DE85BD9351547286428BB5F734D3AAD661475B68D7745B3F1EE7",
+  "reason": "Candidate installation mutates geometry.GeometryAdapter to a transport model. The original mapping used that mutable attribute instead of capturing the historical intensity-only class.",
+  "fix": "Capture the original class at import time; supply it only to the control-mapping routine. Original mapping arithmetic, 4fit x3 purpose/variant comparisons and native outputs unchanged.",
+  "new_control_optimizer_updates": 0,
+  "candidate_not_yet_trained": true,
+  "training_objectives_thresholds_and_budget_unchanged": true,
+  "audit_access": false
+}

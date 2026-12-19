@@ -1,0 +1,18 @@
+{
+  "status": "PASS_TRAINING_RECORD_RECOMPUTATION_NOT_QUALITY",
+  "seed": 20260920,
+  "updates": 192,
+  "native_parameters": 4056,
+  "source_primary_variant_order_exact": true,
+  "gradient_balance_recomputed": true,
+  "core_gradient_exclusion_maxabs": 0.0,
+  "native_fold_maxabs": 0.0,
+  "training_runtime_seconds": 618.1765239238739,
+  "head_sha256": "734CEA2F505E5128CFBF990D1FDC3B2B27A5B64C082F4895281FBBC4789B8790",
+  "protocol_sha256": "970957B2D1B390FC1381FB4AB46F7456B359637F7E4B28678C64C0C1EF85BC92",
+  "difference_active_steps": 191,
+  "difference_weight_min": 0.0,
+  "difference_weight_max": 12.645437970435768,
+  "difference_weight_median": 4.482326389750238,
+  "quality_pass_proven": false
+}

@@ -1,0 +1,117 @@
+{
+  "status": "NO_CANDIDATE_PASSED",
+  "selected": null,
+  "seed": 20260920,
+  "results": {
+    "B3_boundary": {
+      "values": {
+        "boundary_vs_B0": 0.8128469940986481,
+        "boundary_vs_B1": 0.9700684374893189,
+        "global_vs_B0": 0.9426687554585775,
+        "lesion_vs_B0": 1.0,
+        "interior_vs_B0": 1.0,
+        "boundary_p90_vs_B0": 0.7864709225248362,
+        "generated_boundary_vs_B0": 0.16124480289097265,
+        "generated_support_vs_B0": 0.8003782118828049,
+        "generated_contrast_absolute_change": 0.0,
+        "diversity_ratio": 1.0,
+        "condition_lesion_ratio": 1.0,
+        "condition_outside_ratio": 0.9788269920532907
+      },
+      "checks": {
+        "paired_boundary_improved": true,
+        "beats_equal_budget_control": false,
+        "global_preserved": true,
+        "lesion_preserved": true,
+        "interior_preserved": true,
+        "tail_preserved": true,
+        "generated_boundary_improved": true,
+        "generated_support_preserved": true,
+        "generated_lesion_contrast_preserved": true,
+        "diversity_preserved": true,
+        "condition_response_preserved": true,
+        "condition_outside_preserved": true
+      },
+      "pass": false
+    }
+  },
+  "protocol_sha256": "3429D61B41C7C184819CF8E8047CF513C14ECC6914E057D594F9CA879DDEDDA1",
+  "expanded_checks": {
+    "values": {
+      "independent_asd_vox_ratio": 0.9390605165835807,
+      "independent_hd95_vox_ratio": 1.0,
+      "outer_absolute_error_ratio": 0.7317777642252979,
+      "paired_global_l1": {
+        "baseline_max": 0.0319960713672021,
+        "candidate_max": 0.0304537399394246,
+        "failure_threshold_B0_p90": 0.03180485418661266,
+        "baseline_failures": 2,
+        "candidate_failures": 0
+      },
+      "paired_lesion_l1": {
+        "baseline_max": 0.0746169390658419,
+        "candidate_max": 0.0746169390658419,
+        "failure_threshold_B0_p90": 0.05422714911785344,
+        "baseline_failures": 2,
+        "candidate_failures": 2
+      },
+      "paired_boundary_l1": {
+        "baseline_max": 0.0724896677120299,
+        "candidate_max": 0.0621946892024241,
+        "failure_threshold_B0_p90": 0.07135470754254007,
+        "baseline_failures": 2,
+        "candidate_failures": 0
+      },
+      "paired_interior_l1": {
+        "baseline_max": 0.0673783158854672,
+        "candidate_max": 0.0673783158854672,
+        "failure_threshold_B0_p90": 0.0427933808134888,
+        "baseline_failures": 2,
+        "candidate_failures": 2
+      },
+      "generated_independent_asd_vox": {
+        "baseline_max": 0.5566344472385905,
+        "candidate_max": 0.5345527304063384,
+        "failure_threshold_B0_p90": 0.5273483829545912,
+        "baseline_failures": 2,
+        "candidate_failures": 1
+      },
+      "generated_independent_hd95_vox": {
+        "baseline_max": 1.4142135623730951,
+        "candidate_max": 1.4142135623730951,
+        "failure_threshold_B0_p90": 1.4142135623730951,
+        "baseline_failures": 0,
+        "candidate_failures": 0
+      },
+      "generated_outer_absolute_error": {
+        "baseline_max": 0.0699593622593851,
+        "candidate_max": 0.0489980402479478,
+        "failure_threshold_B0_p90": 0.06073820355061191,
+        "baseline_failures": 2,
+        "candidate_failures": 0
+      }
+    },
+    "checks": {
+      "independent_asd_vox_improved": true,
+      "independent_hd95_vox_improved": true,
+      "outer_absolute_error_improved": true,
+      "paired_global_l1_worst_preserved": true,
+      "paired_global_l1_failure_count_preserved": true,
+      "paired_lesion_l1_worst_preserved": true,
+      "paired_lesion_l1_failure_count_preserved": true,
+      "paired_boundary_l1_worst_preserved": true,
+      "paired_boundary_l1_failure_count_preserved": true,
+      "paired_interior_l1_worst_preserved": true,
+      "paired_interior_l1_failure_count_preserved": true,
+      "generated_independent_asd_vox_worst_preserved": true,
+      "generated_independent_asd_vox_failure_count_preserved": true,
+      "generated_independent_hd95_vox_worst_preserved": true,
+      "generated_independent_hd95_vox_failure_count_preserved": true,
+      "generated_outer_absolute_error_worst_preserved": true,
+      "generated_outer_absolute_error_failure_count_preserved": true
+    },
+    "pass": true,
+    "failure_definition": "Fixed B0 p90 exceedance; engineering definition, not clinical failure."
+  },
+  "claim_boundary": "Conditional source-assisted engineering screen; no independent anatomical or clinical proof"
+}

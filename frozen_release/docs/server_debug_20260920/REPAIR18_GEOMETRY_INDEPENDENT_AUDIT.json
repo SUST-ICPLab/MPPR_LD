@@ -1,0 +1,16 @@
+{
+  "status": "PASS_INDEPENDENT_FIXED18_DECOMPOSITION_RECOMPUTATION",
+  "n_sources": 16,
+  "arms": 8,
+  "recomputed_scalar_checks": 744,
+  "prior17_B0_exact": true,
+  "boundary_partition_verified": true,
+  "optimizer_updates": 0,
+  "new_fits": 0,
+  "second_seed_and_audit_closed": true,
+  "result_sha256": "342D6E3E26E93FE171FCF63894F6056535FB1038210B3652B1299F400523DE86",
+  "protocol_sha256": "5F3B7D38578E55295ED7FE99678ECA7E6AA8A793EFDC405192AE9243A162E8F7",
+  "cases_sha256": "74C6C37279EA05E93720CB0709D5CCAC7A22F0C5B965223903E677429CCE477D",
+  "auditor_sha256": "74BD6F632E9438B84F5E98E8D0C2BD4941895F8257666EC2B6A54516A88F441D",
+  "limits": "Independently recomputes scalar records, not image inference. Fixed branch swaps do not establish a trainable fix, independent anatomy, or clinical improvement; runtime tensor invariants rely on the hash-registered completed diagnostic."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS_INTERNAL_TRAIN_VAL_LOCKED_TEST_EXCLUDED",
+  "counts": {
+    "train": 56,
+    "val": 10
+  },
+  "total": 66,
+  "test_rows_written": 0,
+  "source_split_manifest": "code/ultra/18_downstream_validation/datasets/step18_split_final/holdout/subject_split.csv",
+  "manifest_sha256": "5262C52D2039F88784909D38E23BB48116222DBE370C6B40EEDAC4C19889D11B",
+  "scope": "internal privacy/distribution sensitivity analysis only; not external generalization"
+}

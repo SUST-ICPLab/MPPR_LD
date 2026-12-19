@@ -1,0 +1,19 @@
+{
+  "case": "C003",
+  "rule": "Audit case nearest median per-case paired-boundary repair/B0 ratio; tie pseudonym",
+  "ratio": 0.7608748366396334,
+  "slice_axis": 2,
+  "slice_index": 70,
+  "slice_rule": "Maximal lesion area; first tie",
+  "crop": "full field",
+  "grayscale": [
+    -1,
+    1
+  ],
+  "difference": [
+    0,
+    0.15
+  ],
+  "interpolation": "nearest",
+  "units": "working voxels"
+}

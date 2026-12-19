@@ -1,0 +1,10 @@
+{
+  "status": "SECOND_SEED_FULL_SCREEN_COMPLETE",
+  "seed": 20260921,
+  "all_gates_pass": true,
+  "failed_checks": [],
+  "protocol_sha256": "5F0E6036E1AA24D7A6913FD2634BCCA946AF532842D3D1980F63C40B23757ACB",
+  "replication_protocol_sha256": "50E07AB1318153BEE90274F48F654735E6E5FE478B3378A1C077518C42160CB0",
+  "audit_access": false,
+  "formal_model_replaced": false
+}

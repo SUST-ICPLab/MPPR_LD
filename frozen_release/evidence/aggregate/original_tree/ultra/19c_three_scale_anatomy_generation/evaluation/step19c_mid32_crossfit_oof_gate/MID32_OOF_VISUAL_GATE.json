@@ -1,0 +1,24 @@
+{
+  "gate": "step19c_mid32_crossfit_oof_visual",
+  "status": "PASS",
+  "manual_decision": true,
+  "reviewer": "project_owner_manual_review_20260801",
+  "note": "OOF-low32 preserves brain contours and cross-view anatomy without systematic collapse, leakage, or checkerboard artifacts. It remains visibly smooth because the high64 frequency layer is not yet included; this PASS only authorizes High64 training and does not validate final MRI sharpness.",
+  "recorded_utc": "2026-07-31T16:45:42.305078+00:00",
+  "oof_payload": "code/ultra/19c_three_scale_anatomy_generation/oof/step19c_mid32_crossfit_v1/mid32_train_oof_low32.pt",
+  "oof_payload_sha256": "438E416F02290AFC52BE306AA721938BF14855CEE72CABACB816809CB18B4CD6",
+  "audit_summary": "code/ultra/19c_three_scale_anatomy_generation/evaluation/step19c_mid32_crossfit_oof_gate/mid32_oof_audit_summary.json",
+  "audit_summary_sha256": "7D716B662448886F6BB173FA43D08337C25773A89127626378A4407012E7834D",
+  "audit_status": "NUMERIC_PASS_REQUIRES_MID32_OOF_VISUAL_REVIEW",
+  "montage_sha256": {
+    "sagittal": "FC39DA4F3024190E11E73E7E048CDB9EB3569CA75C37D72FE35A051AB3CFC6ED",
+    "coronal": "1068F7A3DA72A5C26F130EE256085BB2B3EBA5DF1A0478927AF10E5466319D12",
+    "axial": "FAC451436F101C5CAD6844F9B0D80462286B0935CBE5EE14703DA6536BB05695"
+  },
+  "high64_formal_training_authorized": true,
+  "official_validation_used": false,
+  "test_access_authorized": false,
+  "test_used": false,
+  "next_authorized_stage": "high64_formal_training_implementation",
+  "interpretation": "PASS validates leakage-free generated-low32 OOF inputs for High64 training; it does not validate High64 or final MRI quality."
+}

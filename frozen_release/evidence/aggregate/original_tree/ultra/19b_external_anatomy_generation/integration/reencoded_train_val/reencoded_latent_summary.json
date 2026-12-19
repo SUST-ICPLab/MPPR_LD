@@ -1,0 +1,30 @@
+{
+  "num_cases": 66,
+  "splits": [
+    "train",
+    "val"
+  ],
+  "latent_shape": [
+    2,
+    64,
+    64,
+    64
+  ],
+  "latent_source": "mu",
+  "checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+  "output_dir": "code/ultra/19b_external_anatomy_generation/integration/reencoded_train_val",
+  "train_channel_mean": [
+    0.1441737413406372,
+    -0.37734848260879517
+  ],
+  "train_channel_std": [
+    0.8462161421775818,
+    0.36329343914985657
+  ],
+  "global_mean": -0.12355787307024002,
+  "global_std": 0.6983470320701599,
+  "min": -4.178000450134277,
+  "max": 3.948728084564209,
+  "test_physically_excluded": true,
+  "warning": "The representation changed despite the same tensor shape; both diffusion stages must be retrained from scratch."
+}

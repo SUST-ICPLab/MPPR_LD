@@ -1,0 +1,14 @@
+{
+  "status": "PASS_PUBLIC_RELEASE_VERIFICATION",
+  "generated_at": "2026-09-20T19:39:18.8536842+08:00",
+  "target_name": "GitHub_Paper_Release_Step16C_20260920",
+  "count_scope": "All files except this audit JSON and RELEASE_FILE_MANIFEST.csv",
+  "file_count": 993,
+  "total_bytes": 5007511.0,
+  "forbidden_binary_files": [],
+  "oversized_files": [],
+  "identity_path_files": [],
+  "credential_files": [],
+  "invalid_json_files": [],
+  "note": "Static technical screen only. Existing records were not re-reviewed for privacy or scientific validity."
+}

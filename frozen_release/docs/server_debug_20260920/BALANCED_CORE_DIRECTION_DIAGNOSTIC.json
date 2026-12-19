@@ -1,0 +1,230 @@
+{
+  "status": "FIT_ONLY_SINGLE_COMMON_DESCENT_DIRECTION_CHECK",
+  "seeds": {
+    "20260920": {
+      "solve": {
+        "core_coordinate_norm": 2.1685069664965226,
+        "discrepancy_coordinate_norm": 0.361901168072144,
+        "component_coordinate_cosine": -0.5257420054118236,
+        "equivalent_discrepancy_weight": 5.991986646653311,
+        "unnormalized_raw_rms": 2.5071085710742356,
+        "solve_core_derivative": -0.4102063137778166,
+        "solve_discrepancy_derivative": -0.06845915018968342
+      },
+      "check_derivatives": {
+        "core_paired_photo": {
+          "median": -0.3766161613381801,
+          "min": -0.5897906191654764,
+          "max": 0.18660735522060032
+        },
+        "paired_displacement": {
+          "median": -0.0003349382612779308,
+          "min": -0.0006179532334027395,
+          "max": -0.00021100413116646572
+        },
+        "actual_paired_boundary": {
+          "median": -0.16554695525676089,
+          "min": -0.4069267459865426,
+          "max": 0.028792486658362156
+        },
+        "actual_paired_global": {
+          "median": -0.022204788011088158,
+          "min": -0.05706786914303101,
+          "max": 0.0031250624386653224
+        },
+        "actual_paired_photo": {
+          "median": -0.20418098632649717,
+          "min": -0.46323136841957546,
+          "max": 0.03184341640307934
+        },
+        "generated_background": {
+          "median": -0.035479903534595576,
+          "min": -0.07597541848200345,
+          "max": 0.011489754959317408
+        },
+        "generated_structure": {
+          "median": -0.008273739846965089,
+          "min": -0.3135506420854203,
+          "max": 0.25228490109365326
+        },
+        "generated_displacement": {
+          "median": 0.0004008157944713728,
+          "min": -9.454417432544601e-05,
+          "max": 0.0011660155997523743
+        },
+        "whole_diversity_ratio": {
+          "median": 0.07486876105848662,
+          "min": 0.014914806960580394,
+          "max": 0.11083382320277262
+        },
+        "difference_discrepancy": {
+          "median": -0.06156706201443189,
+          "min": -0.09559899789273067,
+          "max": -0.044793811609268444
+        },
+        "core_total": {
+          "median": -0.43550606743203446,
+          "min": -0.9792333408441645,
+          "max": 0.431983305867668
+        }
+      },
+      "check_mean": {
+        "core_paired_photo": -0.3038647836448329,
+        "paired_displacement": -0.0003603099116249769,
+        "actual_paired_boundary": -0.17170917684598072,
+        "actual_paired_global": -0.02151072270418209,
+        "actual_paired_photo": -0.2050572608026063,
+        "generated_background": -0.0332436222521899,
+        "generated_structure": -0.04317578769562066,
+        "generated_displacement": 0.0004942792247516791,
+        "whole_diversity_ratio": 0.07125708237265926,
+        "difference_discrepancy": -0.0644290554524176,
+        "core_total": -0.3801502242795167
+      },
+      "check_negative_count": {
+        "core_paired_photo": 14,
+        "paired_displacement": 16,
+        "actual_paired_boundary": 15,
+        "actual_paired_global": 15,
+        "actual_paired_photo": 15,
+        "generated_background": 14,
+        "generated_structure": 8,
+        "generated_displacement": 2,
+        "whole_diversity_ratio": 0,
+        "difference_discrepancy": 16,
+        "core_total": 14
+      },
+      "check_positive_count": {
+        "core_paired_photo": 2,
+        "paired_displacement": 0,
+        "actual_paired_boundary": 1,
+        "actual_paired_global": 1,
+        "actual_paired_photo": 1,
+        "generated_background": 2,
+        "generated_structure": 8,
+        "generated_displacement": 14,
+        "whole_diversity_ratio": 16,
+        "difference_discrepancy": 0,
+        "core_total": 2
+      }
+    },
+    "20260921": {
+      "solve": {
+        "core_coordinate_norm": 1.101629477572453,
+        "discrepancy_coordinate_norm": 0.30998869943960095,
+        "component_coordinate_cosine": 0.1187856359733828,
+        "equivalent_discrepancy_weight": 3.5537730232230533,
+        "unnormalized_raw_rms": 6.529199844591419,
+        "solve_core_derivative": -0.18876543297933673,
+        "solve_discrepancy_derivative": -0.05311690750810489
+      },
+      "check_derivatives": {
+        "core_paired_photo": {
+          "median": -0.18688585852873738,
+          "min": -0.4400477458168231,
+          "max": 0.19187905753324344
+        },
+        "paired_displacement": {
+          "median": -0.00019739818778959051,
+          "min": -0.0004398931143019422,
+          "max": -0.00011519912942901181
+        },
+        "actual_paired_boundary": {
+          "median": -0.12966394281546684,
+          "min": -0.2722739666813571,
+          "max": 0.13993874837869616
+        },
+        "actual_paired_global": {
+          "median": -0.015434806961922991,
+          "min": -0.03507472215044428,
+          "max": 0.014100731018776867
+        },
+        "actual_paired_photo": {
+          "median": -0.18178941869542156,
+          "min": -0.33043907354612156,
+          "max": 0.14760085809209164
+        },
+        "generated_background": {
+          "median": -0.03487053010476866,
+          "min": -0.07107495161306399,
+          "max": 0.02721558650524764
+        },
+        "generated_structure": {
+          "median": -0.1345861295279725,
+          "min": -0.3150408451961755,
+          "max": 0.13668662132706075
+        },
+        "generated_displacement": {
+          "median": -4.566360895838894e-06,
+          "min": -0.00018603534664370108,
+          "max": 0.00019986770116916491
+        },
+        "whole_diversity_ratio": {
+          "median": 0.16796026591077856,
+          "min": 0.0787493962293132,
+          "max": 0.18604061848861145
+        },
+        "difference_discrepancy": {
+          "median": -0.048554868981239965,
+          "min": -0.058544032508008326,
+          "max": -0.0417529630072609
+        },
+        "core_total": {
+          "median": -0.34349943168144037,
+          "min": -0.7280474329440706,
+          "max": 0.2305707694700665
+        }
+      },
+      "check_mean": {
+        "core_paired_photo": -0.13671311001489495,
+        "paired_displacement": -0.00022233747333482137,
+        "actual_paired_boundary": -0.10152057501358717,
+        "actual_paired_global": -0.013104478532402562,
+        "actual_paired_photo": -0.14905562924008778,
+        "generated_background": -0.026915371980603654,
+        "generated_structure": -0.10495553921054913,
+        "generated_displacement": 3.9743182151928905e-06,
+        "whole_diversity_ratio": 0.1592132268709752,
+        "difference_discrepancy": -0.04940830977688995,
+        "core_total": -0.2688023843611674
+      },
+      "check_negative_count": {
+        "core_paired_photo": 12,
+        "paired_displacement": 16,
+        "actual_paired_boundary": 13,
+        "actual_paired_global": 13,
+        "actual_paired_photo": 13,
+        "generated_background": 11,
+        "generated_structure": 12,
+        "generated_displacement": 9,
+        "whole_diversity_ratio": 0,
+        "difference_discrepancy": 16,
+        "core_total": 13
+      },
+      "check_positive_count": {
+        "core_paired_photo": 4,
+        "paired_displacement": 0,
+        "actual_paired_boundary": 3,
+        "actual_paired_global": 3,
+        "actual_paired_photo": 3,
+        "generated_background": 5,
+        "generated_structure": 4,
+        "generated_displacement": 7,
+        "whole_diversity_ratio": 16,
+        "difference_discrepancy": 0,
+        "core_total": 3
+      }
+    }
+  },
+  "fit_solve": 16,
+  "fit_check": 16,
+  "optimizer_updates": 0,
+  "coefficient_fits": 0,
+  "direction_steps": 0,
+  "image_reads": 0,
+  "new_backpropagation": 0,
+  "protocol_sha256": "043A655F3914454B080FF237271D6BA1B322C1570DFC653AA292D833A130187A",
+  "cases_sha256": "70796E07E26105EE738761B265FDA66BAC9777301B283895E95F61D0E7966AD7",
+  "directions_sha256": "2E631EA174449FBD9025F79F5BBEC8E9DFBB640333A3EDDED9DCFBF25FF61B74",
+  "limits": "Exploratory reuse of stored adaptive fit gradients. No finite step, image quality, null-response, AdamW trajectory, or independent-generalization claim. Original full gates and closed audit unchanged."
+}

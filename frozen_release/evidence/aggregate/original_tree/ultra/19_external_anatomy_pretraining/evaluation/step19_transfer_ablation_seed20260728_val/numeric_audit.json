@@ -1,0 +1,171 @@
+{
+  "schema_version": "step19_external_anatomy_v1",
+  "status": "NUMERIC_COMPLETE_REQUIRES_VISUAL_GATE",
+  "scientific_question": "Does external T2 anatomy pretraining improve BONBID ADC validation reconstruction at fixed 128^3?",
+  "comparison": "scratch vs external_pretrained; paired BONBID validation subjects",
+  "finetune_seed": 20260728,
+  "case_count": 10,
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "metrics": {
+    "global_l1": {
+      "scratch_mean": 0.02477653753012419,
+      "transfer_mean": 0.013426515087485314,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.011350022442638875,
+        "ci95_low": -0.013279879239853472,
+        "ci95_high": -0.009987619074527174,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "foreground_l1": {
+      "scratch_mean": 0.028534653410315514,
+      "transfer_mean": 0.016036410350352526,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.012498243059962989,
+        "ci95_low": -0.014290430897381157,
+        "ci95_high": -0.011157144149765373,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "gradient_l1": {
+      "scratch_mean": 0.01653061416000128,
+      "transfer_mean": 0.010617766622453928,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.00591284753754735,
+        "ci95_low": -0.00622253896901384,
+        "ci95_high": -0.0056438227300532155,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "high_frequency_l1": {
+      "scratch_mean": 0.014473529066890478,
+      "transfer_mean": 0.009130100999027491,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.005343428067862988,
+        "ci95_low": -0.005613896930590272,
+        "ci95_high": -0.005068267810856924,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "support_dice": {
+      "scratch_mean": 0.9987315833961843,
+      "transfer_mean": 0.9999394524180838,
+      "delta_transfer_minus_scratch": {
+        "mean": 0.0012078690218995547,
+        "ci95_low": 0.00039587216882087305,
+        "ci95_high": 0.0023735718580204066,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "higher_is_better"
+    },
+    "lesion_l1": {
+      "scratch_mean": 0.0381937075406313,
+      "transfer_mean": 0.019297520443797112,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.01889618709683418,
+        "ci95_low": -0.023180315936915576,
+        "ci95_high": -0.013638683836907152,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "lesion_boundary_l1": {
+      "scratch_mean": 0.05494149932637811,
+      "transfer_mean": 0.02892380245029926,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.026017696876078845,
+        "ci95_low": -0.034014347228221595,
+        "ci95_high": -0.017869283726904543,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    },
+    "lesion_contrast_l1": {
+      "scratch_mean": 0.006772837042808533,
+      "transfer_mean": 0.0031692229211330416,
+      "delta_transfer_minus_scratch": {
+        "mean": -0.0036036141216754915,
+        "ci95_low": -0.006580558996647596,
+        "ci95_high": -0.0008281904831528671,
+        "n": 10,
+        "bootstrap_iterations": 10000
+      },
+      "direction": "lower_is_better"
+    }
+  },
+  "scratch_checkpoint": "code/ultra/19_external_anatomy_pretraining/outputs/step19_bonbid_scratch_seed20260728/best.pt",
+  "scratch_checkpoint_sha256": "31E957BD15B31CB6021F02EEC4730BDC5FB2F3EC1BAF1ED8D43D08854F5FA316",
+  "transfer_checkpoint": "code/ultra/19_external_anatomy_pretraining/outputs/step19_bonbid_transfer_seed20260728/best.pt",
+  "transfer_checkpoint_sha256": "AA408DDB8F96AD23390D35A9027C8B807E837F0A4602689555A3C4D6FAEF06E5",
+  "external_pretrain_checkpoint_sha256": "5FB6DD849F59FE483EBB14ECB1F176E26D13C5591E3FED1DDE990820CB707553",
+  "manifest_sha256": "617DD8BEF07D7D62B3A080A4684CEA21F346F98B5E2A23F1BB4B9CC57F3293C1",
+  "controlled_fields": [
+    "target_shape",
+    "base_channels",
+    "latent_channels",
+    "epochs",
+    "patience",
+    "batch_size",
+    "gradient_accumulation_steps",
+    "learning_rate",
+    "weight_decay",
+    "foreground_loss_weight",
+    "lesion_loss_weight",
+    "gradient_loss_weight",
+    "high_frequency_loss_weight",
+    "anatomy_bce_weight",
+    "anatomy_dice_weight",
+    "lesion_boundary_loss_weight",
+    "lesion_contrast_loss_weight",
+    "kl_weight",
+    "percentile_low",
+    "percentile_high",
+    "seed",
+    "diagnostic_subset",
+    "max_train_cases",
+    "max_val_cases"
+  ],
+  "only_planned_arm_difference": "initialization",
+  "montages": [
+    "<PROJECT_ROOT>/code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260728_val/paired_axial.png",
+    "<PROJECT_ROOT>/code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260728_val/paired_coronal.png",
+    "<PROJECT_ROOT>/code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260728_val/paired_sagittal.png"
+  ],
+  "montage_sha256": {
+    "paired_axial.png": "3801757E92D9E9DB7958294D7202A9A47D40120ACDE797B6700B54F2B9250A9F",
+    "paired_coronal.png": "A5285374E5883B16CEEAF4BB0EDB669881DF12F25C505A4641E13102FA92FB02",
+    "paired_sagittal.png": "58506402C18CA207C42B9B5A672277C3CAF0C4BEE21CA6406EE66F94E76440A5"
+  },
+  "test_subjects_loaded": [],
+  "test_used": false,
+  "automatic_winner_declared": false,
+  "required_human_review": [
+    "brain contour continuity",
+    "ventricular and cortical structure",
+    "lesion boundary and local ADC contrast",
+    "new checkerboard, ringing, blur, or collapse artifacts"
+  ],
+  "next_required_step": "record_transfer_visual_gate"
+}

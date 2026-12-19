@@ -1,0 +1,649 @@
+{
+  "status": "FIT_ONLY_TRANSPORT_OBJECTIVE_AUDIT",
+  "n_fit_sources": 8,
+  "optimizer_updates": 0,
+  "metrics": {
+    "zero_paired_paired_total_inner_cosine": {
+      "median": 0.7325640818568608,
+      "min": 0.24138639247973231,
+      "max": 0.7528491206642329
+    },
+    "zero_paired_paired_total_inner_opposed_product_mass_fraction": {
+      "median": 0.003167395367052084,
+      "min": 0.000241243592730786,
+      "max": 0.04148128345784282
+    },
+    "zero_paired_paired_total_inner_direction_absmean": {
+      "median": 1.4929662731772576e-06,
+      "min": 7.901604763958596e-07,
+      "max": 1.7317070794805256e-06
+    },
+    "zero_paired_paired_total_inner_ideal_absmean": {
+      "median": 0.04797082051692536,
+      "min": 0.02523662409707636,
+      "max": 0.05264760254586298
+    },
+    "zero_paired_paired_total_inner_direction_positive_fraction": {
+      "median": 0.4933988887427463,
+      "min": 0.4629270032495839,
+      "max": 0.6476896069505191
+    },
+    "zero_paired_paired_total_outer_cosine": {
+      "median": 0.7102237132644236,
+      "min": 0.2658419862162805,
+      "max": 0.7620968062082835
+    },
+    "zero_paired_paired_total_outer_opposed_product_mass_fraction": {
+      "median": 0.0023787335297732757,
+      "min": 0.00039149243178587806,
+      "max": 0.0872399375463525
+    },
+    "zero_paired_paired_total_outer_direction_absmean": {
+      "median": 2.610643399343692e-07,
+      "min": 1.6006887794058936e-07,
+      "max": 2.9912318288611166e-07
+    },
+    "zero_paired_paired_total_outer_ideal_absmean": {
+      "median": 0.008331242742683034,
+      "min": 0.004765361591243533,
+      "max": 0.011726787981810996
+    },
+    "zero_paired_paired_total_outer_direction_positive_fraction": {
+      "median": 0.3843849967506726,
+      "min": 0.32590861427327994,
+      "max": 0.521737079133605
+    },
+    "zero_paired_paired_total_parameter_cosine": {
+      "median": 0.8783261256829314,
+      "min": 0.6543798204784625,
+      "max": 0.9699309107137621
+    },
+    "zero_paired_paired_total_parameter_opposed_product_mass_fraction": {
+      "median": 0.006228929008932424,
+      "min": 0.0004746232582089285,
+      "max": 0.09820726009519118
+    },
+    "zero_paired_paired_total_parameter_direction_absmean": {
+      "median": 0.008726268011875118,
+      "min": 0.007469113201973925,
+      "max": 0.010718746183330475
+    },
+    "zero_paired_paired_total_parameter_ideal_absmean": {
+      "median": 384.34305449376797,
+      "min": 305.0351674765701,
+      "max": 581.9171519066102
+    },
+    "zero_paired_paired_total_parameter_direction_positive_fraction": {
+      "median": 0.5314349112426036,
+      "min": 0.48668639053254437,
+      "max": 0.5658284023668639
+    },
+    "zero_paired_paired_total_loss": {
+      "median": 0.14708338677883148,
+      "min": 0.12754347920417786,
+      "max": 0.18364942073822021
+    },
+    "zero_generated_background_inner_cosine": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_background_inner_opposed_product_mass_fraction": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_background_inner_direction_absmean": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_background_inner_ideal_absmean": {
+      "median": 0.08575939754197176,
+      "min": 0.04881602877743689,
+      "max": 0.09285202710374159
+    },
+    "zero_generated_background_inner_direction_positive_fraction": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "zero_generated_background_outer_cosine": {
+      "median": 0.6809046490608452,
+      "min": 0.6564907276013999,
+      "max": 0.7102816122852215
+    },
+    "zero_generated_background_outer_opposed_product_mass_fraction": {
+      "median": 0.0005522508214218333,
+      "min": 0.0003717413141893979,
+      "max": 0.0010895553353691741
+    },
+    "zero_generated_background_outer_direction_absmean": {
+      "median": 3.567107128869573e-07,
+      "min": 2.045803422118935e-07,
+      "max": 4.3796944210238784e-07
+    },
+    "zero_generated_background_outer_ideal_absmean": {
+      "median": 0.01016736002169146,
+      "min": 0.00650205910965356,
+      "max": 0.012361637805963478
+    },
+    "zero_generated_background_outer_direction_positive_fraction": {
+      "median": 0.27672290083087725,
+      "min": 0.26156714116332785,
+      "max": 0.3466298288348673
+    },
+    "zero_generated_background_parameter_cosine": {
+      "median": 0.7181826250908098,
+      "min": 0.45262063557846716,
+      "max": 0.8158865134188119
+    },
+    "zero_generated_background_parameter_opposed_product_mass_fraction": {
+      "median": 0.0006217441572258975,
+      "min": 0.00023484348199055333,
+      "max": 0.0010911698698022813
+    },
+    "zero_generated_background_parameter_direction_absmean": {
+      "median": 0.008684281300505994,
+      "min": 0.006018248930827992,
+      "max": 0.011317499664213616
+    },
+    "zero_generated_background_parameter_ideal_absmean": {
+      "median": 569.5427420629552,
+      "min": 346.71017202452794,
+      "max": 778.6868212995445
+    },
+    "zero_generated_background_parameter_direction_positive_fraction": {
+      "median": 0.25184911242603547,
+      "min": 0.22263313609467456,
+      "max": 0.26479289940828404
+    },
+    "zero_generated_background_loss": {
+      "median": 0.06288320198655128,
+      "min": 0.04888888821005821,
+      "max": 0.06809214502573013
+    },
+    "zero_generated_structure_inner_cosine": {
+      "median": 0.5916161746668496,
+      "min": 0.5628521352789921,
+      "max": 0.6272167772677251
+    },
+    "zero_generated_structure_inner_opposed_product_mass_fraction": {
+      "median": 0.08735641493725836,
+      "min": 0.07202901078708153,
+      "max": 0.09898095447054152
+    },
+    "zero_generated_structure_inner_direction_absmean": {
+      "median": 6.927293498328424e-07,
+      "min": 2.9761542286078977e-07,
+      "max": 8.976061603495388e-07
+    },
+    "zero_generated_structure_inner_ideal_absmean": {
+      "median": 0.08575939754197176,
+      "min": 0.04881602877743689,
+      "max": 0.09285202710374159
+    },
+    "zero_generated_structure_inner_direction_positive_fraction": {
+      "median": 0.5383703679521106,
+      "min": 0.4623734318810798,
+      "max": 0.5871046445892469
+    },
+    "zero_generated_structure_outer_cosine": {
+      "median": 0.636989300139736,
+      "min": 0.6324356300845317,
+      "max": 0.6780761116386601
+    },
+    "zero_generated_structure_outer_opposed_product_mass_fraction": {
+      "median": 0.002118214663481021,
+      "min": 0.0009589235121905757,
+      "max": 0.004073213116438165
+    },
+    "zero_generated_structure_outer_direction_absmean": {
+      "median": 1.6132799450628944e-07,
+      "min": 8.306055768060867e-08,
+      "max": 1.8280786239641376e-07
+    },
+    "zero_generated_structure_outer_ideal_absmean": {
+      "median": 0.01016736002169146,
+      "min": 0.00650205910965356,
+      "max": 0.012361637805963478
+    },
+    "zero_generated_structure_outer_direction_positive_fraction": {
+      "median": 0.3537014408606834,
+      "min": 0.3267715131414714,
+      "max": 0.4209594184418033
+    },
+    "zero_generated_structure_parameter_cosine": {
+      "median": 0.8575251833726586,
+      "min": 0.7716842519459105,
+      "max": 0.9319923563739911
+    },
+    "zero_generated_structure_parameter_opposed_product_mass_fraction": {
+      "median": 0.005568350682200641,
+      "min": 0.002387761340082575,
+      "max": 0.03245932938678814
+    },
+    "zero_generated_structure_parameter_direction_absmean": {
+      "median": 0.005755031029946234,
+      "min": 0.004275757810518312,
+      "max": 0.009109165459616117
+    },
+    "zero_generated_structure_parameter_ideal_absmean": {
+      "median": 569.5427420629552,
+      "min": 346.71017202452794,
+      "max": 778.6868212995445
+    },
+    "zero_generated_structure_parameter_direction_positive_fraction": {
+      "median": 0.4988905325443787,
+      "min": 0.46967455621301774,
+      "max": 0.5281065088757396
+    },
+    "zero_generated_structure_loss": {
+      "median": 0.0917934700846672,
+      "min": 0.06538258492946625,
+      "max": 0.10842970758676529
+    },
+    "zero_generated_generated_total_inner_cosine": {
+      "median": 0.5916161746669304,
+      "min": 0.5628521352783245,
+      "max": 0.6272167772678469
+    },
+    "zero_generated_generated_total_inner_opposed_product_mass_fraction": {
+      "median": 0.08735641493723209,
+      "min": 0.0720290107870221,
+      "max": 0.09898095447057693
+    },
+    "zero_generated_generated_total_inner_direction_absmean": {
+      "median": 6.927293498328424e-07,
+      "min": 2.976154228620147e-07,
+      "max": 8.976061603490891e-07
+    },
+    "zero_generated_generated_total_inner_ideal_absmean": {
+      "median": 0.08575939754197176,
+      "min": 0.04881602877743689,
+      "max": 0.09285202710374159
+    },
+    "zero_generated_generated_total_inner_direction_positive_fraction": {
+      "median": 0.5383703679521106,
+      "min": 0.4623734318810798,
+      "max": 0.5871046445892469
+    },
+    "zero_generated_generated_total_outer_cosine": {
+      "median": 0.6743567735384013,
+      "min": 0.6629704941098649,
+      "max": 0.7104665668389633
+    },
+    "zero_generated_generated_total_outer_opposed_product_mass_fraction": {
+      "median": 0.0005727304573419178,
+      "min": 0.0003778672145986824,
+      "max": 0.0011302632012456324
+    },
+    "zero_generated_generated_total_outer_direction_absmean": {
+      "median": 5.023199272332737e-07,
+      "min": 2.7445842297657624e-07,
+      "max": 6.004670691081452e-07
+    },
+    "zero_generated_generated_total_outer_ideal_absmean": {
+      "median": 0.01016736002169146,
+      "min": 0.00650205910965356,
+      "max": 0.012361637805963478
+    },
+    "zero_generated_generated_total_outer_direction_positive_fraction": {
+      "median": 0.3661919139969677,
+      "min": 0.3401733176420242,
+      "max": 0.4270790760025503
+    },
+    "zero_generated_generated_total_parameter_cosine": {
+      "median": 0.7712107793049315,
+      "min": 0.6251821692719284,
+      "max": 0.8768294141670817
+    },
+    "zero_generated_generated_total_parameter_opposed_product_mass_fraction": {
+      "median": 0.0029749145279919205,
+      "min": 0.0014788761935904489,
+      "max": 0.012817888338813433
+    },
+    "zero_generated_generated_total_parameter_direction_absmean": {
+      "median": 0.014437905470840739,
+      "min": 0.010283323693030613,
+      "max": 0.020420173728726537
+    },
+    "zero_generated_generated_total_parameter_ideal_absmean": {
+      "median": 569.5427420629552,
+      "min": 346.71017202452794,
+      "max": 778.6868212995445
+    },
+    "zero_generated_generated_total_parameter_direction_positive_fraction": {
+      "median": 0.4951923076923077,
+      "min": 0.46967455621301774,
+      "max": 0.5281065088757396
+    },
+    "zero_generated_generated_total_loss": {
+      "median": 0.1565716341137886,
+      "min": 0.11427147686481476,
+      "max": 0.17652185261249542
+    },
+    "final10_paired_paired_total_inner_cosine": {
+      "median": 0.7709878583883909,
+      "min": 0.27938342098622615,
+      "max": 0.8078119943717399
+    },
+    "final10_paired_paired_total_inner_opposed_product_mass_fraction": {
+      "median": 0.0030643515147327494,
+      "min": 0.00010030520174910265,
+      "max": 0.044936085241085305
+    },
+    "final10_paired_paired_total_inner_direction_absmean": {
+      "median": 1.159619287856784e-06,
+      "min": 6.345335264202928e-07,
+      "max": 1.3918358682504717e-06
+    },
+    "final10_paired_paired_total_inner_ideal_absmean": {
+      "median": 0.03907323781371168,
+      "min": 0.02058337986198665,
+      "max": 0.04542463598978502
+    },
+    "final10_paired_paired_total_inner_direction_positive_fraction": {
+      "median": 0.5315528208182609,
+      "min": 0.4768764365538559,
+      "max": 0.6428099616174239
+    },
+    "final10_paired_paired_total_outer_cosine": {
+      "median": 0.7159159275571143,
+      "min": 0.6240811262243438,
+      "max": 0.7232594903417233
+    },
+    "final10_paired_paired_total_outer_opposed_product_mass_fraction": {
+      "median": 0.0019146978412344958,
+      "min": 2.7188092958672763e-06,
+      "max": 0.011907875609423026
+    },
+    "final10_paired_paired_total_outer_direction_absmean": {
+      "median": 4.451696313393641e-08,
+      "min": 4.1457672213023804e-08,
+      "max": 4.971763369596641e-08
+    },
+    "final10_paired_paired_total_outer_ideal_absmean": {
+      "median": 0.00037365739994485924,
+      "min": 0.00026760395961668613,
+      "max": 0.000521275955266166
+    },
+    "final10_paired_paired_total_outer_direction_positive_fraction": {
+      "median": 0.37139690892420235,
+      "min": 0.31469633750579507,
+      "max": 0.5360368861248124
+    },
+    "final10_paired_paired_total_parameter_cosine": {
+      "median": 0.978944081233065,
+      "min": 0.40609331044976094,
+      "max": 0.9978708106891633
+    },
+    "final10_paired_paired_total_parameter_opposed_product_mass_fraction": {
+      "median": 0.0003017967628214243,
+      "min": 3.987749918313969e-05,
+      "max": 0.24461329712310012
+    },
+    "final10_paired_paired_total_parameter_direction_absmean": {
+      "median": 0.0038347688780020193,
+      "min": 0.0007262865742289051,
+      "max": 0.005776002249192368
+    },
+    "final10_paired_paired_total_parameter_ideal_absmean": {
+      "median": 105.93239988053503,
+      "min": 46.883565973071654,
+      "max": 185.7968057012571
+    },
+    "final10_paired_paired_total_parameter_direction_positive_fraction": {
+      "median": 0.5277366863905326,
+      "min": 0.47337278106508873,
+      "max": 0.6412721893491125
+    },
+    "final10_paired_paired_total_loss": {
+      "median": 0.13453569263219833,
+      "min": 0.1085243821144104,
+      "max": 0.16533759236335754
+    },
+    "final10_generated_background_inner_cosine": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final10_generated_background_inner_opposed_product_mass_fraction": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final10_generated_background_inner_direction_absmean": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final10_generated_background_inner_ideal_absmean": {
+      "median": 0.06824107048941391,
+      "min": 0.04104052876324021,
+      "max": 0.07956728646326583
+    },
+    "final10_generated_background_inner_direction_positive_fraction": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "final10_generated_background_outer_cosine": {
+      "median": 0.6954189710337253,
+      "min": 0.6481136403529943,
+      "max": 0.7258126617695277
+    },
+    "final10_generated_background_outer_opposed_product_mass_fraction": {
+      "median": 1.929867920968489e-07,
+      "min": 5.590220533828424e-14,
+      "max": 2.286315893128082e-06
+    },
+    "final10_generated_background_outer_direction_absmean": {
+      "median": 6.886347634179563e-08,
+      "min": 6.472246162277246e-08,
+      "max": 7.408919405520078e-08
+    },
+    "final10_generated_background_outer_ideal_absmean": {
+      "median": 0.0004975288891770872,
+      "min": 0.00042029079064930056,
+      "max": 0.0005987609940354033
+    },
+    "final10_generated_background_outer_direction_positive_fraction": {
+      "median": 0.30227587671332157,
+      "min": 0.2674462788259958,
+      "max": 0.38018443062406176
+    },
+    "final10_generated_background_parameter_cosine": {
+      "median": 0.00488867813140021,
+      "min": -0.0017644621257492568,
+      "max": 0.010991193509833786
+    },
+    "final10_generated_background_parameter_opposed_product_mass_fraction": {
+      "median": 0.028511829508307593,
+      "min": 3.6718942324376275e-05,
+      "max": 0.6124402415885408
+    },
+    "final10_generated_background_parameter_direction_absmean": {
+      "median": 0.0001691059164498057,
+      "min": 7.900258819387554e-05,
+      "max": 0.0004791129338549764
+    },
+    "final10_generated_background_parameter_ideal_absmean": {
+      "median": 209.53313121267388,
+      "min": 76.69459119342686,
+      "max": 381.2325756684904
+    },
+    "final10_generated_background_parameter_direction_positive_fraction": {
+      "median": 0.27884615384615385,
+      "min": 0.21449704142011833,
+      "max": 0.32840236686390534
+    },
+    "final10_generated_background_loss": {
+      "median": 0.03978646919131279,
+      "min": 0.031223690137267113,
+      "max": 0.04427727311849594
+    },
+    "final10_generated_structure_inner_cosine": {
+      "median": 0.639248591811677,
+      "min": 0.6121880446086084,
+      "max": 0.6857390398160829
+    },
+    "final10_generated_structure_inner_opposed_product_mass_fraction": {
+      "median": 0.08872284294027308,
+      "min": 0.06894101638545246,
+      "max": 0.10160475841149058
+    },
+    "final10_generated_structure_inner_direction_absmean": {
+      "median": 5.572177286760838e-07,
+      "min": 2.469920946938932e-07,
+      "max": 6.812999766080721e-07
+    },
+    "final10_generated_structure_inner_ideal_absmean": {
+      "median": 0.06824107048941391,
+      "min": 0.04104052876324021,
+      "max": 0.07956728646326583
+    },
+    "final10_generated_structure_inner_direction_positive_fraction": {
+      "median": 0.535931909004725,
+      "min": 0.47810847985681854,
+      "max": 0.5971852777529828
+    },
+    "final10_generated_structure_outer_cosine": {
+      "median": 0.66638091975153,
+      "min": 0.5744686080311024,
+      "max": 0.7412979100698522
+    },
+    "final10_generated_structure_outer_opposed_product_mass_fraction": {
+      "median": 0.023716046957800628,
+      "min": 0.01393888701673192,
+      "max": 0.06496418884772094
+    },
+    "final10_generated_structure_outer_direction_absmean": {
+      "median": 2.6245507626900983e-08,
+      "min": 2.3048065931021098e-08,
+      "max": 3.3500613607757094e-08
+    },
+    "final10_generated_structure_outer_ideal_absmean": {
+      "median": 0.0004975288891770872,
+      "min": 0.00042029079064930056,
+      "max": 0.0005987609940354033
+    },
+    "final10_generated_structure_outer_direction_positive_fraction": {
+      "median": 0.38622610733461143,
+      "min": 0.3466194968553459,
+      "max": 0.4926742440488956
+    },
+    "final10_generated_structure_parameter_cosine": {
+      "median": 0.7294275847549938,
+      "min": 0.04570962074530311,
+      "max": 0.9534203571793035
+    },
+    "final10_generated_structure_parameter_opposed_product_mass_fraction": {
+      "median": 0.06153914739310052,
+      "min": 0.0018875110516157864,
+      "max": 0.45565217508894557
+    },
+    "final10_generated_structure_parameter_direction_absmean": {
+      "median": 0.001484001508119017,
+      "min": 0.000830172791715753,
+      "max": 0.0024357964537452623
+    },
+    "final10_generated_structure_parameter_ideal_absmean": {
+      "median": 209.53313121267388,
+      "min": 76.69459119342686,
+      "max": 381.2325756684904
+    },
+    "final10_generated_structure_parameter_direction_positive_fraction": {
+      "median": 0.4881656804733728,
+      "min": 0.4031065088757396,
+      "max": 0.5754437869822485
+    },
+    "final10_generated_structure_loss": {
+      "median": 0.07454590126872063,
+      "min": 0.05331714451313019,
+      "max": 0.09183467924594879
+    },
+    "final10_generated_generated_total_inner_cosine": {
+      "median": 0.6392485918116069,
+      "min": 0.612188044609276,
+      "max": 0.6857390398160829
+    },
+    "final10_generated_generated_total_inner_opposed_product_mass_fraction": {
+      "median": 0.0887228429403114,
+      "min": 0.06894101638545246,
+      "max": 0.10160475841197474
+    },
+    "final10_generated_generated_total_inner_direction_absmean": {
+      "median": 5.572177286760838e-07,
+      "min": 2.4699209469408393e-07,
+      "max": 6.812999765966769e-07
+    },
+    "final10_generated_generated_total_inner_ideal_absmean": {
+      "median": 0.06824107048941391,
+      "min": 0.04104052876324021,
+      "max": 0.07956728646326583
+    },
+    "final10_generated_generated_total_inner_direction_positive_fraction": {
+      "median": 0.535931909004725,
+      "min": 0.47810847985681854,
+      "max": 0.5971852777529828
+    },
+    "final10_generated_generated_total_outer_cosine": {
+      "median": 0.730690968993567,
+      "min": 0.6840310694545886,
+      "max": 0.7629863701529073
+    },
+    "final10_generated_generated_total_outer_opposed_product_mass_fraction": {
+      "median": 1.586537142275145e-05,
+      "min": 1.6950403045124991e-06,
+      "max": 9.434000910771928e-05
+    },
+    "final10_generated_generated_total_outer_direction_absmean": {
+      "median": 8.696690168110854e-08,
+      "min": 8.249194278293965e-08,
+      "max": 9.63610869445015e-08
+    },
+    "final10_generated_generated_total_outer_ideal_absmean": {
+      "median": 0.0004975288891770872,
+      "min": 0.00042029079064930056,
+      "max": 0.0005987609940354033
+    },
+    "final10_generated_generated_total_outer_direction_positive_fraction": {
+      "median": 0.3862239606286734,
+      "min": 0.3390526729559748,
+      "max": 0.4744928157838302
+    },
+    "final10_generated_generated_total_parameter_cosine": {
+      "median": 0.674814667271579,
+      "min": 0.0458902122729147,
+      "max": 0.9521812376302708
+    },
+    "final10_generated_generated_total_parameter_opposed_product_mass_fraction": {
+      "median": 0.06171436449513786,
+      "min": 0.0018802517744252057,
+      "max": 0.45432849869210246
+    },
+    "final10_generated_generated_total_parameter_direction_absmean": {
+      "median": 0.0018352122206359922,
+      "min": 0.0009615159764354176,
+      "max": 0.002595513333127206
+    },
+    "final10_generated_generated_total_parameter_ideal_absmean": {
+      "median": 209.53313121267388,
+      "min": 76.69459119342686,
+      "max": 381.2325756684904
+    },
+    "final10_generated_generated_total_parameter_direction_positive_fraction": {
+      "median": 0.511094674556213,
+      "min": 0.40458579881656803,
+      "max": 0.5687869822485206
+    },
+    "final10_generated_generated_total_loss": {
+      "median": 0.11436767131090164,
+      "min": 0.0917639285326004,
+      "max": 0.13611194491386414
+    }
+  },
+  "protocol_sha256": "0A53890F2587DED6D83794213EB5F21FE05BA3E1289FFB29836A86537BE956DB",
+  "limits": "Fixed eight historical fit sources, adaptive diagnosis only. Reference residual sees MRI for diagnosis. Gradient disagreement can reflect deliberate texture preservation; does not prove causality or justify pixelwise generated supervision. No evaluation contour, tune/audit or training."
+}

@@ -1,0 +1,24 @@
+{
+  "gate": "step19b_stage1_crossfit_oof_visual",
+  "status": "PASS",
+  "manual_decision": true,
+  "reviewer": "jackey+Codex",
+  "note": "All five cross-fit folds were reviewed across the preregistered sagittal, coronal, and axial OOF montages. OOF low16 samples preserve continuous neonatal brain contours, bilateral organization, and plausible low-frequency anatomy without empty brains, missing hemispheres, severe stretching, discontinuity, duplicated samples, or fold-specific systematic artifacts. Differences from true-low references are expected because these are stochastic conditional draws and were not interpreted as paired predictions. The independent numeric audit passed all checks, including zero leakage, manifold coverage, uniqueness, localized lesion response, and support alignment.",
+  "recorded_utc": "2026-07-30T11:27:30.453465+00:00",
+  "oof_payload": "code/ultra/19b_external_anatomy_generation/oof/step19b_stage1_crossfit_v1/stage1_train_oof_low.pt",
+  "oof_payload_sha256": "47BA1E883D593205B349D82CA38DC483B19CA0A720FA089A63ACBCBD20A3D97B",
+  "audit_summary": "code/ultra/19b_external_anatomy_generation/evaluation/step19b_stage1_crossfit_oof_gate/stage1_oof_audit_summary.json",
+  "audit_summary_sha256": "54231834D37F81BF2B2CCB1E0D346F6B0822CD354FC46B8942CF665CFDE4679C",
+  "audit_status": "NUMERIC_PASS_REQUIRES_OOF_VISUAL_REVIEW",
+  "montage_sha256": {
+    "sagittal": "010A87D32E7A02AB1D1619E7FC2328AB77DAA60ADC1E14D4025BE3B5C5C9E0C8",
+    "coronal": "65CE0DE03BCE24FAA73611EF503475949980C822C85E4A22D8C3770C3EB06F85",
+    "axial": "C631F814552DC5A4FF2AA5A913C83E0CFB241CE480F3F31BB8F318DD8CC7F8E7"
+  },
+  "promotion_sha256": "4D317CC5492C534548278A52B34F2E25280AAB3C038DA4048DF1D5C2C107B2F9",
+  "stage2_authorized": true,
+  "test_access_authorized": false,
+  "test_used": false,
+  "next_authorized_stage": "stage2_residual_implementation_and_validation",
+  "interpretation": "PASS validates leakage-free OOF low conditions for Stage 2 training; it does not validate Stage 2 or authorize test access."
+}

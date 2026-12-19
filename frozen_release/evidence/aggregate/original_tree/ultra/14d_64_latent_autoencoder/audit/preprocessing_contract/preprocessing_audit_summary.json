@@ -1,0 +1,103 @@
+{
+  "created_at": "2026-07-22T15:23:59",
+  "case_count": 82,
+  "split_counts": {
+    "test": 16,
+    "train": 56,
+    "val": 10
+  },
+  "full_fixed_split": true,
+  "expected_shape": [
+    128,
+    128,
+    128
+  ],
+  "expected_spacing": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "expected_axis_codes": "RAS",
+  "actual_shape_distribution": {
+    "128x128x128": 82
+  },
+  "actual_spacing_distribution": {
+    "1x1x1": 82
+  },
+  "axis_code_distribution": {
+    "RAS": 82
+  },
+  "original_shape_distribution": {
+    "128x128x50": 8,
+    "128x128x52": 6,
+    "160x160x20": 6,
+    "128x128x23": 4,
+    "256x256x45": 4,
+    "256x256x46": 3,
+    "256x256x48": 3,
+    "128x128x64": 3,
+    "160x160x18": 3,
+    "160x160x17": 3,
+    "160x160x16": 3,
+    "256x256x40": 2,
+    "256x256x49": 2,
+    "256x256x25": 2,
+    "128x128x54": 2,
+    "128x128x60": 2,
+    "160x160x28": 2,
+    "160x160x19": 2,
+    "128x128x16": 1,
+    "128x128x21": 1,
+    "128x128x128": 1,
+    "256x256x19": 1,
+    "256x256x42": 1,
+    "256x256x43": 1,
+    "256x256x56": 1,
+    "256x256x60": 1,
+    "128x128x51": 1,
+    "128x128x57": 1,
+    "128x128x59": 1,
+    "128x128x55": 1,
+    "128x128x56": 1,
+    "128x128x34": 1,
+    "128x128x53": 1,
+    "256x256x24": 1,
+    "160x160x24": 1,
+    "160x160x21": 1,
+    "256x256x23": 1,
+    "160x144x20": 1,
+    "160x160x25": 1,
+    "160x160x22": 1
+  },
+  "original_spacing_distribution": {
+    "2x2x2": 24,
+    "1.375x1.375x6": 20,
+    "0.8594x0.8594x2.2": 14,
+    "1.562x1.562x4": 3,
+    "0.8594x0.8594x4.5": 3,
+    "0.7813x0.7813x2.2": 2,
+    "1.375x1.375x4.8": 2,
+    "1.25x1.25x6": 1,
+    "1x1x1": 1,
+    "1.473x1.562x4": 1,
+    "0.8594x0.8594x6": 1,
+    "0.8594x0.8594x2.4": 1,
+    "0.7813x0.7813x4.5": 1,
+    "0.7031x0.7031x2.2": 1,
+    "1.648x1.648x2": 1,
+    "1.953x1.953x2": 1,
+    "2x2x3": 1,
+    "1.797x1.797x2": 1,
+    "1.25x1.25x4": 1,
+    "1.375x6x1.375": 1,
+    "1.312x1.312x6": 1
+  },
+  "flag_counts": {},
+  "clean_case_count": 82,
+  "image_mask_shape_match_count": 82,
+  "image_mask_affine_match_count": 82,
+  "decision": {
+    "isotropic_64_latent_allowed": true,
+    "note": "This checks array/affine consistency. It cannot prove that interpolated thick-slice data contain true through-plane detail or that ADC units are harmonized."
+  }
+}

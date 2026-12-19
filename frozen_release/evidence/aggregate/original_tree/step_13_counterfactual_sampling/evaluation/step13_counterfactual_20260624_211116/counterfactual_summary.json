@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-06-24T21:12:22",
+  "num_pairwise_comparisons": 24,
+  "same_foreground_different_lesion": {
+    "count": 24,
+    "global_abs_change": {
+      "mean": 0.12466924885908763,
+      "std": 0.02205496336672392
+    },
+    "foreground_abs_change": {
+      "mean": 0.12018641643226147,
+      "std": 0.023011141324935
+    },
+    "lesion_union_abs_change": {
+      "mean": 0.2906043554345767,
+      "std": 0.07182396497801719
+    },
+    "nonlesion_foreground_abs_change": {
+      "mean": 0.11095204607894023,
+      "std": 0.019158556845792336
+    },
+    "localization_ratio": {
+      "mean": 2.6490515438089965,
+      "std": 0.5893703955754557
+    },
+    "lesion_focus_fraction": {
+      "mean": 0.13498773788320875,
+      "std": 0.080499124158185
+    },
+    "lesion_union_fraction_of_foreground": {
+      "mean": 0.05431951852217969,
+      "std": 0.0287677732449852
+    }
+  },
+  "interpretation_flags": {
+    "lesion_change_exceeds_nonlesion_change": true,
+    "focus_exceeds_volume_fraction": true,
+    "primary_localization_ratio": 2.6490515438089965,
+    "primary_lesion_focus_fraction": 0.13498773788320875,
+    "primary_lesion_volume_fraction": 0.05431951852217969
+  }
+}

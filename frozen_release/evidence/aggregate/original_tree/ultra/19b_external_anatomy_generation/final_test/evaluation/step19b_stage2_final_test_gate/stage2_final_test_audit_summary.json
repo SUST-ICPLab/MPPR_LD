@@ -1,0 +1,138 @@
+{
+  "stage": "step19b_stage2_final_test_v1",
+  "status": "NUMERIC_PASS_REQUIRES_FINAL_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_tensors_finite": true,
+    "all_residuals_in_Q_subspace": true,
+    "oracle_low_preserved": true,
+    "end_to_end_low_preserved": true,
+    "oracle_manifold_fraction": true,
+    "end_to_end_manifold_fraction": true,
+    "no_near_training_copy": true,
+    "end_to_end_diversity_in_interval": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "condition_response_has_eligible_cases": true,
+    "condition_response_median": true,
+    "condition_response_majority": true,
+    "oracle_gradient_in_validation_interval": true,
+    "end_to_end_gradient_in_validation_interval": true,
+    "oracle_support_mae_below_validation_limit": true,
+    "end_to_end_support_mae_below_validation_limit": true,
+    "end_to_end_support_matches_own_better_than_shifted": true,
+    "random_generated_to_real_paired_metrics_forbidden": true
+  },
+  "protocol": "code/ultra/19b_external_anatomy_generation/final_test/STAGE2_FINAL_TEST_PROTOCOL.json",
+  "protocol_sha256": "47A2FC924EEFFFB13040592DB0577CC888EB0C03BE6EACBDE963814FDEFC4EC5",
+  "sample_payload": "code/ultra/19b_external_anatomy_generation/final_test/samples/step19b_stage2_final_test/stage2_final_test_samples.pt",
+  "sample_payload_sha256": "1954A4915390B8592F9AEC1546E66BEE6B9F302349B0C853312C1B01E0786B62",
+  "run_receipt": "code/ultra/19b_external_anatomy_generation/final_test/samples/step19b_stage2_final_test/RUN_RECEIPT.json",
+  "run_receipt_sha256": "969B576C4D4C739B947FABBAC09AABA41E6463CCE9E79A4F6182EB464EBFBD77",
+  "implementation_hashes": {
+    "common_sha256": "8886AF7EAA40F11D119F5E4D7FC34C3A99D7C08961B2257D39D846D9B7674D1D",
+    "stage1_common_sha256": "B3A20F81C61FB74D296F76E6E4458ECD7A79D4D0CAAA704E483B831113AF5730",
+    "stage2_common_sha256": "29B2792A72D69F3EC3E0F0D93879476007271E518F7D76FC22E301C03B81875D",
+    "train_stage1_low16_sha256": "15854DF068F309DD47F4FB2B0D47F46301B7ECF8054BA32905A0B713571B9750",
+    "train_stage2_residual_sha256": "1113F18DE0D95B20DE3AE0E6D7B689252DC4129119D1593C8564B1C5D3736A61",
+    "audit_stage1_low16_sha256": "6F95DB76CE806BCFDEF030E0B071D86228C19DAD932F9726749BEBD1BC623581",
+    "audit_stage2_validation_sha256": "005F4CB950701EA3DDF140A499CC338DA30C66E0530BC1458594271ACA3A8511",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "final_test_common_sha256": "F997263ECE83559B13A9B45E7003FACBD36E000602AF1CBA0790D4E454AFE94B",
+    "register_stage2_final_test_protocol_sha256": "7FFE316F72F843EF4B9C09FC35D2231B8485FF08DCF376B5BAD0B7334A095199",
+    "sample_stage2_final_test_sha256": "009CF658FDA37B079F76AC54B1267E99D3A5147B7BA583CE8498FCB31ADA65CD",
+    "audit_stage2_final_test_sha256": "C55B64E30CBF96D37FBC8B9D996063977D2E7B554F882CAB768492403D2CD5C3",
+    "record_stage2_final_test_gate_sha256": "5845396610AF48C4D5AC896A0FB92866AE9224042209F7618F8D02946E6B3DE9"
+  },
+  "split": "one_time_final_test",
+  "subjects": [
+    "001",
+    "002",
+    "069",
+    "077",
+    "125",
+    "272",
+    "275",
+    "302",
+    "306",
+    "310",
+    "393",
+    "415",
+    "436",
+    "449",
+    "455",
+    "457"
+  ],
+  "subject_count": 16,
+  "frozen_thresholds": {
+    "q_residual_D_max_abs_exclusive": 1e-05,
+    "parent_low_preservation_max_abs_exclusive": 1e-05,
+    "manifold_rms_nn_train_max": 2.008244812488556,
+    "manifold_fraction_min": 0.9,
+    "memorization_rms_nn_train_min": 0.022590477466583252,
+    "diversity_rms_interval_inclusive": [
+      0.06497383117675781,
+      2.176494061946869
+    ],
+    "normalized_channel_abs_mean_max": 1.0,
+    "normalized_channel_std_interval_inclusive": [
+      0.25,
+      2.0
+    ],
+    "condition_response_ratio_median_min": 1.05,
+    "condition_response_fraction_gt_1_min": 0.6,
+    "decoded_gradient_interval_inclusive": [
+      0.016968884970992804,
+      0.052176497876644135
+    ],
+    "decoded_support_mae_max": 0.6319141387939453,
+    "own_support_mae_must_be_lower_than_shifted": true
+  },
+  "q_contract": {
+    "sampled_residual_D_max_abs": 4.6938657760620117e-07,
+    "oracle_low_preservation_max_abs": 1.430511474609375e-06,
+    "end_to_end_low_preservation_max_abs": 1.1920928955078125e-06
+  },
+  "manifold": {
+    "oracle_fraction": 1.0,
+    "end_to_end_fraction": 1.0,
+    "minimum_generated_nn_train": 1.0048706531524658
+  },
+  "diversity": {
+    "within_condition_end_to_end_median": 0.7184079885482788,
+    "generated_channel_mean": [
+      3.2741809263825417e-10,
+      -7.275957614183426e-12
+    ],
+    "generated_channel_std": [
+      0.9908022284507751,
+      0.9534140229225159
+    ]
+  },
+  "condition_response": {
+    "eligible_lesion_positive_cases": 16,
+    "ratio_median": 8.505334854125977,
+    "fraction_gt_1": 0.9375
+  },
+  "gradient_recovery": {
+    "oracle_median": 0.030138062313199043,
+    "end_to_end_median": 0.028982529416680336
+  },
+  "decoded_support": {
+    "oracle_mae_median": 0.16683149337768555,
+    "end_to_end_mae_median": 0.19620132446289062,
+    "end_to_end_soft_dice_median": 0.6519067287445068,
+    "end_to_end_own_mae_mean": 0.19746071100234985,
+    "end_to_end_shifted_mae_mean": 0.2707146108150482
+  },
+  "montage_sha256": {
+    "sagittal": "92A8C4C74FFC077BFD8A75BEFB7F3DF00524FDB399B4CE99B0125430F078034E",
+    "coronal": "76F03CC3636AD2EC69174D7E88863C0BE951DEA81A95F14DFF38F40B590E7374",
+    "axial": "155FE17B598EBD3CA51C6F326D8DCF17F5E27EEAEB8433DAE10EA8C5535C2870"
+  },
+  "test_access_authorized": true,
+  "test_used": true,
+  "random_generated_to_real_paired_metrics_computed": false,
+  "rerun_or_test_driven_retuning_authorized": false,
+  "next_gate": "Record exactly one human PASS/FAIL after reviewing all three registered montages."
+}

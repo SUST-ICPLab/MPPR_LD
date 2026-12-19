@@ -1,0 +1,82 @@
+{
+  "schema_version": "step18_primary_closure_v1",
+  "status": "PASS_MAINLINE_CLOSED",
+  "primary_run": "code/ultra/18_downstream_validation/outputs/step18_primary_step16c_final",
+  "primary_evaluation": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final",
+  "manifest_dir": "code/ultra/18_downstream_validation/datasets/step18_step16c_final/holdout",
+  "formal_gate": "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/FORMAL_SYNTHETIC_GATE.json",
+  "analysis_unit": "subject; three seeds averaged within subject before paired inference",
+  "expected_groups": [
+    "real_only",
+    "traditional",
+    "copy_paste",
+    "step13",
+    "step16c"
+  ],
+  "expected_seeds": [
+    20260718,
+    20260719,
+    20260720
+  ],
+  "completed_runs": 15,
+  "test_subjects": 16,
+  "no_retraining": true,
+  "no_new_inference": true,
+  "test_driven_retuning_authorized": false,
+  "checks": {
+    "experiment_contract_passed": true,
+    "step16d_formal_gate_and_registered_hashes_passed": true,
+    "leakage_audit_passed": true,
+    "five_groups_three_seeds_complete": true,
+    "run_configs_identical_except_group_seed_manifest_output": true,
+    "all_histories_finite_and_complete": true,
+    "all_checkpoints_present": true,
+    "same_sixteen_test_subjects": true,
+    "primary_summary_recomputed_exactly": true,
+    "prespecified_direct_comparisons_completed": true,
+    "evidence_hashes_recorded": true
+  },
+  "locked_primary_conclusion": {
+    "generation_quality_passed": true,
+    "step16c_dice_benefit_demonstrated": false,
+    "step16c_recall_harm_detected": true,
+    "step16c_small_lesion_recall_harm_detected": true,
+    "claim": "Generation quality passed, but 28 Step16C synthetic samples did not improve real-test Dice and reduced recall."
+  },
+  "evidence_file_count": 131,
+  "evidence_manifest_sha256": "DE2012BE1A1E03F2321877630EEC5594AE2A9D15571E584DA3DA9C5AD0EAB184",
+  "derived_outputs": {
+    "supplemental_pairwise_tests.json": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/supplemental_pairwise_tests.json",
+      "sha256": "C6D1DD5B2F48409975B5A5A8647A5DB1677C3F84F9D77A8A508FC23E452ED0CA"
+    },
+    "supplemental_case_differences.csv": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/supplemental_case_differences.csv",
+      "sha256": "B96982EF7E384580F52598EE6E68D34FA95B02884BA32C7EB8806C91280EEF7E"
+    },
+    "seed_level_summary.csv": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/seed_level_summary.csv",
+      "sha256": "B7E91EC72CABA404E72253A0ED32ADFC05B8D3C7FB8C03BDD6E4A0AA4CE65A8B"
+    },
+    "paper_primary_table.csv": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/paper_primary_table.csv",
+      "sha256": "1693A1A02DAD8ABDF232674BDB8882EE14973FA624060B6869992ED5AFE593AC"
+    },
+    "run_completion_audit.json": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/run_completion_audit.json",
+      "sha256": "B66E4B88E14064FEEDD38782371497219BC779A923260E4EC935CD3BB0B0AAE2"
+    },
+    "supplemental_pairwise_forest.png": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/supplemental_pairwise_forest.png",
+      "sha256": "D072F113F6790DA45CC3E2BABD73C55E0167E6555827930C38F5217F12567104"
+    },
+    "FINAL_CONCLUSION_ZH.md": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/FINAL_CONCLUSION_ZH.md",
+      "sha256": "B8A1C3F87A6595CB264D1FCAF54BB775A4EA9A85AE6C3AB266E5742A413723C6"
+    },
+    "evidence_sha256.csv": {
+      "path": "code/ultra/18_downstream_validation/evaluation/step18_primary_step16c_final_closure/evidence_sha256.csv",
+      "sha256": "DE2012BE1A1E03F2321877630EEC5594AE2A9D15571E584DA3DA9C5AD0EAB184"
+    }
+  }
+}

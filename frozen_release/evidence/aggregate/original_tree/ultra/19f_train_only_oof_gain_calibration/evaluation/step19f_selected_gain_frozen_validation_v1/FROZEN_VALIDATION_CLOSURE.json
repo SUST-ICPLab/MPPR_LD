@@ -1,0 +1,56 @@
+{
+  "additional_training_epochs_authorized": false,
+  "equivalence": {
+    "exact_equivalence_at_selected_gain": true,
+    "existing_step19e_formula": "generated_parent + predicted_high_residual64",
+    "new_inference_executed": false,
+    "reason": "The selected gain is exactly 1.0, so the frozen Step19F output is identical to the existing deterministic Step19E validation output.",
+    "step19f_formula": "generated_parent + selected_gain * predicted_high_residual64",
+    "validation_recomputed": false
+  },
+  "evidence_sha256": {
+    "calibration_effects": "2E819A61ECA843774456EE79D6135FD610610CE75581466D66B62248259BE171",
+    "calibration_implementation": "937A897F3A59DECBE1679967F38560FBEED85B87ECDB7733E963D4814FDFE3A0",
+    "calibration_summary": "615E3FB67F470EF1528EEB86C9E9A1D00FCC7B0F1FA26F1F45DFB944817C8468",
+    "selected_gain": "0CFD44A9C3937887982C653BCE60C9A7C176A625A0845B5FF8DD7D481EA0F247",
+    "step19e_audit_implementation": "4B476C89339373747E0F89304C9D10E8F7EE9AAE46690FE80CA1E49441AD3862",
+    "step19e_full_chain_audit": "04B403D3C922D236CBE5A339554D189E03C9AC5863579F8FB2EFA577BCFA6033",
+    "step19e_full_chain_gate": "775A943FE14FAE7487FD401A33D040F758D7BFE5195201ECC1AA524D1957A2B2",
+    "step19e_sample_payload": "C1864B9E8946747158104E04E128E51D38A32A98ACB2BEC96E49B2A45BC9505B",
+    "step19e_sampling_summary": "31C900E2D129EE15662F476943045D4635AF8A5F397B8795642184587735434D"
+  },
+  "frozen_validation_result": {
+    "generated_full_chain_promoted": false,
+    "generated_low32_support_dice_median": 0.6706621180196248,
+    "inherited_status": "FAIL",
+    "manual_review_reused": true,
+    "numeric_flags": [
+      "support_dice_not_materially_worse_than_low32_only"
+    ],
+    "numeric_status": "NUMERIC_FAIL_RETAIN_STEP16C_AND_REDESIGN_LOW_FREQUENCY",
+    "panel_count": 30,
+    "registered_tolerance": 0.01,
+    "selected_gain_support_dice_median": 0.6595398985229035,
+    "step16c_production_floor_retained": true,
+    "support_dice_drop": 0.01112221949672132
+  },
+  "gate": "step19f_selected_gain_frozen_validation_closure",
+  "implementation_sha256": "AFC27A2D09E790F683A87E7AA8AD7831E5425592123D19657274450D6E62446C",
+  "next_stage": "redesign_mid32_low_frequency_anatomy_generation",
+  "quality_claim_authorized": false,
+  "second_seed_authorized": false,
+  "selected_gain": 1.0,
+  "status": "FROZEN_VALIDATION_FAIL_SELECTED_GAIN_EQUIVALENT_TO_STEP19E",
+  "test_access_authorized": false,
+  "test_used": false,
+  "train_only_calibration": {
+    "gradient_distance_improved_fraction": 1.0,
+    "official_validation_used": false,
+    "split": "train_only_crossfit_oof",
+    "status": "CALIBRATION_PASS_READY_FOR_FROZEN_VALIDATION",
+    "subject_count": 56,
+    "support_dice_change_median": 0.008742384252462765,
+    "support_mae_change_median": -0.015251398086547852
+  },
+  "validation_tuning_authorized": false
+}

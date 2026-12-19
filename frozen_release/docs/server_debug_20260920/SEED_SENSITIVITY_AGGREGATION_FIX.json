@@ -1,0 +1,12 @@
+{
+  "status": "REGISTERED_SUMMARY_TYPE_CORRECTION_ONLY",
+  "original_protocol_sha256": "CF808E5B9D75CD87418824A3B9A047336B966E0D987F2AAB2E0AC09EE9B702C9",
+  "original_implementation_sha256": "2292429B674F15046BC7544E13C54348DFEC643ACAD0E5C9CE2047973FA74B1E",
+  "implementation_sha256": "6E6D4081B299423F3B49947F6AA144718C175917B6C923183338BF05F66585C1",
+  "issue": "The original dictionary-row summarize helper was called once per scalar metric, with a list of floats. All image scoring, per-case runtime assertions and model-snapshot checks precede the failing aggregate expression.",
+  "correction": "Apply median/min/max to each scalar metric over all16registered cases. All scores, comparisons, source scope, weights and thresholds stay unchanged.",
+  "optimizer_updates": 0,
+  "new_fits": 0,
+  "image_rescoring": false,
+  "required_sources": 16
+}

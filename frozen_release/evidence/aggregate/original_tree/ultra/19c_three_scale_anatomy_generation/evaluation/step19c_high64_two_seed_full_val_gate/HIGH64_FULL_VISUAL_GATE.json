@@ -1,0 +1,24 @@
+{
+  "gate": "step19c_high64_full_validation_visual",
+  "status": "FAIL",
+  "manual_decision": true,
+  "reviewer": "project_owner_manual_review_20260801",
+  "note": "Decoded full-chain validation images show excessive within-condition anatomical and appearance divergence across replicates. High64 restores gradient energy but does not reliably preserve neonatal anatomy; numeric PASS is insufficient, so the current full chain is visually rejected and only an oracle true-low32 diagnostic is authorized.",
+  "recorded_utc": "2026-08-01T13:58:15.439988+00:00",
+  "audit_summary": "code/ultra/19c_three_scale_anatomy_generation/evaluation/step19c_high64_two_seed_full_val_gate/high64_full_audit_summary.json",
+  "audit_summary_sha256": "D890429EE692B0C9CDE3B4FA60B19E6BE4AD91685FDCEB73B2EB3B1233BD61D8",
+  "audit_status": "NUMERIC_PASS_REQUIRES_HIGH64_FULL_VISUAL_REVIEW",
+  "sample_payload": "code/ultra/19c_three_scale_anatomy_generation/samples/step19c_high64_two_seed_full_val_ddim100_g1p0/high64_full_validation_samples.pt",
+  "sample_payload_sha256": "6C65A4CFAEB2BB98C367784EF00B2A81E9361D5BE4B7829D11B10B3C55446C86",
+  "montage_sha256": {
+    "sagittal": "EB0BE095C7A50C8F18885028C740503C3792A7E8365E0C633805F1BD6766FCFB",
+    "coronal": "19A30E6921DFF6FA176A0C9771387BBB940817C78E6EEC6BDC0511A6EE7C7481",
+    "axial": "5D7585A5AA475E56E9FD03FB4403AA0FC7C95EB1DE8B93D61A0B7A941F8F0B08"
+  },
+  "quality_claim_authorized": false,
+  "oracle_diagnostic_authorized": true,
+  "test_access_authorized": false,
+  "test_used": false,
+  "next_step": "oracle_true_low32_high64_diagnostic",
+  "interpretation": "FAIL records excessive random/anatomical divergence in the decoded full chain despite numeric tensor checks passing."
+}

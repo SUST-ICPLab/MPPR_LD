@@ -1,0 +1,200 @@
+{
+  "status": "PASS_REAL_NATIVE_INFERENCE_INTEGRATION_NOT_PROMOTION",
+  "fit_sources": 4,
+  "inputs_checked": 20,
+  "primary_seed": 20260920,
+  "output_maxabs": 0.0,
+  "paired_cache_feature_exact": true,
+  "condition_geometry_exact": true,
+  "inputs_unchanged": true,
+  "frozen_decoder_exact": true,
+  "optimizer_updates": 0,
+  "q_blockmean_maxabs": 4.507601261138916e-07,
+  "low_preservation_maxabs": 1.430511474609375e-06,
+  "protection_and_cap": "PASS",
+  "protocol_sha256": "1AF72B52EA4AA525991EB5276C9AFE8B3874301612BAD6636BBE04342F9FA17E",
+  "head_sha256": "10C882B64CE78A1E717B62374075285B796D918CADE4EFCC96C77287B7F74F96",
+  "steps": [
+    {
+      "input": "paired",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.0116567611694336e-07,
+      "low_preservation_maxabs": 7.152557373046875e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.2351741790771484e-07,
+      "low_preservation_maxabs": 7.152557373046875e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.668239176273346e-07,
+      "low_preservation_maxabs": 7.152557373046875e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 3.8370490074157715e-07,
+      "low_preservation_maxabs": 8.344650268554688e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.980232238769531e-07,
+      "low_preservation_maxabs": 7.152557373046875e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "paired",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 1.8998980522155762e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 3.203749656677246e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.7939677238464355e-07,
+      "low_preservation_maxabs": 7.152557373046875e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.2724270820617676e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.6263296604156494e-07,
+      "low_preservation_maxabs": 1.430511474609375e-06,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "paired",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.123415470123291e-07,
+      "low_preservation_maxabs": 7.152557373046875e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 3.91155481338501e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 4.507601261138916e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.60770320892334e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.5331974029541016e-07,
+      "low_preservation_maxabs": 1.1920928955078125e-06,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "paired",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 1.862645149230957e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 3.110617399215698e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "lesion1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.2631138563156128e-07,
+      "low_preservation_maxabs": 9.5367431640625e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null0",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.905726432800293e-07,
+      "low_preservation_maxabs": 7.152557373046875e-07,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    },
+    {
+      "input": "null1",
+      "output_maxabs": 0.0,
+      "geometry_exact": true,
+      "inputs_unchanged": true,
+      "q_blockmean_maxabs": 2.6170164346694946e-07,
+      "low_preservation_maxabs": 1.1920928955078125e-06,
+      "scope": "Unchanged normalized input latents; not decoded image frequencies"
+    }
+  ],
+  "limits": "Integration consistency on4 historical fit cases, not new quality/anatomical/generalization evidence. Combined historical train/val archive is deserialized; only these4 train sources are evaluated. No formal model replacement."
+}

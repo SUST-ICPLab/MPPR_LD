@@ -1,0 +1,701 @@
+{
+  "status": "FIT_ONLY_PAIRED_INNER_INTENSITY_CAPACITY",
+  "n_fit_solve": 16,
+  "n_fit_check": 16,
+  "optimizer_updates": 0,
+  "coefficient_fits": 1,
+  "fitted_coefficients": 676,
+  "samples": 32768,
+  "solve_relative_residual": 1.5253565431166168e-14,
+  "actual13_raw_and_forward_maxabs": 0.0,
+  "unchanged_outer_exact": true,
+  "protection_and_cap": "PASS",
+  "training_target_clip": {
+    "inverse_target_clipped_fraction": {
+      "median": 0.40555807872377403,
+      "min": 0.328881667591345,
+      "max": 0.5273904198261513
+    }
+  },
+  "residual_fits": {
+    "zero_weighted_mse": {
+      "median": 0.019268851386487294,
+      "min": 0.016405159907621696,
+      "max": 0.03098776951663272
+    },
+    "calibration_weighted_mse": {
+      "median": 0.01816107898133853,
+      "min": 0.015967210693172113,
+      "max": 0.028080432285781262
+    },
+    "prediction_absmean": {
+      "median": 0.03874152712523937,
+      "min": 0.033479802310466766,
+      "max": 0.044802937656641006
+    },
+    "label_absmean": {
+      "median": 0.13071767214049793,
+      "min": 0.11183678605315793,
+      "max": 0.1598850665586728
+    }
+  },
+  "metrics": {
+    "B0": {
+      "boundary_l1": {
+        "median": 0.0701399456170465,
+        "min": 0.055375143562891554,
+        "max": 0.09919656589514492
+      },
+      "outer_l1": {
+        "median": 0.047690074418381245,
+        "min": 0.03487997202769737,
+        "max": 0.06616950049577455
+      },
+      "global_l1": {
+        "median": 0.024115679716518783,
+        "min": 0.018279736316756983,
+        "max": 0.030255382023522223
+      },
+      "inner_boundary_contribution": {
+        "median": 0.042768806793951786,
+        "min": 0.02275951118231562,
+        "max": 0.06147057311152051
+      },
+      "asd": {
+        "median": 0.1701778786824135,
+        "min": 0.1410717161165125,
+        "max": 0.2590290411744127
+      },
+      "hd95": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective": {
+        "median": 0.06344342604279518,
+        "min": 0.05610630661249161,
+        "max": 0.08276112377643585
+      },
+      "paired_photometric_objective": {
+        "median": 0.13236024975776672,
+        "min": 0.11364755034446716,
+        "max": 0.17894089221954346
+      },
+      "boundary_l1_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "outer_l1_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "global_l1_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "inner_boundary_contribution_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "asd_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "hd95_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_photometric_objective_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "boundary_l1_ratio_vs_control07": {
+        "median": 1.1364463261659483,
+        "min": 1.0734887555852861,
+        "max": 1.4034584842551918
+      },
+      "outer_l1_ratio_vs_control07": {
+        "median": 1.2674395237480773,
+        "min": 1.1120653496272819,
+        "max": 2.507886856543232
+      },
+      "global_l1_ratio_vs_control07": {
+        "median": 1.038708294899895,
+        "min": 1.023214155876752,
+        "max": 1.1180056328912404
+      },
+      "inner_boundary_contribution_ratio_vs_control07": {
+        "median": 1.069975258259055,
+        "min": 1.0019094418143586,
+        "max": 1.1080712153926657
+      },
+      "asd_ratio_vs_control07": {
+        "median": 1.0957227091591342,
+        "min": 1.0276845127144185,
+        "max": 1.182956881659962
+      },
+      "hd95_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_control07": {
+        "median": 1.031953367247117,
+        "min": 0.9820224885799669,
+        "max": 1.0938946395665707
+      },
+      "paired_photometric_objective_ratio_vs_control07": {
+        "median": 1.0848412338170306,
+        "min": 1.037017925069581,
+        "max": 1.2278117776453676
+      },
+      "boundary_l1_ratio_vs_trial13": {
+        "median": 1.1811168104502667,
+        "min": 1.1178133930628815,
+        "max": 1.5084075276350355
+      },
+      "outer_l1_ratio_vs_trial13": {
+        "median": 1.2709352569531607,
+        "min": 1.1279933678853489,
+        "max": 2.5105642467509623
+      },
+      "global_l1_ratio_vs_trial13": {
+        "median": 1.0540978396966323,
+        "min": 1.028341553890361,
+        "max": 1.144891974144566
+      },
+      "inner_boundary_contribution_ratio_vs_trial13": {
+        "median": 1.1578405952844912,
+        "min": 1.049419110749467,
+        "max": 1.178075326611275
+      },
+      "asd_ratio_vs_trial13": {
+        "median": 1.1412445073803716,
+        "min": 1.0517730871500466,
+        "max": 1.3261295574452048
+      },
+      "hd95_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_trial13": {
+        "median": 1.0447208586373402,
+        "min": 1.0038916737007189,
+        "max": 1.10623204042663
+      },
+      "paired_photometric_objective_ratio_vs_trial13": {
+        "median": 1.109890570747878,
+        "min": 1.0641863616080804,
+        "max": 1.27394338181995
+      }
+    },
+    "control07": {
+      "boundary_l1": {
+        "median": 0.05833295415704601,
+        "min": 0.04978740467076131,
+        "max": 0.08446316745757969
+      },
+      "outer_l1": {
+        "median": 0.03194548641864758,
+        "min": 0.02056307249688084,
+        "max": 0.04669305829086214
+      },
+      "global_l1": {
+        "median": 0.02292644949625099,
+        "min": 0.01635030788662872,
+        "max": 0.02914903532360805
+      },
+      "inner_boundary_contribution": {
+        "median": 0.039107520876333235,
+        "min": 0.022417552262435372,
+        "max": 0.061353422321485857
+      },
+      "asd": {
+        "median": 0.15351318477616502,
+        "min": 0.12303465814322284,
+        "max": 0.24137804284027756
+      },
+      "hd95": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective": {
+        "median": 0.06071808934211731,
+        "min": 0.05421729013323784,
+        "max": 0.07565730810165405
+      },
+      "paired_photometric_objective": {
+        "median": 0.11954227834939957,
+        "min": 0.10520897805690765,
+        "max": 0.15596894919872284
+      },
+      "boundary_l1_ratio_vs_B0": {
+        "median": 0.8799724110805744,
+        "min": 0.7125255297670561,
+        "max": 0.9315421282217169
+      },
+      "outer_l1_ratio_vs_B0": {
+        "median": 0.790536228017387,
+        "min": 0.39874207139406553,
+        "max": 0.8992277300386695
+      },
+      "global_l1_ratio_vs_B0": {
+        "median": 0.9627347072271,
+        "min": 0.8944498762621886,
+        "max": 0.9773125149379303
+      },
+      "inner_boundary_contribution_ratio_vs_B0": {
+        "median": 0.9346169148893652,
+        "min": 0.902469070677584,
+        "max": 0.9980941972051877
+      },
+      "asd_ratio_vs_B0": {
+        "median": 0.9126514432985438,
+        "min": 0.84533934879923,
+        "max": 0.9730612728206873
+      },
+      "hd95_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_B0": {
+        "median": 0.9690363548663612,
+        "min": 0.9141648234022116,
+        "max": 1.0183066188698278
+      },
+      "paired_photometric_objective_ratio_vs_B0": {
+        "median": 0.9217999664717921,
+        "min": 0.8144570839007156,
+        "max": 0.9643034858176658
+      },
+      "boundary_l1_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "outer_l1_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "global_l1_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "inner_boundary_contribution_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "asd_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "hd95_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_photometric_objective_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "boundary_l1_ratio_vs_trial13": {
+        "median": 1.0401789165279585,
+        "min": 1.0112991827180866,
+        "max": 1.0747788727327687
+      },
+      "outer_l1_ratio_vs_trial13": {
+        "median": 0.9997200817657159,
+        "min": 0.9755289882898003,
+        "max": 1.0160878534424733
+      },
+      "global_l1_ratio_vs_trial13": {
+        "median": 1.0137303287127744,
+        "min": 1.0023166165736797,
+        "max": 1.02404848460718
+      },
+      "inner_boundary_contribution_ratio_vs_trial13": {
+        "median": 1.060232950028547,
+        "min": 1.0456223549837482,
+        "max": 1.1006009508540455
+      },
+      "asd_ratio_vs_trial13": {
+        "median": 1.0439587396203125,
+        "min": 1.0146631025967263,
+        "max": 1.150082729539934
+      },
+      "hd95_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_trial13": {
+        "median": 1.0138305645582024,
+        "min": 0.9998773403852012,
+        "max": 1.0222695359577514
+      },
+      "paired_photometric_objective_ratio_vs_trial13": {
+        "median": 1.026944836746188,
+        "min": 1.0057468205541922,
+        "max": 1.0375722118116923
+      }
+    },
+    "trial13": {
+      "boundary_l1": {
+        "median": 0.056111010488315176,
+        "min": 0.046359876391062066,
+        "max": 0.0816683418199458
+      },
+      "outer_l1": {
+        "median": 0.032264385286642376,
+        "min": 0.020541143016679232,
+        "max": 0.04603372118290014
+      },
+      "global_l1": {
+        "median": 0.02260054595435012,
+        "min": 0.015966341567216536,
+        "max": 0.02885755642980627
+      },
+      "inner_boundary_contribution": {
+        "median": 0.03666517830586183,
+        "min": 0.021361546281436508,
+        "max": 0.05857580873252811
+      },
+      "asd": {
+        "median": 0.14376200031978387,
+        "min": 0.11060109089920178,
+        "max": 0.23288643979848345
+      },
+      "hd95": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective": {
+        "median": 0.06001720204949379,
+        "min": 0.053476639091968536,
+        "max": 0.07481352984905243
+      },
+      "paired_photometric_objective": {
+        "median": 0.11632545292377472,
+        "min": 0.10243211686611176,
+        "max": 0.15243077278137207
+      },
+      "boundary_l1_ratio_vs_B0": {
+        "median": 0.8467196446695555,
+        "min": 0.6629508151340607,
+        "max": 0.894603702376418
+      },
+      "outer_l1_ratio_vs_B0": {
+        "median": 0.7878630375367495,
+        "min": 0.3983168330761288,
+        "max": 0.8865300350787537
+      },
+      "global_l1_ratio_vs_B0": {
+        "median": 0.9486786235345608,
+        "min": 0.8734448512028171,
+        "max": 0.9724395520309949
+      },
+      "inner_boundary_contribution_ratio_vs_B0": {
+        "median": 0.8636827719534514,
+        "min": 0.8488421558547472,
+        "max": 0.9529081277029793
+      },
+      "asd_ratio_vs_B0": {
+        "median": 0.8762378325522487,
+        "min": 0.7540741358080465,
+        "max": 0.9507754212552306
+      },
+      "hd95_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_B0": {
+        "median": 0.9571958260189952,
+        "min": 0.9039694778812767,
+        "max": 0.9961234127120782
+      },
+      "paired_photometric_objective_ratio_vs_B0": {
+        "median": 0.90102790953043,
+        "min": 0.7849642411669853,
+        "max": 0.9396850364525541
+      },
+      "boundary_l1_ratio_vs_control07": {
+        "median": 0.9613731854385182,
+        "min": 0.9304239461437928,
+        "max": 0.9888270623459641
+      },
+      "outer_l1_ratio_vs_control07": {
+        "median": 1.0002810705664902,
+        "min": 0.9841668676699872,
+        "max": 1.0250848637036403
+      },
+      "global_l1_ratio_vs_control07": {
+        "median": 0.9864556421964439,
+        "min": 0.976516263664601,
+        "max": 0.9976887377347899
+      },
+      "inner_boundary_contribution_ratio_vs_control07": {
+        "median": 0.9431895775005037,
+        "min": 0.9085945266756482,
+        "max": 0.9563682291543418
+      },
+      "asd_ratio_vs_control07": {
+        "median": 0.9578938434412139,
+        "min": 0.8695026664734185,
+        "max": 0.9855487968773079
+      },
+      "hd95_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_control07": {
+        "median": 0.9863581108377623,
+        "min": 0.9782155926842844,
+        "max": 1.0001226746620255
+      },
+      "paired_photometric_objective_ratio_vs_control07": {
+        "median": 0.9737621631268776,
+        "min": 0.9637883403352833,
+        "max": 0.9942860166825828
+      },
+      "boundary_l1_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "outer_l1_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "global_l1_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "inner_boundary_contribution_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "asd_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "hd95_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_photometric_objective_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "paired_inner_calibration": {
+      "boundary_l1": {
+        "median": 0.05445295635711382,
+        "min": 0.04721846369574379,
+        "max": 0.08030336266450491
+      },
+      "outer_l1": {
+        "median": 0.032264385286642376,
+        "min": 0.020541143016679232,
+        "max": 0.04603372118290014
+      },
+      "global_l1": {
+        "median": 0.02259555417594962,
+        "min": 0.01600819987061961,
+        "max": 0.02873457868905898
+      },
+      "inner_boundary_contribution": {
+        "median": 0.03555650082580913,
+        "min": 0.02193476304568738,
+        "max": 0.057210829577087216
+      },
+      "asd": {
+        "median": 0.14376923804111025,
+        "min": 0.10909656879926889,
+        "max": 0.22718071561091152
+      },
+      "hd95": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective": {
+        "median": 0.06050173565745354,
+        "min": 0.05397099256515503,
+        "max": 0.07601901143789291
+      },
+      "paired_photometric_objective": {
+        "median": 0.11479362472891808,
+        "min": 0.10339058935642242,
+        "max": 0.15295489132404327
+      },
+      "boundary_l1_ratio_vs_B0": {
+        "median": 0.835931390969951,
+        "min": 0.6752286984636255,
+        "max": 0.8848115198514485
+      },
+      "outer_l1_ratio_vs_B0": {
+        "median": 0.7878630375367495,
+        "min": 0.3983168330761288,
+        "max": 0.8865300350787537
+      },
+      "global_l1_ratio_vs_B0": {
+        "median": 0.9438120813580044,
+        "min": 0.8757347257763743,
+        "max": 0.9742680331561834
+      },
+      "inner_boundary_contribution_ratio_vs_B0": {
+        "median": 0.860758764408929,
+        "min": 0.8061183730472223,
+        "max": 0.9637624846148243
+      },
+      "asd_ratio_vs_B0": {
+        "median": 0.8733653930000933,
+        "min": 0.739498647456006,
+        "max": 0.9324404426575228
+      },
+      "hd95_ratio_vs_B0": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_B0": {
+        "median": 0.9562061107850854,
+        "min": 0.9185352731947487,
+        "max": 0.9890780816241742
+      },
+      "paired_photometric_objective_ratio_vs_B0": {
+        "median": 0.8928689802321665,
+        "min": 0.7987272671276121,
+        "max": 0.9277148953723194
+      },
+      "boundary_l1_ratio_vs_control07": {
+        "median": 0.9492027595629997,
+        "min": 0.921900255333347,
+        "max": 0.9970007805376544
+      },
+      "outer_l1_ratio_vs_control07": {
+        "median": 1.0002810705664902,
+        "min": 0.9841668676699872,
+        "max": 1.0250848637036403
+      },
+      "global_l1_ratio_vs_control07": {
+        "median": 0.9822413820602882,
+        "min": 0.9732816570832417,
+        "max": 0.9995646949826736
+      },
+      "inner_boundary_contribution_ratio_vs_control07": {
+        "median": 0.9292015290113109,
+        "min": 0.8812393444269693,
+        "max": 0.9784637853813776
+      },
+      "asd_ratio_vs_control07": {
+        "median": 0.94992782594945,
+        "min": 0.8549746438973146,
+        "max": 0.9864435201613183
+      },
+      "hd95_ratio_vs_control07": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_control07": {
+        "median": 0.9858336359092159,
+        "min": 0.9712969191164711,
+        "max": 1.0078860144801642
+      },
+      "paired_photometric_objective_ratio_vs_control07": {
+        "median": 0.9668736789084762,
+        "min": 0.9525698965144351,
+        "max": 1.0009738496661573
+      },
+      "boundary_l1_ratio_vs_trial13": {
+        "median": 0.9927431884633107,
+        "min": 0.9586112319890774,
+        "max": 1.0335811988576962
+      },
+      "outer_l1_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "global_l1_ratio_vs_trial13": {
+        "median": 0.9962746117494565,
+        "min": 0.9865965538179842,
+        "max": 1.004561307785177
+      },
+      "inner_boundary_contribution_ratio_vs_trial13": {
+        "median": 0.9900858197877178,
+        "min": 0.9374884177616767,
+        "max": 1.0510104404453002
+      },
+      "asd_ratio_vs_trial13": {
+        "median": 0.988818357913033,
+        "min": 0.9562549158970753,
+        "max": 1.015344294152741
+      },
+      "hd95_ratio_vs_trial13": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_original_objective_ratio_vs_trial13": {
+        "median": 0.9995672769696519,
+        "min": 0.9884867817042893,
+        "max": 1.0167708739098982
+      },
+      "paired_photometric_objective_ratio_vs_trial13": {
+        "median": 0.9955845220800301,
+        "min": 0.9775259114070427,
+        "max": 1.0175333158363566
+      }
+    }
+  },
+  "calibration_better_counts": {
+    "boundary_l1": 10,
+    "global_l1": 11,
+    "asd": 11,
+    "paired_original_objective": 9,
+    "paired_photometric_objective": 9
+  },
+  "protocol_sha256": "A140E4E9432CB61A4FB7D3C49A9FE8C5C422FD81A979AF44DC3369FBCE1918CF",
+  "limits": "Adaptive16/16fit diagnosis; base/trial13 sawall32, residual fit sees16. One fixed ridge, no search, tune/audit, generated inference or full model safety/promotion. This changes purpose capacity conceptually, not a registered new training trial. Generated diversity decline in13 remains relevant to any later full candidate."
+}

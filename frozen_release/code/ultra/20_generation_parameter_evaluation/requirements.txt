@@ -1,0 +1,4 @@
+numpy
+torch
+nibabel
+Pillow

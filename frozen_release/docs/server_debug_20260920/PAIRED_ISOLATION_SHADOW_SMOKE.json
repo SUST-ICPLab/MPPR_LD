@@ -1,0 +1,102 @@
+{
+  "status": "PASS_REAL_INPUT_SHARED_GRADIENT_SHADOW_NOT_QUALITY",
+  "fit_sources": 4,
+  "optimizer_updates_per_model": 8,
+  "total_optimizer_step_calls": 16,
+  "candidate_parameters": 4056,
+  "core_parameters": 3380,
+  "residual_parameters": 676,
+  "own_core_gradient_unchanged_exact": true,
+  "shared_gradient_clip_optimizer_weights_outputs_exact": true,
+  "independent_historical_replay_proven": false,
+  "private_gradients_nonzero": true,
+  "frozen_base_and_buffers_exact": true,
+  "protection_and_cap": "PASS",
+  "native_fold_exact_after_each_update": true,
+  "source_records_unchanged": true,
+  "saved_candidate_weights": false,
+  "steps": [
+    {
+      "step": 1,
+      "variant": 0,
+      "core_grad_norm": 6.556170463562012,
+      "residual_grad_norm": 2.3311471939086914,
+      "independent_backward_maxabs": 8.381903171539307e-09,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    },
+    {
+      "step": 2,
+      "variant": 1,
+      "core_grad_norm": 6.533207893371582,
+      "residual_grad_norm": 1.6915889978408813,
+      "independent_backward_maxabs": 2.3283064365386963e-08,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    },
+    {
+      "step": 3,
+      "variant": 0,
+      "core_grad_norm": 7.224184036254883,
+      "residual_grad_norm": 2.5660576820373535,
+      "independent_backward_maxabs": 1.1734664440155029e-07,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    },
+    {
+      "step": 4,
+      "variant": 1,
+      "core_grad_norm": 5.604827404022217,
+      "residual_grad_norm": 2.4963812828063965,
+      "independent_backward_maxabs": 3.213062882423401e-08,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    },
+    {
+      "step": 5,
+      "variant": 0,
+      "core_grad_norm": 7.117015361785889,
+      "residual_grad_norm": 1.4384899139404297,
+      "independent_backward_maxabs": 2.0256265997886658e-08,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    },
+    {
+      "step": 6,
+      "variant": 1,
+      "core_grad_norm": 2.9040756225585938,
+      "residual_grad_norm": 2.229290723800659,
+      "independent_backward_maxabs": 3.597233444452286e-08,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    },
+    {
+      "step": 7,
+      "variant": 0,
+      "core_grad_norm": 19.42725372314453,
+      "residual_grad_norm": 2.4306366443634033,
+      "independent_backward_maxabs": 1.1920928955078125e-07,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    },
+    {
+      "step": 8,
+      "variant": 1,
+      "core_grad_norm": 18.850324630737305,
+      "residual_grad_norm": 2.91218638420105,
+      "independent_backward_maxabs": 1.1920928955078125e-07,
+      "own_core_gradient_exact": true,
+      "shadow_core_exact": true,
+      "shadow_generated_exact": true
+    }
+  ],
+  "protocol_sha256": "E4E86E47F4D106D827CA29FB3FF2E56D83B7208835A46CD8A6E11D04C39C607C",
+  "limits": "Eight plumbing updates in each of two transient models on four previously seen fit sources; no quality fit or new candidate weights saved, no tune/audit, no formal192training or promotion. Shadow shares the computed core gradient; it verifies isolation and optimizer behavior, NOT independent historical13 bitwise replay. Duplicate GPU backward differences are reported; no quality threshold is relaxed. Full192 training and complete quality checks remain necessary."
+}

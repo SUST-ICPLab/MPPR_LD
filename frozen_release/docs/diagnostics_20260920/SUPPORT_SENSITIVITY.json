@@ -1,0 +1,81 @@
+{
+  "status": "COMPLETE_EXPLORATORY_SUPPORT_SENSITIVITY_NOT_A_MODEL_GATE",
+  "analysis_unit": "56 source subjects; median of two variants per source before cohort median",
+  "train_sources": 56,
+  "generated_images": 112,
+  "validation_images_read": 0,
+  "test_images_read": 0,
+  "thresholds_fixed_before_run": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "threshold_or_model_selected": false,
+  "image_and_mask_hashes_checked": true,
+  "image_and_mask_geometry_checked": true,
+  "source_generated_affine_mismatches": 112,
+  "overlap_space": "voxel-index only; source and generated mask arrays verified identical; cross-image affine agreement is NOT assumed",
+  "real_reference_max_abs_error": 0.0,
+  "synthetic_reference_max_abs_error": 0.0,
+  "input_manifest_sha256": {
+    "real": "5262C52D2039F88784909D38E23BB48116222DBE370C6B40EEDAC4C19889D11B",
+    "synthetic": "ADFFBC83007799D2EC15CEDD1D0D259DC4AABD523DB251637DA97FE6AFF1D263",
+    "reference": "30F37F6DCE09B5FAB96EBB088E6C912BD60F61E1F12EEBE1E6C2698FE67BCBD5",
+    "frozen_case_metrics": "6195215063830CF1DB49429599358634290B5700C48899F6741B998B1A02BC56"
+  },
+  "script_sha256": "9AA4AAB51AD0C1C8FA9C1B8B160510E0CD5258E6F862C198E28B60A7846DB732",
+  "frozen_support_implementation_sha256": "79ED607B15F7F7558C5A7D27201F9C247678333AFFBC9E1CB0D4334B24D66ACB",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.0.1",
+    "nibabel": "5.4.2"
+  },
+  "table": [
+    {
+      "threshold_fraction": 0.005,
+      "real_fraction_source_median": 0.25637149810791016,
+      "synthetic_fraction_source_median": 0.49931228160858154,
+      "paired_delta_source_median": 0.25440514087677,
+      "source_support_dice_source_median": 0.6371274193874692,
+      "extra_support_outside_source_fraction_source_median": 0.26769185066223145,
+      "source_support_missed_fraction_source_median": 0.013763189315795898,
+      "lesion_union_added_fraction_source_median": 0.0,
+      "sources_with_positive_delta": 56
+    },
+    {
+      "threshold_fraction": 0.01,
+      "real_fraction_source_median": 0.25069165229797363,
+      "synthetic_fraction_source_median": 0.44785046577453613,
+      "paired_delta_source_median": 0.21399641036987305,
+      "source_support_dice_source_median": 0.6711622584999535,
+      "extra_support_outside_source_fraction_source_median": 0.2242830991744995,
+      "source_support_missed_fraction_source_median": 0.012034416198730469,
+      "lesion_union_added_fraction_source_median": 0.0,
+      "sources_with_positive_delta": 56
+    },
+    {
+      "threshold_fraction": 0.02,
+      "real_fraction_source_median": 0.2395763397216797,
+      "synthetic_fraction_source_median": 0.4111531972885132,
+      "paired_delta_source_median": 0.19229578971862793,
+      "source_support_dice_source_median": 0.69347559614006,
+      "extra_support_outside_source_fraction_source_median": 0.19833123683929443,
+      "source_support_missed_fraction_source_median": 0.006769061088562012,
+      "lesion_union_added_fraction_source_median": 0.0,
+      "sources_with_positive_delta": 56
+    },
+    {
+      "threshold_fraction": 0.05,
+      "real_fraction_source_median": 0.2321302890777588,
+      "synthetic_fraction_source_median": 0.30325937271118164,
+      "paired_delta_source_median": 0.03890347480773926,
+      "source_support_dice_source_median": 0.9084757574008833,
+      "extra_support_outside_source_fraction_source_median": 0.04235565662384033,
+      "source_support_missed_fraction_source_median": 0.0022562742233276367,
+      "lesion_union_added_fraction_source_median": 0.0,
+      "sources_with_positive_delta": 56
+    }
+  ],
+  "claim_boundary": "Descriptive train-only sensitivity, not independent confirmation. Image-derived support is not a brain/tissue segmentation. Threshold changes are measurement probes, not image corrections. No frozen results are superseded."
+}

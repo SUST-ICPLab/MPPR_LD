@@ -1,0 +1,113 @@
+{
+  "schema_version": "step16d_formal_synthetic_export_v1",
+  "status": "NUMERIC_PASS_REQUIRES_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_latent_tensors_finite": true,
+    "all_residuals_in_Q_subspace": true,
+    "lesion_low_preserved": true,
+    "null_low_preserved": true,
+    "lesion_manifold_fraction": true,
+    "null_manifold_fraction": true,
+    "no_near_training_copy": true,
+    "lesion_low_manifold_fraction": true,
+    "null_low_manifold_fraction": true,
+    "no_near_training_low_copy": true,
+    "lesion_variant_diversity_in_interval": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "condition_response_complete": true,
+    "condition_response_median": true,
+    "condition_response_majority": true,
+    "lesion_gradient_median_in_interval": true,
+    "null_gradient_median_in_interval": true,
+    "lesion_support_mae_below_limit": true,
+    "null_support_mae_below_limit": true,
+    "lesion_support_matches_own_better_than_shifted": true,
+    "null_support_matches_own_better_than_shifted": true,
+    "all_56_train_sources_have_eligible_lesion_sample": true,
+    "no_validation_or_test_source": true,
+    "all_224_images_audited": true,
+    "test_data_not_used": true
+  },
+  "protocol": "code/ultra/16d_formal_synthetic_export/protocol/FORMAL_SYNTHESIS_PROTOCOL.json",
+  "protocol_sha256": "92804CDA51226BEFAB293F470102E2E62F58AF636CEDAC90414F0E28815027C4",
+  "sampling_config": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1/sampling_config.json",
+  "sampling_config_sha256": "38F5CE4A2AA784B8A97F81A60AA1D855FA2299A9309187D2AE8A61AD5D291875",
+  "latent_payload": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1/formal_synthetic_latents.pt",
+  "latent_payload_sha256": "D59FF21FF435B1141D749AE412C36BA9254F02E616AC7287513B2EBEFB30881A",
+  "numeric_qc": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1/generated_qc.csv",
+  "numeric_qc_sha256": "D53597B8D6A225FEE0A3D0BC5A8C39C108F1EA9D64D0AC81468FC3D3B551C252",
+  "counts": {
+    "source_subjects": 56,
+    "lesion_samples": 112,
+    "null_samples": 112,
+    "total": 224
+  },
+  "q_contract": {
+    "residual_D_max_abs": 6.50063157081604e-07,
+    "lesion_low_preservation_max_abs": 1.430511474609375e-06,
+    "null_low_preservation_max_abs": 1.1920928955078125e-06
+  },
+  "manifold": {
+    "residual_lesion_fraction": 1.0,
+    "residual_null_fraction": 1.0,
+    "residual_minimum_nn_train": 0.6594942808151245,
+    "low_lesion_fraction": 1.0,
+    "low_null_fraction": 1.0,
+    "low_minimum_nn_train": 0.14330126345157623,
+    "low_validation_derived_limit": 0.9143975973129272,
+    "low_validation_derived_memorization_floor": 0.00930895209312439,
+    "low_threshold_derivation": "frozen train/validation only"
+  },
+  "diversity": {
+    "lesion_variant_median": 0.7839235663414001,
+    "channel_mean": [
+      -1.4551915228366852e-11,
+      -1.7930037662927667e-11
+    ],
+    "channel_std": [
+      0.9771873950958252,
+      0.9857452511787415
+    ]
+  },
+  "condition_response": {
+    "eligible_pairs": 112,
+    "ratio_median": 14.08188247680664,
+    "fraction_gt_1": 0.9732142686843872
+  },
+  "decoded": {
+    "lesion_gradient_median": 0.026986563578248024,
+    "null_gradient_median": 0.026803337037563324,
+    "lesion_support_mae_median": 0.2284832000732422,
+    "null_support_mae_median": 0.22633075714111328,
+    "lesion_support_dice_median": 0.6692734271266007,
+    "null_support_dice_median": 0.6694766613298107
+  },
+  "montage_sha256": {
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_sagittal_page_01.png": "107F0153F857A6C134F26A05B61FC670D26EA0B57C6B2BFE50F1E70A2BF812BA",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_sagittal_page_02.png": "C263F952379ABB87172A4BDBA61D9907DE4CB629D234B28C96261285D7D9970A",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_sagittal_page_03.png": "AFCF559C2CD25EB25039303BA7FE002BFD697F26A701AB854FC7D2453B43907A",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_sagittal_page_04.png": "844828E6AD978886425DCE9CC5836AC39B0CD54D25C16BEDE2D119ED47674133",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_sagittal_page_05.png": "659DE5B816360EA573FDC5D9CAA08E37857BB7098BB3885B54BF0BF9A698B18A",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_sagittal_page_06.png": "6C2A7E720E639392BE66804CF2545189FF81BC2FA7B083EF6FF9AE2C0F7525F7",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_sagittal_page_07.png": "CDEDFFE845E033CA8350F8F728743A08344BA4CEF1A2A709D97A70521207BB51",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_coronal_page_01.png": "9320DF984FC4EDC34646F495BA43FBD41C93229DD22E04F8607DA5DA3CE6174B",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_coronal_page_02.png": "1A6E02C1395FA1D5457B5F29D5CA2E1455A9C37462E63CD0733B5C60FC53B051",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_coronal_page_03.png": "0763F87BB61168BC2D4A8491384F1584AB22AB963B17C54E1E2DCC55A1FF5E2A",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_coronal_page_04.png": "A54AA985DF5F445F6C26355A39045F61C7456F128151071F958607A27632BD52",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_coronal_page_05.png": "EC56BB3BB9323C26F44500607C97D0C8E173B713CBA2B23EE7F7A25BFA0631CD",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_coronal_page_06.png": "17E17591608A18BF33F86FD447DDF766FC0493F3C2B155CC3DAD1D6FDE699C7A",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_coronal_page_07.png": "B618E84D58B1B9985032EF6F6697EBDA388062C1BF3752EB9E091FF4EA782473",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_axial_page_01.png": "5EFE6B94F0E2984BBDC456A67A9FD7B2607529C31C2209979056E4B863AF2CE5",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_axial_page_02.png": "9A37C21E4959BAFF176C96D8D61DBB84A7611AE3F4669A9FF84ACE24F287C34D",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_axial_page_03.png": "D14B66CAA008087571898DD1D7AC06F3F9CFD01326A6798189DC792B7BE49507",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_axial_page_04.png": "980FBB67EB4871807BB8707D3E578B321D48EEF49BE9B3F3FF61082783EAC664",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_axial_page_05.png": "96B913DB6CADB9FF814186457E7C24493AADE917BA0B51CFACF21DE9A6DD49BB",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_axial_page_06.png": "62BCA25E853BBBDA001C23511E852B6EEDF6F37BBF8F9625D4F04FC9EFF29797",
+    "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/montages/formal_axial_page_07.png": "236AC1A5B3567D2487D0AFE449DD7EB654B28CC31F7EBFB546958B615F7C2E3F"
+  },
+  "visual_review_scope": "Review every page in sagittal, coronal and axial folders; all 56 subjects and both variants/branches are shown.",
+  "test_used": false,
+  "next_gate": "Record one PASS/FAIL after reviewing all registered montage pages."
+}

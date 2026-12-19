@@ -1,0 +1,5 @@
+numpy>=1.23
+torch>=2.0
+nibabel>=5.1
+Pillow>=9.0
+

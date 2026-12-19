@@ -1,0 +1,73 @@
+{
+  "status": "FIT_ONLY_SIDE_MIXING_DIAGNOSIS",
+  "n_fit_sources": 8,
+  "optimizer_updates": 0,
+  "metrics": {
+    "inner_paired_vs_generated_cosine": {
+      "median": 0.8542222087332948,
+      "min": -0.1083347852767138,
+      "max": 0.9605934579021844
+    },
+    "inner_paired_gradient_norm": {
+      "median": 1.217607113511756,
+      "min": 0.6970778233647998,
+      "max": 3.0400066475055714
+    },
+    "inner_generated_gradient_norm": {
+      "median": 0.7538646769486061,
+      "min": 0.13570970786825,
+      "max": 1.566690547165739
+    },
+    "outer_paired_vs_generated_cosine": {
+      "median": 0.9967854014308335,
+      "min": -0.005058404863632253,
+      "max": 0.9978987873667992
+    },
+    "outer_paired_gradient_norm": {
+      "median": 2.650054033173204,
+      "min": 0.3700556597349567,
+      "max": 4.013805049256799
+    },
+    "outer_generated_gradient_norm": {
+      "median": 6.4552737480300895,
+      "min": 0.6792021726244405,
+      "max": 7.416558193203505
+    },
+    "inner_centred_gradient_mass_on_opposite_side": {
+      "median": 0.348321795463562,
+      "min": 0.32100003957748413,
+      "max": 0.49855518341064453
+    },
+    "inner_centred_mean_gradient_on_inner": {
+      "median": -1.1746490002906285e-07,
+      "min": -4.0979949744723854e-07,
+      "max": 2.122925621961258e-07
+    },
+    "inner_centred_mean_gradient_on_outer": {
+      "median": -1.2421148909425028e-07,
+      "min": -2.5173457629534823e-07,
+      "max": 1.3178733127006126e-07
+    },
+    "outer_centred_gradient_mass_on_opposite_side": {
+      "median": 0.2590843290090561,
+      "min": 0.2106335163116455,
+      "max": 0.2984086275100708
+    },
+    "outer_centred_mean_gradient_on_inner": {
+      "median": -1.627190044928284e-07,
+      "min": -3.2835390584295965e-07,
+      "max": 2.476371037118952e-07
+    },
+    "outer_centred_mean_gradient_on_outer": {
+      "median": -5.295569849295134e-07,
+      "min": -1.1747173402909539e-06,
+      "max": 9.897622703647357e-07
+    }
+  },
+  "negative_cosine_counts": {
+    "inner": 1,
+    "outer": 1
+  },
+  "protocol_sha256": "9DF4437EE41B8BABE779D8D14DD279CABC183C3F11B7A76596BD6FE853AB3A93",
+  "limits": "Local gradient decomposition on eight fit sources; no candidate selection, no tissue gold labels, and no proof of finite-step efficacy."
+}

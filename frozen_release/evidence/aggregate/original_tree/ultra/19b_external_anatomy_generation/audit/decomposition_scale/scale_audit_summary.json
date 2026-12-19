@@ -1,0 +1,115 @@
+{
+  "status": "READY_REQUIRES_SCALE16_VISUAL_DECISION",
+  "dataset": "code/ultra/19b_external_anatomy_generation/dataset/step19b_multiscale_latents.pt",
+  "dataset_sha256": "D8F5F7EA1050164728096252E5E894A02D6066EBB979EC2E2070430CD9266DED",
+  "autoencoder_checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+  "autoencoder_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+  "autoencoder_implementation": "code/ultra/14c_high_resolution_autoencoder/scripts/train_highres_autoencoder.py",
+  "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+  "latent_sha256": "B7CD44E5E781B34DB7E07B2E946CAE2DF8698842491785C80CD5B264B92469F2",
+  "support_visual_gate_sha256": "6802A00B8464B10C633AC6A5CC046BB5E0E78F82F0F447C013EBF5FB2A28D597",
+  "numeric_audit_sha256": "29480140D2629D027F444965836F5FDF78ABB2C93004A1365BC2FF33CB869114",
+  "split_used": "train_only",
+  "subjects": [
+    "144",
+    "370",
+    "323",
+    "303",
+    "456",
+    "305"
+  ],
+  "num_cases": 6,
+  "selection_rule": "train lesion_fraction sum ascending, six rounded linspace positions, subject_id tie-break",
+  "precision": "fp32",
+  "amp_enabled": false,
+  "seed": 20260723,
+  "runtime": {
+    "device": "cuda",
+    "torch_version": "2.7.1+cu118",
+    "cuda_runtime": "11.8",
+    "cudnn_version": 90100,
+    "gpu_name": "NVIDIA GeForce RTX 2080 Ti"
+  },
+  "paired_reference": "frozen_autoencoder_full_mu_reconstruction",
+  "interpretation": "Paired errors are valid here because this is deterministic scale decomposition, not random generation.",
+  "aggregate": {
+    "low16_mae_to_full": {
+      "mean": 0.09205016121268272,
+      "median": 0.09212255850434303,
+      "maximum": 0.1067783534526825
+    },
+    "low16_support_mae_to_full": {
+      "mean": 0.24751697977383932,
+      "median": 0.24895340204238892,
+      "maximum": 0.266539603471756
+    },
+    "low16_support_boundary_mae_to_full": {
+      "mean": 0.31700850029786426,
+      "median": 0.3036826401948929,
+      "maximum": 0.3932150900363922
+    },
+    "low16_outside_mae_to_full": {
+      "mean": 0.03273854653040568,
+      "median": 0.02999190054833889,
+      "maximum": 0.04780043661594391
+    },
+    "low16_gradient_energy": {
+      "mean": 0.043624200547734894,
+      "median": 0.04413030296564102,
+      "maximum": 0.0456559881567955
+    },
+    "low16_full_gradient_energy": {
+      "mean": 0.10104384769996007,
+      "median": 0.10104816406965256,
+      "maximum": 0.10987532883882523
+    },
+    "low16_gradient_ratio_to_full": {
+      "mean": 0.4346620751151738,
+      "median": 0.4177919799578851,
+      "maximum": 0.49772511041402623
+    },
+    "low32_mae_to_full": {
+      "mean": 0.0515512116253376,
+      "median": 0.05098388530313969,
+      "maximum": 0.059204213321208954
+    },
+    "low32_support_mae_to_full": {
+      "mean": 0.1401219367980957,
+      "median": 0.13962647318840027,
+      "maximum": 0.15092971920967102
+    },
+    "low32_support_boundary_mae_to_full": {
+      "mean": 0.21955560644467673,
+      "median": 0.2098914310336113,
+      "maximum": 0.27089574933052063
+    },
+    "low32_outside_mae_to_full": {
+      "mean": 0.017799869179725647,
+      "median": 0.016677292995154858,
+      "maximum": 0.026923775672912598
+    },
+    "low32_gradient_energy": {
+      "mean": 0.06477327831089497,
+      "median": 0.06502110883593559,
+      "maximum": 0.06737257540225983
+    },
+    "low32_full_gradient_energy": {
+      "mean": 0.10104384769996007,
+      "median": 0.10104816406965256,
+      "maximum": 0.10987532883882523
+    },
+    "low32_gradient_ratio_to_full": {
+      "mean": 0.643740027576616,
+      "median": 0.6146608678102554,
+      "maximum": 0.714825140786777
+    }
+  },
+  "next_gate": "Human must confirm low16 preserves global brain shape before any diffusion training.",
+  "montage_sha256": {
+    "sagittal": "77879BC73FD9067CA1ADB9C36D6D3548FD662835177C6EC6433B7771B252E089",
+    "coronal": "606CA8DAE4D5168020BD16CEDC3D8FDE3E286C496E0E7DEE3BF611429EB45D55",
+    "axial": "40FEBBF42FA6DC3894FB83F199C9234E8CAA542BDE14DAF78C2AEAA8DB14FED3"
+  },
+  "metrics": "code/ultra/19b_external_anatomy_generation/audit/decomposition_scale/scale_audit_metrics.csv",
+  "metrics_sha256": "CA2A08E0E7F524E78EE84B2212C89C1C9658889AD5D9FED19BB92366E0140517"
+}

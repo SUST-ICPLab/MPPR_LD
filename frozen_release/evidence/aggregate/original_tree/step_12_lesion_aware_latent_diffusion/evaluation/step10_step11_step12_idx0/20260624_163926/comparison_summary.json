@@ -1,0 +1,102 @@
+{
+  "step10": {
+    "foreground_dice_proxy": {
+      "mean": 0.9473673511394549,
+      "std": 6.958178296819357e-07
+    },
+    "foreground_iou_proxy": {
+      "mean": 0.8999980688095093,
+      "std": 1.2559477988305972e-06
+    },
+    "lesion_minus_nonlesion_foreground": {
+      "mean": 0.7894470319151878,
+      "std": 0.11355259244159079
+    },
+    "nonmask_std": {
+      "mean": 0.46688979491591454,
+      "std": 0.017341507602148764
+    },
+    "global_std": {
+      "mean": 0.5033712089061737,
+      "std": 0.01735268267605748
+    },
+    "voxelwise_std_global": 0.12940876185894012,
+    "voxelwise_std_foreground": 0.12940874695777893,
+    "voxelwise_std_lesion": 0.2910004258155823,
+    "voxelwise_std_nonlesion_foreground": 0.11856089532375336
+  },
+  "step11": {
+    "foreground_dice_proxy": {
+      "mean": 0.899576919105864,
+      "std": 0.0028492476280878227
+    },
+    "foreground_iou_proxy": {
+      "mean": 0.8174949801795148,
+      "std": 0.004711984105473127
+    },
+    "lesion_minus_nonlesion_foreground": {
+      "mean": 0.09393246471881866,
+      "std": 0.12079930375924555
+    },
+    "nonmask_std": {
+      "mean": 0.19719020649790764,
+      "std": 0.08481878566734677
+    },
+    "global_std": {
+      "mean": 0.20839152485132217,
+      "std": 0.09473352307644993
+    },
+    "voxelwise_std_global": 0.07511774450540543,
+    "voxelwise_std_foreground": 0.08271780610084534,
+    "voxelwise_std_lesion": 0.22544850409030914,
+    "voxelwise_std_nonlesion_foreground": 0.07199092954397202
+  },
+  "step12": {
+    "foreground_dice_proxy": {
+      "mean": 0.9229073267529064,
+      "std": 0.0013296063907027443
+    },
+    "foreground_iou_proxy": {
+      "mean": 0.8568532660651423,
+      "std": 0.0022925397613554562
+    },
+    "lesion_minus_nonlesion_foreground": {
+      "mean": 0.6774774193763733,
+      "std": 0.03712217832376329
+    },
+    "nonmask_std": {
+      "mean": 0.48847542703151703,
+      "std": 0.00873620192509138
+    },
+    "global_std": {
+      "mean": 0.5072165876626968,
+      "std": 0.008885621740233976
+    },
+    "voxelwise_std_global": 0.07088416814804077,
+    "voxelwise_std_foreground": 0.07639872282743454,
+    "voxelwise_std_lesion": 0.13462761044502258,
+    "voxelwise_std_nonlesion_foreground": 0.07202339172363281
+  },
+  "delta_step12_minus_step10": {
+    "foreground_dice_proxy": -0.024460024386548485,
+    "foreground_iou_proxy": -0.04314480274436694,
+    "lesion_minus_nonlesion_foreground": -0.11196961253881454,
+    "nonmask_std": 0.021585632115602493,
+    "global_std": 0.0038453787565231323,
+    "voxelwise_std_global": -0.05852459371089935,
+    "voxelwise_std_foreground": -0.05301002413034439,
+    "voxelwise_std_lesion": -0.1563728153705597,
+    "voxelwise_std_nonlesion_foreground": -0.046537503600120544
+  },
+  "delta_step12_minus_step11": {
+    "foreground_dice_proxy": 0.023330407647042417,
+    "foreground_iou_proxy": 0.03935828588562751,
+    "lesion_minus_nonlesion_foreground": 0.5835449546575546,
+    "nonmask_std": 0.2912852205336094,
+    "global_std": 0.29882506281137466,
+    "voxelwise_std_global": -0.0042335763573646545,
+    "voxelwise_std_foreground": -0.006319083273410797,
+    "voxelwise_std_lesion": -0.09082089364528656,
+    "voxelwise_std_nonlesion_foreground": 3.246217966079712e-05
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "status": "COMPLETE_POST_HOC_MORPHOLOGY_SENSITIVITY",
+  "n_sources": 56,
+  "test_val_images_read": 0,
+  "threshold_fraction": 0.01,
+  "surface_units": "working-grid voxel units",
+  "metrics": {
+    "full__R_raw_vs_G": {
+      "support_volume_fraction": {
+        "real_median": 0.25069165229797363,
+        "generated_source_median": 0.44785046577453613,
+        "paired_delta_median": 0.21399641036987305,
+        "paired_delta_ci95": [
+          0.18659937381744385,
+          0.2297574281692505
+        ]
+      },
+      "component_count_ge_min": {
+        "real_median": 3.0,
+        "generated_source_median": 7.25,
+        "paired_delta_median": 2.75,
+        "paired_delta_ci95": [
+          2.0,
+          5.75
+        ]
+      },
+      "largest_component_ratio": {
+        "real_median": 0.9983916974516447,
+        "generated_source_median": 0.9976539548517374,
+        "paired_delta_median": -0.0006031116380925683,
+        "paired_delta_ci95": [
+          -0.0008689612410903713,
+          -1.882593762442264e-05
+        ]
+      },
+      "euler_characteristic": {
+        "real_median": -1846.5,
+        "generated_source_median": -146.75,
+        "paired_delta_median": 1715.75,
+        "paired_delta_ci95": [
+          1285.0,
+          2153.5
+        ]
+      },
+      "surface_area_proxy": {
+        "real_median": 134849.0,
+        "generated_source_median": 169613.0,
+        "paired_delta_median": 42111.5,
+        "paired_delta_ci95": [
+          36770.6625,
+          48441.5
+        ]
+      },
+      "compactness": {
+        "real_median": 0.011726083659114997,
+        "generated_source_median": 0.021038780914269938,
+        "paired_delta_median": 0.008379634754729345,
+        "paired_delta_ci95": [
+          0.003114496602918241,
+          0.009403003406661234
+        ]
+      },
+      "left_right_symmetry_dice": {
+        "real_median": 0.8816061806402407,
+        "generated_source_median": 0.9090120334549385,
+        "paired_delta_median": 0.02968965586815181,
+        "paired_delta_ci95": [
+          0.018940111262042536,
+          0.0354078689588363
+        ]
+      },
+      "center_of_mass_shift": {
+        "real_median": 0.07177347164418166,
+        "generated_source_median": 0.03904435594141992,
+        "paired_delta_median": -0.02839691714649359,
+        "paired_delta_ci95": [
+          -0.03180347556279372,
+          -0.01995673528190883
+        ]
+      }
+    },
+    "full__R_normalized_vs_G": {
+      "support_volume_fraction": {
+        "real_median": 0.4164261817932129,
+        "generated_source_median": 0.44785046577453613,
+        "paired_delta_median": 0.029470205307006836,
+        "paired_delta_ci95": [
+          0.02707958221435547,
+          0.03255915641784668
+        ]
+      },
+      "component_count_ge_min": {
+        "real_median": 5.0,
+        "generated_source_median": 7.25,
+        "paired_delta_median": 1.0,
+        "paired_delta_ci95": [
+          0.0,
+          4.5
+        ]
+      },
+      "largest_component_ratio": {
+        "real_median": 0.7425458036106038,
+        "generated_source_median": 0.9976539548517374,
+        "paired_delta_median": 0.2303359292091019,
+        "paired_delta_ci95": [
+          0.1905396315203834,
+          0.28290338950378524
+        ]
+      },
+      "euler_characteristic": {
+        "real_median": -1846.5,
+        "generated_source_median": -146.75,
+        "paired_delta_median": 1715.75,
+        "paired_delta_ci95": [
+          1315.5,
+          2142.5
+        ]
+      },
+      "surface_area_proxy": {
+        "real_median": 152230.0,
+        "generated_source_median": 169613.0,
+        "paired_delta_median": 31194.0,
+        "paired_delta_ci95": [
+          18300.5,
+          36234.5
+        ]
+      },
+      "compactness": {
+        "real_median": 0.011688898940677095,
+        "generated_source_median": 0.021038780914269938,
+        "paired_delta_median": 0.008379634754729345,
+        "paired_delta_ci95": [
+          0.003115088021041122,
+          0.009403003406661234
+        ]
+      },
+      "left_right_symmetry_dice": {
+        "real_median": 0.8978968152725063,
+        "generated_source_median": 0.9090120334549385,
+        "paired_delta_median": 0.010418383362941208,
+        "paired_delta_ci95": [
+          0.0039806881906981895,
+          0.018336995672333878
+        ]
+      },
+      "center_of_mass_shift": {
+        "real_median": 0.08786348673537446,
+        "generated_source_median": 0.03904435594141992,
+        "paired_delta_median": -0.030572506305967525,
+        "paired_delta_ci95": [
+          -0.04036296209309259,
+          -0.02368400431675565
+        ]
+      }
+    },
+    "source_nonzero_domain__R_raw_vs_G": {
+      "support_volume_fraction": {
+        "real_median": 0.25069165229797363,
+        "generated_source_median": 0.27801477909088135,
+        "paired_delta_median": 0.031122326850891113,
+        "paired_delta_ci95": [
+          0.027571439743041992,
+          0.033338069915771484
+        ]
+      },
+      "component_count_ge_min": {
+        "real_median": 3.0,
+        "generated_source_median": 8.75,
+        "paired_delta_median": 6.0,
+        "paired_delta_ci95": [
+          3.25,
+          6.5
+        ]
+      },
+      "largest_component_ratio": {
+        "real_median": 0.9983916974516447,
+        "generated_source_median": 0.9942718883875009,
+        "paired_delta_median": -0.0028981693701205513,
+        "paired_delta_ci95": [
+          -0.004480350225695429,
+          -0.0016736691407396988
+        ]
+      },
+      "euler_characteristic": {
+        "real_median": -1846.5,
+        "generated_source_median": -169.0,
+        "paired_delta_median": 1714.25,
+        "paired_delta_ci95": [
+          1250.25,
+          2144.5
+        ]
+      },
+      "surface_area_proxy": {
+        "real_median": 134849.0,
+        "generated_source_median": 145233.0,
+        "paired_delta_median": 15358.5,
+        "paired_delta_ci95": [
+          5307.5,
+          21864.324999999953
+        ]
+      },
+      "compactness": {
+        "real_median": 0.011726083659114997,
+        "generated_source_median": 0.013439881709548449,
+        "paired_delta_median": -0.0010286510231354564,
+        "paired_delta_ci95": [
+          -0.002578098095814511,
+          0.0025486704453458473
+        ]
+      },
+      "left_right_symmetry_dice": {
+        "real_median": 0.8816061806402407,
+        "generated_source_median": 0.8580218349474036,
+        "paired_delta_median": -0.015026443467460404,
+        "paired_delta_ci95": [
+          -0.01876079795243063,
+          -0.012198308605664288
+        ]
+      },
+      "center_of_mass_shift": {
+        "real_median": 0.07177347164418166,
+        "generated_source_median": 0.06028589785208849,
+        "paired_delta_median": -0.005405318160327736,
+        "paired_delta_ci95": [
+          -0.009045106579262129,
+          -0.002895189689942977
+        ]
+      }
+    },
+    "source_nonzero_domain__R_normalized_vs_G": {
+      "support_volume_fraction": {
+        "real_median": 0.25069165229797363,
+        "generated_source_median": 0.27801477909088135,
+        "paired_delta_median": 0.031122326850891113,
+        "paired_delta_ci95": [
+          0.027561664581298828,
+          0.03325486183166504
+        ]
+      },
+      "component_count_ge_min": {
+        "real_median": 3.0,
+        "generated_source_median": 8.75,
+        "paired_delta_median": 6.0,
+        "paired_delta_ci95": [
+          3.25,
+          6.75
+        ]
+      },
+      "largest_component_ratio": {
+        "real_median": 0.9984074018552158,
+        "generated_source_median": 0.9942718883875009,
+        "paired_delta_median": -0.002888840124656733,
+        "paired_delta_ci95": [
+          -0.004468789389635464,
+          -0.001647971255281766
+        ]
+      },
+      "euler_characteristic": {
+        "real_median": -1846.5,
+        "generated_source_median": -169.0,
+        "paired_delta_median": 1714.25,
+        "paired_delta_ci95": [
+          1256.0,
+          2135.0
+        ]
+      },
+      "surface_area_proxy": {
+        "real_median": 134849.0,
+        "generated_source_median": 145233.0,
+        "paired_delta_median": 15299.0,
+        "paired_delta_ci95": [
+          5307.5,
+          22340.0
+        ]
+      },
+      "compactness": {
+        "real_median": 0.011726083659114997,
+        "generated_source_median": 0.013439881709548449,
+        "paired_delta_median": -0.0010127754317986884,
+        "paired_delta_ci95": [
+          -0.002578098095814511,
+          0.0025486704453458473
+        ]
+      },
+      "left_right_symmetry_dice": {
+        "real_median": 0.8816061806402407,
+        "generated_source_median": 0.8580218349474036,
+        "paired_delta_median": -0.014934339303581845,
+        "paired_delta_ci95": [
+          -0.01872347954645981,
+          -0.011710430778846814
+        ]
+      },
+      "center_of_mass_shift": {
+        "real_median": 0.07177347164418166,
+        "generated_source_median": 0.06028589785208849,
+        "paired_delta_median": -0.005405318160327736,
+        "paired_delta_ci95": [
+          -0.00910489035222406,
+          -0.002895189689942977
+        ]
+      }
+    }
+  },
+  "script_sha256": "032833EFA438D35B54714E9FE4FEA48E3AE328CFD46FBD1DDA3A2D5A5A677B91",
+  "boundary": "Source nonzero domain is an evaluation sensitivity, not independent brain segmentation; no model or image intensities changed. Exploratory intervals, not preregistered confirmation."
+}

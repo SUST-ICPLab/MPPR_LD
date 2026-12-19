@@ -1,0 +1,21 @@
+{
+  "status": "POST_DIAGNOSTIC_DESCRIPTIVE_TRANSFER_COMPARISON",
+  "n_fit_sources": 8,
+  "paired_absolute_asd_improvement_vox": {
+    "median": 0.024574723586871017,
+    "min": 0.011033841327587389,
+    "max": 0.03330137047245515
+  },
+  "generated_absolute_asd_improvement_vox": {
+    "median": 0.014739137577622023,
+    "min": 0.009668825030320048,
+    "max": 0.017999490046030523
+  },
+  "generated_minus_paired_absolute_improvement_vox": {
+    "median": -0.010238239522741813,
+    "min": -0.018803125681480584,
+    "max": 0.005536960846790994
+  },
+  "sources_generated_absolute_improvement_smaller": 7,
+  "limits": "Same eight fit cases, one generated variant. Relative ratios have different denominators; this describes absolute improvement and does not identify feature distribution shift causally."
+}

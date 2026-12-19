@@ -1,0 +1,148 @@
+{
+  "status": "COMPLETE_POST_HOC_MEASUREMENT_CONTROL",
+  "n_sources": 56,
+  "validation_test_images_read": 0,
+  "metrics": {
+    "real_raw_support": {
+      "median": 0.25069165229797363,
+      "median_ci95": [
+        0.24228906631469727,
+        0.2647240161895752
+      ],
+      "min": 0.18277502059936523,
+      "max": 0.3325319290161133,
+      "positive_sources": 56
+    },
+    "real_normalized_support": {
+      "median": 0.4164261817932129,
+      "median_ci95": [
+        0.40794849395751953,
+        0.4336268901824951
+      ],
+      "min": 0.2122488021850586,
+      "max": 0.5980749130249023,
+      "positive_sources": 56
+    },
+    "normalization_only_support_delta": {
+      "median": 0.1796875,
+      "median_ci95": [
+        0.15625,
+        0.203125
+      ],
+      "min": -4.76837158203125e-07,
+      "max": 0.2823672294616699,
+      "positive_sources": 49
+    },
+    "source_exact_zero_fraction": {
+      "median": 0.1796875,
+      "median_ci95": [
+        0.15625,
+        0.203125
+      ],
+      "min": 0.0,
+      "max": 0.28125,
+      "positive_sources": 49
+    },
+    "normalization_added_support_on_source_zero": {
+      "median": 0.1796875,
+      "median_ci95": [
+        0.15625,
+        0.203125
+      ],
+      "min": 0.0,
+      "max": 0.28125,
+      "positive_sources": 49
+    },
+    "fraction_of_added_support_on_zero": {
+      "median": 1.0,
+      "median_ci95": [
+        1.0,
+        1.0
+      ],
+      "min": 0.0,
+      "max": 1.0,
+      "positive_sources": 49
+    },
+    "real_common_domain_support": {
+      "median": 0.25069165229797363,
+      "median_ci95": [
+        0.24228906631469727,
+        0.2649228572845459
+      ],
+      "min": 0.18277502059936523,
+      "max": 0.3325319290161133,
+      "positive_sources": 56
+    },
+    "generated_support": {
+      "median": 0.44785046577453613,
+      "median_ci95": [
+        0.43189680576324463,
+        0.4634511470794678
+      ],
+      "min": 0.22209405899047852,
+      "max": 0.6322276592254639,
+      "positive_sources": 56
+    },
+    "original_mixed_scale_delta": {
+      "median": 0.21399641036987305,
+      "median_ci95": [
+        0.18519353866577148,
+        0.2297574281692505
+      ],
+      "min": 0.009845256805419922,
+      "max": 0.3157641887664795,
+      "positive_sources": 56
+    },
+    "common_normalization_delta": {
+      "median": 0.029470205307006836,
+      "median_ci95": [
+        0.02707958221435547,
+        0.03255915641784668
+      ],
+      "min": 0.004707813262939453,
+      "max": 0.06839537620544434,
+      "positive_sources": 56
+    },
+    "generated_common_domain_support": {
+      "median": 0.27801477909088135,
+      "median_ci95": [
+        0.26807737350463867,
+        0.29719555377960205
+      ],
+      "min": 0.20222163200378418,
+      "max": 0.36454033851623535,
+      "positive_sources": 56
+    },
+    "common_normalization_and_domain_delta": {
+      "median": 0.031122326850891113,
+      "median_ci95": [
+        0.027561664581298828,
+        0.03325486183166504
+      ],
+      "min": 0.009845256805419922,
+      "max": 0.07033061981201172,
+      "positive_sources": 56
+    },
+    "common_normalization_support_dice": {
+      "median": 0.938420614215852,
+      "median_ci95": [
+        0.9304715041489646,
+        0.9419863073398322
+      ],
+      "min": 0.8634666384122441,
+      "max": 0.9651586680767955,
+      "positive_sources": 56
+    },
+    "common_domain_support_dice": {
+      "median": 0.9007735048516272,
+      "median_ci95": [
+        0.8961300712628846,
+        0.90651166956789
+      ],
+      "min": 0.8463641144480996,
+      "max": 0.9356889362354563,
+      "positive_sources": 56
+    }
+  },
+  "limitation": "Not a generator repair, independent morphology validation, or new confirmatory endpoint. Original frozen results remain recorded; their anatomical interpretation needs this sensitivity analysis."
+}

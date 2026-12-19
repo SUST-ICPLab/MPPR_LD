@@ -1,0 +1,1828 @@
+{
+  "status": "EXPLORATORY_REPAIR_EVIDENCE_NOT_MODEL_PROMOTION",
+  "split": "tune",
+  "seed": 20260920,
+  "n_sources": 12,
+  "arms": [
+    "B0",
+    "B1_original",
+    "B2_background",
+    "B3_boundary"
+  ],
+  "claim_boundary": "All 56 belonged to historical model training. Only new head optimization is isolated; no independent generalization claim.",
+  "protocol_sha256": "D23F2ACEAA7196970421394770BB63947E49227A08EC20915F7D4C1B5FAB0C53",
+  "generated_payload_sha256": "9CF64952DADF695348D02BDD1C7D0FA3F903523C27CC286C8CE48CF335B3AE9F",
+  "metrics": {
+    "paired": {
+      "B0": {
+        "global_l1": {
+          "absolute": {
+            "median": 0.025405350939171803,
+            "source_bootstrap_95ci": [
+              0.02165010505153625,
+              0.029384389666238152
+            ],
+            "min": 0.0169450693532693,
+            "max": 0.0319960713672021,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0,
+            "source_bootstrap_95ci": [
+              1.0,
+              1.0
+            ],
+            "min": 1.0,
+            "max": 1.0,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 0
+        },
+        "lesion_l1": {
+          "absolute": {
+            "median": 0.02795197724069155,
+            "source_bootstrap_95ci": [
+              0.026002948240459102,
+              0.04540108191704795
+            ],
+            "min": 0.0159548507282876,
+            "max": 0.0746169390658419,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0,
+            "source_bootstrap_95ci": [
+              1.0,
+              1.0
+            ],
+            "min": 1.0,
+            "max": 1.0,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 0
+        },
+        "boundary_l1": {
+          "absolute": {
+            "median": 0.06550842557153555,
+            "source_bootstrap_95ci": [
+              0.06280286021716384,
+              0.07093517472688875
+            ],
+            "min": 0.053932851912997,
+            "max": 0.0724896677120299,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0,
+            "source_bootstrap_95ci": [
+              1.0,
+              1.0
+            ],
+            "min": 1.0,
+            "max": 1.0,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 0
+        },
+        "interior_l1": {
+          "absolute": {
+            "median": 0.039138090414813045,
+            "source_bootstrap_95ci": [
+              0.03638826764080325,
+              0.0404171866733889
+            ],
+            "min": 0.0349889314520275,
+            "max": 0.0673783158854672,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0,
+            "source_bootstrap_95ci": [
+              1.0,
+              1.0
+            ],
+            "min": 1.0,
+            "max": 1.0,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 0
+        },
+        "outer_signed_error": {
+          "absolute": {
+            "median": 0.0197494568676252,
+            "source_bootstrap_95ci": [
+              0.0144605688441704,
+              0.0390421975849987
+            ],
+            "min": 0.007633166775818,
+            "max": 0.0463230916973724,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "lesion_signed_contrast": {
+          "absolute": {
+            "median": -0.1699023880064487,
+            "source_bootstrap_95ci": [
+              -0.20635515451431274,
+              -0.13106308132410044
+            ],
+            "min": -0.3993951268494129,
+            "max": -0.0745104551315307,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "interior_std": {
+          "absolute": {
+            "median": 0.22935129702091211,
+            "source_bootstrap_95ci": [
+              0.22308461368083948,
+              0.25043847411870956
+            ],
+            "min": 0.1863864958286285,
+            "max": 0.3245319128036499,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.005": {
+          "absolute": {
+            "median": 0.0285513401031494,
+            "source_bootstrap_95ci": [
+              0.023553133010864202,
+              0.046013116836547796
+            ],
+            "min": 0.0122323036193847,
+            "max": 0.0526413917541503,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.01": {
+          "absolute": {
+            "median": 0.0099232196807861,
+            "source_bootstrap_95ci": [
+              0.0053892135620117,
+              0.01578974723815915
+            ],
+            "min": 0.0006217956542968,
+            "max": 0.0216050148010253,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.02": {
+          "absolute": {
+            "median": 0.0024011135101318,
+            "source_bootstrap_95ci": [
+              -0.00010061264038084375,
+              0.0041601657867431
+            ],
+            "min": -0.0043959617614746,
+            "max": 0.0054535865783691,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.05": {
+          "absolute": {
+            "median": -0.0005795955657959,
+            "source_bootstrap_95ci": [
+              -0.01200294494628905,
+              0.0044307708740234
+            ],
+            "min": -0.0162792205810546,
+            "max": 0.0063209533691406,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        }
+      },
+      "B1_original": {
+        "global_l1": {
+          "absolute": {
+            "median": 0.0226128997920921,
+            "source_bootstrap_95ci": [
+              0.0198751851028896,
+              0.0270581548615696
+            ],
+            "min": 0.0168332779786619,
+            "max": 0.0301093063542114,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.002112069817778452,
+            "source_bootstrap_95ci": [
+              -0.002792451147079702,
+              -0.0013247792051847493
+            ],
+            "min": -0.0033163039210561997,
+            "max": 0.0018302737172505024,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.9189545673657318,
+            "source_bootstrap_95ci": [
+              0.8943795636298362,
+              0.9481548177864144
+            ],
+            "min": 0.8809707314902224,
+            "max": 1.102254086450066,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 1
+        },
+        "lesion_l1": {
+          "absolute": {
+            "median": 0.0279547488291815,
+            "source_bootstrap_95ci": [
+              0.024453162112384498,
+              0.046375812398157
+            ],
+            "min": 0.0156763337502509,
+            "max": 0.0756593086736353,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.000322017277367399,
+            "source_bootstrap_95ci": [
+              -0.0025400642669758493,
+              0.0012504566508691473
+            ],
+            "min": -0.004011642184226099,
+            "max": 0.0032096937281579987,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.9857688642680336,
+            "source_bootstrap_95ci": [
+              0.8985384341084548,
+              1.025770756828083
+            ],
+            "min": 0.8567821688091639,
+            "max": 1.132216284797427,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 4
+        },
+        "boundary_l1": {
+          "absolute": {
+            "median": 0.06392547496431605,
+            "source_bootstrap_95ci": [
+              0.061453533986531896,
+              0.0690547235363139
+            ],
+            "min": 0.0532336057272352,
+            "max": 0.0719661959539524,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0013768700352266502,
+            "source_bootstrap_95ci": [
+              -0.002060462967323904,
+              -0.0006113589719196517
+            ],
+            "min": -0.0028182895682817982,
+            "max": 0.0004267490582779976,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.9796288552804036,
+            "source_bootstrap_95ci": [
+              0.967772459490711,
+              0.9899067726957878
+            ],
+            "min": 0.960512120006141,
+            "max": 1.0067163176296854,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 0
+        },
+        "interior_l1": {
+          "absolute": {
+            "median": 0.038402270210581,
+            "source_bootstrap_95ci": [
+              0.03614629374609625,
+              0.0395564996641964
+            ],
+            "min": 0.0342935665426951,
+            "max": 0.069988031083627,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0007748877683674514,
+            "source_bootstrap_95ci": [
+              -0.0018016158516743486,
+              0.000975328987705748
+            ],
+            "min": -0.0030128472578545007,
+            "max": 0.005118863843854099,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.97888879022366,
+            "source_bootstrap_95ci": [
+              0.9546831429265001,
+              1.0267559586084332
+            ],
+            "min": 0.9300191942855406,
+            "max": 1.126512009227826,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 5
+        },
+        "outer_signed_error": {
+          "absolute": {
+            "median": 0.023530987594265453,
+            "source_bootstrap_95ci": [
+              0.0185370418536757,
+              0.0412391972135686
+            ],
+            "min": 0.0118374298054802,
+            "max": 0.0485849223323247,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0032740425439751492,
+            "source_bootstrap_95ci": [
+              0.0022599218510096983,
+              0.0042797098288292505
+            ],
+            "min": 0.0021359861900727,
+            "max": 0.005203620393868201,
+            "n_sources": 12
+          }
+        },
+        "lesion_signed_contrast": {
+          "absolute": {
+            "median": -0.16801624745130533,
+            "source_bootstrap_95ci": [
+              -0.2061524279415607,
+              -0.13215933740139
+            ],
+            "min": -0.398662518709898,
+            "max": -0.0745978653430938,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0005317442119121621,
+            "source_bootstrap_95ci": [
+              -0.00011625885963439941,
+              0.0015095584094524522
+            ],
+            "min": -0.0025233924388884943,
+            "max": 0.0036794841289519986,
+            "n_sources": 12
+          }
+        },
+        "interior_std": {
+          "absolute": {
+            "median": 0.2283045127987861,
+            "source_bootstrap_95ci": [
+              0.2220121473073959,
+              0.2492674514651298
+            ],
+            "min": 0.1848823130130767,
+            "max": 0.3263966739177704,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0010672733187676031,
+            "source_bootstrap_95ci": [
+              -0.0012084543704986295,
+              -0.0008137226104736467
+            ],
+            "min": -0.0015041828155518133,
+            "max": 0.0018647611141204834,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.005": {
+          "absolute": {
+            "median": 0.027531623840332,
+            "source_bootstrap_95ci": [
+              0.01963949203491205,
+              0.0309958457946777
+            ],
+            "min": 0.0115747451782226,
+            "max": 0.0412731170654296,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.005344867706298851,
+            "source_bootstrap_95ci": [
+              -0.0108480453491211,
+              -0.00016832351684569966
+            ],
+            "min": -0.024163722991943404,
+            "max": 0.000189781188964901,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.01": {
+          "absolute": {
+            "median": 0.0099859237670898,
+            "source_bootstrap_95ci": [
+              0.0047042369842529,
+              0.01333069801330565
+            ],
+            "min": 8.678436279296875e-05,
+            "max": 0.0165371894836425,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0005431175231934001,
+            "source_bootstrap_95ci": [
+              -0.0028340816497803,
+              -0.00035238265991210027
+            ],
+            "min": -0.005114078521728502,
+            "max": 0.000495433807373,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.02": {
+          "absolute": {
+            "median": 0.00096321105957025,
+            "source_bootstrap_95ci": [
+              -0.00027775764465325,
+              0.003587007522583
+            ],
+            "min": -0.0052132606506347,
+            "max": 0.0051031112670898,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0005307197570800497,
+            "source_bootstrap_95ci": [
+              -0.00080776214599605,
+              -0.00020885467529300025
+            ],
+            "min": -0.0016517639160155998,
+            "max": -3.33786010742001e-05,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.05": {
+          "absolute": {
+            "median": -0.0014734268188476502,
+            "source_bootstrap_95ci": [
+              -0.01377797126770015,
+              0.00405883789062495
+            ],
+            "min": -0.0184130668640136,
+            "max": 0.0057177543640136,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0010700225830078004,
+            "source_bootstrap_95ci": [
+              -0.0020167827606201,
+              -0.00041413307189944984
+            ],
+            "min": -0.0054187774658203,
+            "max": -0.00021648406982419967,
+            "n_sources": 12
+          }
+        }
+      },
+      "B2_background": {
+        "global_l1": {
+          "absolute": {
+            "median": 0.02262792891693825,
+            "source_bootstrap_95ci": [
+              0.01992394902441835,
+              0.027449509799231803
+            ],
+            "min": 0.0171719391451456,
+            "max": 0.0305222337475715,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0017888598947531,
+            "source_bootstrap_95ci": [
+              -0.0024765514215697015,
+              -0.001102911484348849
+            ],
+            "min": -0.003046152551826501,
+            "max": 0.0019599320356557016,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.9320014476533582,
+            "source_bootstrap_95ci": [
+              0.8946471626834516,
+              0.9591087408931815
+            ],
+            "min": 0.8857487277075641,
+            "max": 1.1094978624898006,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 1
+        },
+        "lesion_l1": {
+          "absolute": {
+            "median": 0.03069722772019745,
+            "source_bootstrap_95ci": [
+              0.0231660925497445,
+              0.0478010165618705
+            ],
+            "min": 0.0170095427756039,
+            "max": 0.0751642662958407,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0003541034111256072,
+            "source_bootstrap_95ci": [
+              -0.003244304542129848,
+              0.002935765771720552
+            ],
+            "min": -0.0054003570341182965,
+            "max": 0.007745812935289198,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0055144056959733,
+            "source_bootstrap_95ci": [
+              0.8728914844677622,
+              1.0960958868199904
+            ],
+            "min": 0.8113823366771817,
+            "max": 1.3190717544341906,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 5
+        },
+        "boundary_l1": {
+          "absolute": {
+            "median": 0.06419382793981285,
+            "source_bootstrap_95ci": [
+              0.0616091029867285,
+              0.06905340200674785
+            ],
+            "min": 0.0529319405307587,
+            "max": 0.0721754482278574,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0013944998684293011,
+            "source_bootstrap_95ci": [
+              -0.0017468078511765975,
+              -0.000657565433205401
+            ],
+            "min": -0.0027989866953000014,
+            "max": 0.0005888179959934042,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.9793241563953919,
+            "source_bootstrap_95ci": [
+              0.9716768266025657,
+              0.9898545374194596
+            ],
+            "min": 0.9607825782090241,
+            "max": 1.0092670121010328,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 0
+        },
+        "interior_l1": {
+          "absolute": {
+            "median": 0.03979078831742735,
+            "source_bootstrap_95ci": [
+              0.0367597002874994,
+              0.0398326995829471
+            ],
+            "min": 0.0350900325813255,
+            "max": 0.0694749259249183,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0004663964082054009,
+            "source_bootstrap_95ci": [
+              -0.0014666262811273527,
+              0.0021616634390257024
+            ],
+            "min": -0.003411509211327504,
+            "max": 0.004319990407018304,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0119104826870093,
+            "source_bootstrap_95ci": [
+              0.9629619635338716,
+              1.0507797623544592
+            ],
+            "min": 0.9121380935640677,
+            "max": 1.106767963147331,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 6
+        },
+        "outer_signed_error": {
+          "absolute": {
+            "median": 0.024365993239393847,
+            "source_bootstrap_95ci": [
+              0.0193840443240378,
+              0.04191091781122395
+            ],
+            "min": 0.0127290385844543,
+            "max": 0.0491299477079602,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0040557876613519,
+            "source_bootstrap_95ci": [
+              0.00290986725668705,
+              0.005142384545134249
+            ],
+            "min": 0.0027778648258261,
+            "max": 0.006237836783656199,
+            "n_sources": 12
+          }
+        },
+        "lesion_signed_contrast": {
+          "absolute": {
+            "median": -0.17002539336681366,
+            "source_bootstrap_95ci": [
+              -0.2093401625752449,
+              -0.13275396078824991
+            ],
+            "min": -0.4036969393491745,
+            "max": -0.0756362080574035,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0013812854886054923,
+            "source_bootstrap_95ci": [
+              -0.003365023061633096,
+              0.0005073100328445018
+            ],
+            "min": -0.007925868034362793,
+            "max": 0.0026871263980864923,
+            "n_sources": 12
+          }
+        },
+        "interior_std": {
+          "absolute": {
+            "median": 0.2322423234581947,
+            "source_bootstrap_95ci": [
+              0.22554159909486765,
+              0.2535428553819656
+            ],
+            "min": 0.1874835342168808,
+            "max": 0.3296313881874084,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0028768479824065885,
+            "source_bootstrap_95ci": [
+              0.002599857747554807,
+              0.003335185348987524
+            ],
+            "min": 0.001097038388252286,
+            "max": 0.005099475383758489,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.005": {
+          "absolute": {
+            "median": 0.0294253826141357,
+            "source_bootstrap_95ci": [
+              0.024353504180908148,
+              0.0401990413665771
+            ],
+            "min": 0.0129175186157226,
+            "max": 0.0598959922790527,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0008003711700439488,
+            "source_bootstrap_95ci": [
+              -0.0012078285217285,
+              0.0012392997741699514
+            ],
+            "min": -0.016468524932861404,
+            "max": 0.007254600524902399,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.01": {
+          "absolute": {
+            "median": 0.008761167526245051,
+            "source_bootstrap_95ci": [
+              0.00530910491943355,
+              0.014207124710082949
+            ],
+            "min": 0.0007338523864746,
+            "max": 0.0180387496948242,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0001127719879150498,
+            "source_bootstrap_95ci": [
+              -0.0019612312316894497,
+              0.00048685073852534986
+            ],
+            "min": -0.0079736709594727,
+            "max": 0.001406192779541,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.02": {
+          "absolute": {
+            "median": 0.0014727115631103,
+            "source_bootstrap_95ci": [
+              0.0002639293670654,
+              0.0041158199310302
+            ],
+            "min": -0.004826545715332,
+            "max": 0.005652904510498,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -5.602836608884984e-05,
+            "source_bootstrap_95ci": [
+              -0.00047397613525389996,
+              0.00035214424133299974
+            ],
+            "min": -0.0011906623840331999,
+            "max": 0.0006933212280272995,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.05": {
+          "absolute": {
+            "median": -0.0034930706024170004,
+            "source_bootstrap_95ci": [
+              -0.013601541519164949,
+              0.0041742324829101
+            ],
+            "min": -0.0185713768005371,
+            "max": 0.0058321952819824,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0009505748748778993,
+            "source_bootstrap_95ci": [
+              -0.0021388530731201493,
+              -0.00028324127197264985
+            ],
+            "min": -0.005828857421875,
+            "max": -0.0001440048217773997,
+            "n_sources": 12
+          }
+        }
+      },
+      "B3_boundary": {
+        "global_l1": {
+          "absolute": {
+            "median": 0.02275457905387715,
+            "source_bootstrap_95ci": [
+              0.02019090455570765,
+              0.02707648890263215
+            ],
+            "min": 0.016665247336704,
+            "max": 0.0302668606457857,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0017944530051627015,
+            "source_bootstrap_95ci": [
+              -0.002747749105529551,
+              -0.0008614379554971498
+            ],
+            "min": -0.0038428484995585988,
+            "max": 0.001676979390218103,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.9253984010721064,
+            "source_bootstrap_95ci": [
+              0.9003612659063,
+              0.9672083882588915
+            ],
+            "min": 0.8620719159688246,
+            "max": 1.0936898093034635,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 1
+        },
+        "lesion_l1": {
+          "absolute": {
+            "median": 0.02910287636971685,
+            "source_bootstrap_95ci": [
+              0.02337222320033505,
+              0.0486907545946222
+            ],
+            "min": 0.0171022743562511,
+            "max": 0.0758657540573305,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0011313375339153005,
+            "source_bootstrap_95ci": [
+              -0.0032003773545462993,
+              0.0014350165678509979
+            ],
+            "min": -0.005154524959972397,
+            "max": 0.006507514425905098,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0202080812884975,
+            "source_bootstrap_95ci": [
+              0.8740601138282116,
+              1.0642236579200406
+            ],
+            "min": 0.8202836241248597,
+            "max": 1.2680627665844633,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 6
+        },
+        "boundary_l1": {
+          "absolute": {
+            "median": 0.06314181798805449,
+            "source_bootstrap_95ci": [
+              0.060963412444988596,
+              0.06851331501228144
+            ],
+            "min": 0.0536388060651006,
+            "max": 0.0704135085310864,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0020716857952849527,
+            "source_bootstrap_95ci": [
+              -0.002553760656827799,
+              -0.0016393965271418037
+            ],
+            "min": -0.002926252312340505,
+            "max": -0.00029404584789639865,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 0.9709588036954651,
+            "source_bootstrap_95ci": [
+              0.962348138790619,
+              0.9738910486505321
+            ],
+            "min": 0.9577159215050804,
+            "max": 0.9945479269597917,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 0
+        },
+        "interior_l1": {
+          "absolute": {
+            "median": 0.0392807964805543,
+            "source_bootstrap_95ci": [
+              0.03654405422930275,
+              0.039894490456579404
+            ],
+            "min": 0.0350085634066207,
+            "max": 0.0694376973843554,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.00039547758908415123,
+            "source_bootstrap_95ci": [
+              -0.001611853117384151,
+              0.0016561432670452007
+            ],
+            "min": -0.0033818020029289034,
+            "max": 0.005222343641604003,
+            "n_sources": 12
+          },
+          "ratio_vs_B0": {
+            "median": 1.0102325417785265,
+            "source_bootstrap_95ci": [
+              0.9593363011089944,
+              1.03301273772526
+            ],
+            "min": 0.9167909689117946,
+            "max": 1.129069498062687,
+            "n_sources": 12
+          },
+          "cases_worse_by_more_than_2pct": 6
+        },
+        "outer_signed_error": {
+          "absolute": {
+            "median": 0.0210746987370294,
+            "source_bootstrap_95ci": [
+              0.0161485282364356,
+              0.037710528179651245
+            ],
+            "min": 0.0095617194634506,
+            "max": 0.0452145478396644,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0005544438491179001,
+            "source_bootstrap_95ci": [
+              -0.0011540676787884507,
+              0.0021263724999473
+            ],
+            "min": -0.0014637473108259982,
+            "max": 0.003406626148563397,
+            "n_sources": 12
+          }
+        },
+        "lesion_signed_contrast": {
+          "absolute": {
+            "median": -0.16958233714103693,
+            "source_bootstrap_95ci": [
+              -0.20757746323943133,
+              -0.1337799504399299
+            ],
+            "min": -0.4048178717494011,
+            "max": -0.0753817707300186,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0007048062980175435,
+            "source_bootstrap_95ci": [
+              -0.0017963610589503548,
+              -0.00039257854223251343
+            ],
+            "min": -0.0054227448999881744,
+            "max": 0.002436608076095498,
+            "n_sources": 12
+          }
+        },
+        "interior_std": {
+          "absolute": {
+            "median": 0.2314405888319015,
+            "source_bootstrap_95ci": [
+              0.22512456029653544,
+              0.25315535068511963
+            ],
+            "min": 0.187378317117691,
+            "max": 0.3302617967128753,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0021882951259613037,
+            "source_bootstrap_95ci": [
+              0.0018672719597816467,
+              0.0027219653129577637
+            ],
+            "min": 0.0009918212890625,
+            "max": 0.005729883909225408,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.005": {
+          "absolute": {
+            "median": 0.02579760551452635,
+            "source_bootstrap_95ci": [
+              0.01439404487609855,
+              0.03094983100891105
+            ],
+            "min": 0.0104403495788574,
+            "max": 0.0349531173706054,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0084972381591797,
+            "source_bootstrap_95ci": [
+              -0.0145752429962158,
+              -0.002755880355835001
+            ],
+            "min": -0.020266532897949302,
+            "max": -0.0011754035949706997,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.01": {
+          "absolute": {
+            "median": 0.008822679519653251,
+            "source_bootstrap_95ci": [
+              0.00282192230224605,
+              0.011622667312622001
+            ],
+            "min": -0.0008392333984375,
+            "max": 0.0155410766601562,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0023951530456543003,
+            "source_bootstrap_95ci": [
+              -0.0044741630554199,
+              -0.0013215541839599494
+            ],
+            "min": -0.006314754486084,
+            "max": -0.0007729530334472986,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.02": {
+          "absolute": {
+            "median": 0.00012779235839845,
+            "source_bootstrap_95ci": [
+              -0.00103664398193355,
+              0.00259232521057125
+            ],
+            "min": -0.0057997703552246,
+            "max": 0.0045976638793945,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.00122189521789545,
+            "source_bootstrap_95ci": [
+              -0.0020339488983154,
+              -0.0008816719055175499
+            ],
+            "min": -0.0024771690368651997,
+            "max": -0.0007352828979492001,
+            "n_sources": 12
+          }
+        },
+        "support_delta_0.05": {
+          "absolute": {
+            "median": -0.0019121170043944998,
+            "source_bootstrap_95ci": [
+              -0.01357841491699215,
+              0.00347733497619625
+            ],
+            "min": -0.01823091506958,
+            "max": 0.0048689842224121,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0014770030975341493,
+            "source_bootstrap_95ci": [
+              -0.0019032955169677487,
+              -0.0009748935699463001
+            ],
+            "min": -0.0051822662353515,
+            "max": -0.0007495880126952999,
+            "n_sources": 12
+          }
+        }
+      }
+    },
+    "generated": {
+      "B0": {
+        "boundary_excess": {
+          "absolute": {
+            "median": 0.03037336677912875,
+            "source_bootstrap_95ci": [
+              0.024271099237975102,
+              0.0496709362364537
+            ],
+            "min": 0.0201882903912135,
+            "max": 0.0530953955881775,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "support_delta": {
+          "absolute": {
+            "median": 0.02856647968292235,
+            "source_bootstrap_95ci": [
+              0.018067955970764098,
+              0.0350528955459594
+            ],
+            "min": 0.0079619884490966,
+            "max": 0.0432558059692382,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "lesion_contrast": {
+          "absolute": {
+            "median": -0.1596448943018913,
+            "source_bootstrap_95ci": [
+              -0.220331210643053,
+              -0.12778565287590027
+            ],
+            "min": -0.3315821290016174,
+            "max": -0.0714755654335022,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "interior_diversity": {
+          "absolute": {
+            "median": 0.17527438700199127,
+            "source_bootstrap_95ci": [
+              0.16452036052942276,
+              0.18547081947326655
+            ],
+            "min": 0.1444039642810821,
+            "max": 0.2200250029563903,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "condition_lesion_delta": {
+          "absolute": {
+            "median": 0.17445624247193336,
+            "source_bootstrap_95ci": [
+              0.1519292555749416,
+              0.22218633443117142
+            ],
+            "min": 0.1333790868520736,
+            "max": 0.3450780212879181,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        },
+        "condition_outside_delta": {
+          "absolute": {
+            "median": 0.007161092013120601,
+            "source_bootstrap_95ci": [
+              0.0034169922000728,
+              0.021676261909306
+            ],
+            "min": 0.0018552782130427,
+            "max": 0.1124968193471431,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0,
+            "source_bootstrap_95ci": [
+              0.0,
+              0.0
+            ],
+            "min": 0.0,
+            "max": 0.0,
+            "n_sources": 12
+          }
+        }
+      },
+      "B1_original": {
+        "boundary_excess": {
+          "absolute": {
+            "median": 0.033814584752082,
+            "source_bootstrap_95ci": [
+              0.02910792038692055,
+              0.05177423354254475
+            ],
+            "min": 0.0246051054004863,
+            "max": 0.0555553830955515,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0033849908919764467,
+            "source_bootstrap_95ci": [
+              0.0021492370306970543,
+              0.004478352455307149
+            ],
+            "min": 0.0020719526643568006,
+            "max": 0.0053170935644648,
+            "n_sources": 12
+          }
+        },
+        "support_delta": {
+          "absolute": {
+            "median": 0.02645850181579585,
+            "source_bootstrap_95ci": [
+              0.0156171321868896,
+              0.029762744903564398
+            ],
+            "min": 0.0009913444519042,
+            "max": 0.038668155670166,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.004392862319946247,
+            "source_bootstrap_95ci": [
+              -0.006541132926940901,
+              -0.00164604187011725
+            ],
+            "min": -0.008599758148193297,
+            "max": -0.0007035732269287005,
+            "n_sources": 12
+          }
+        },
+        "lesion_contrast": {
+          "absolute": {
+            "median": -0.15952310711145395,
+            "source_bootstrap_95ci": [
+              -0.2175810076296329,
+              -0.126853983849287
+            ],
+            "min": -0.3315068185329437,
+            "max": -0.0708370581269264,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0005565918982029516,
+            "source_bootstrap_95ci": [
+              -0.00028899312019350226,
+              0.0011844560503959586
+            ],
+            "min": -0.0013319402933121005,
+            "max": 0.004470109939575195,
+            "n_sources": 12
+          }
+        },
+        "interior_diversity": {
+          "absolute": {
+            "median": 0.17476779222488398,
+            "source_bootstrap_95ci": [
+              0.1641093492507934,
+              0.184522695839405
+            ],
+            "min": 0.1439410746097564,
+            "max": 0.2232896089553833,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0005515217781067588,
+            "source_bootstrap_95ci": [
+              -0.0007880479097366472,
+              -0.00035594403743745284
+            ],
+            "min": -0.0011392086744307917,
+            "max": 0.003264605998993003,
+            "n_sources": 12
+          }
+        },
+        "condition_lesion_delta": {
+          "absolute": {
+            "median": 0.1746863797307014,
+            "source_bootstrap_95ci": [
+              0.15230814740061754,
+              0.22091917321085924
+            ],
+            "min": 0.1332556121051311,
+            "max": 0.3461574912071228,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.00013907440006734328,
+            "source_bootstrap_95ci": [
+              -0.0005092136561870991,
+              0.0005744956433772902
+            ],
+            "min": -0.0023701116442680914,
+            "max": 0.001079469919204712,
+            "n_sources": 12
+          }
+        },
+        "condition_outside_delta": {
+          "absolute": {
+            "median": 0.00713750231079755,
+            "source_bootstrap_95ci": [
+              0.0034045901265926503,
+              0.02168078720569605
+            ],
+            "min": 0.0018517576972953,
+            "max": 0.1124026328325271,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -1.1839438229850445e-05,
+            "source_bootstrap_95ci": [
+              -2.3589702323050486e-05,
+              -3.757944796249982e-06
+            ],
+            "min": -0.00030097924172879653,
+            "max": 1.9653700292100035e-05,
+            "n_sources": 12
+          }
+        }
+      },
+      "B2_background": {
+        "boundary_excess": {
+          "absolute": {
+            "median": 0.03471952977682905,
+            "source_bootstrap_95ci": [
+              0.0300463907356298,
+              0.0524898817294385
+            ],
+            "min": 0.0253940210945078,
+            "max": 0.0562705503111024,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.00418581251469115,
+            "source_bootstrap_95ci": [
+              0.0028683685382813497,
+              0.00545434347332765
+            ],
+            "min": 0.0027963153744611016,
+            "max": 0.006404401320268198,
+            "n_sources": 12
+          }
+        },
+        "support_delta": {
+          "absolute": {
+            "median": 0.02643346786499015,
+            "source_bootstrap_95ci": [
+              0.01691567897796625,
+              0.030618071556091253
+            ],
+            "min": 0.0095725059509277,
+            "max": 0.0374603271484375,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0022751092910766983,
+            "source_bootstrap_95ci": [
+              -0.0048097372055053485,
+              -0.0011667013168335499
+            ],
+            "min": -0.006536960601806599,
+            "max": 0.0018661022186280008,
+            "n_sources": 12
+          }
+        },
+        "lesion_contrast": {
+          "absolute": {
+            "median": -0.1606950834393501,
+            "source_bootstrap_95ci": [
+              -0.22010794281959528,
+              -0.1279143616557121
+            ],
+            "min": -0.3388021439313888,
+            "max": -0.0720204710960388,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0015346072614193448,
+            "source_bootstrap_95ci": [
+              -0.003277562558650998,
+              -0.00024118274450300042
+            ],
+            "min": -0.007220014929771423,
+            "max": 0.0048387423157691956,
+            "n_sources": 12
+          }
+        },
+        "interior_diversity": {
+          "absolute": {
+            "median": 0.17698357254266733,
+            "source_bootstrap_95ci": [
+              0.1662130132317543,
+              0.1866500303149223
+            ],
+            "min": 0.1459190994501114,
+            "max": 0.2239454537630081,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0015558823943138123,
+            "source_bootstrap_95ci": [
+              0.0014685019850731035,
+              0.0017091855406760892
+            ],
+            "min": 0.0008074343204499124,
+            "max": 0.003920450806617792,
+            "n_sources": 12
+          }
+        },
+        "condition_lesion_delta": {
+          "absolute": {
+            "median": 0.17758318036794657,
+            "source_bootstrap_95ci": [
+              0.1547596082091331,
+              0.2249731346964836
+            ],
+            "min": 0.135079950094223,
+            "max": 0.3489107489585876,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.002698399126529638,
+            "source_bootstrap_95ci": [
+              0.001616196706891046,
+              0.003133293241262408
+            ],
+            "min": 0.0009410679340361994,
+            "max": 0.004182122647762299,
+            "n_sources": 12
+          }
+        },
+        "condition_outside_delta": {
+          "absolute": {
+            "median": 0.007260946673341,
+            "source_bootstrap_95ci": [
+              0.00346234079916025,
+              0.022013584617525297
+            ],
+            "min": 0.0018827348249033,
+            "max": 0.1138497702777385,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 9.985466022039953e-05,
+            "source_bootstrap_95ci": [
+              5.2675371989600005e-05,
+              0.0003373227082193002
+            ],
+            "min": 2.7456611860600085e-05,
+            "max": 0.001352950930595398,
+            "n_sources": 12
+          }
+        }
+      },
+      "B3_boundary": {
+        "boundary_excess": {
+          "absolute": {
+            "median": 0.0309995720213033,
+            "source_bootstrap_95ci": [
+              0.027037932847505303,
+              0.0482222816010285
+            ],
+            "min": 0.0222781652991741,
+            "max": 0.052175068791207,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0005834465524928514,
+            "source_bootstrap_95ci": [
+              -0.0013109781013532981,
+              0.002258931371165101
+            ],
+            "min": -0.0014795988211991976,
+            "max": 0.0035099118517888,
+            "n_sources": 12
+          }
+        },
+        "support_delta": {
+          "absolute": {
+            "median": 0.0257917642593383,
+            "source_bootstrap_95ci": [
+              0.0143775939941406,
+              0.027961254119873
+            ],
+            "min": 0.002169132232666,
+            "max": 0.0354368686676025,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.005629420280456499,
+            "source_bootstrap_95ci": [
+              -0.007685661315917951,
+              -0.00226211547851565
+            ],
+            "min": -0.011041879653930699,
+            "max": -0.001100063323974599,
+            "n_sources": 12
+          }
+        },
+        "lesion_contrast": {
+          "absolute": {
+            "median": -0.1606442667543888,
+            "source_bootstrap_95ci": [
+              -0.21945740282535545,
+              -0.12769648805260655
+            ],
+            "min": -0.3357504904270172,
+            "max": -0.0717641711235046,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": -0.0009320229291915963,
+            "source_bootstrap_95ci": [
+              -0.001888822764158235,
+              -0.00011704862117765252
+            ],
+            "min": -0.004982918500900324,
+            "max": 0.0034720078110694885,
+            "n_sources": 12
+          }
+        },
+        "interior_diversity": {
+          "absolute": {
+            "median": 0.1767518371343612,
+            "source_bootstrap_95ci": [
+              0.1660564169287681,
+              0.1867004111409187
+            ],
+            "min": 0.1454409658908844,
+            "max": 0.2252059280872345,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0015155822038650651,
+            "source_bootstrap_95ci": [
+              0.0012716874480247498,
+              0.0016193985939026018
+            ],
+            "min": 0.0009347945451737005,
+            "max": 0.0051809251308441995,
+            "n_sources": 12
+          }
+        },
+        "condition_lesion_delta": {
+          "absolute": {
+            "median": 0.1771223358809948,
+            "source_bootstrap_95ci": [
+              0.15432357415556905,
+              0.22385795414447782
+            ],
+            "min": 0.1346811316907405,
+            "max": 0.3505914807319641,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 0.0023178290575742444,
+            "source_bootstrap_95ci": [
+              0.0015692245215177536,
+              0.0025355890393257002
+            ],
+            "min": 0.0007561072707176208,
+            "max": 0.0055134594440460205,
+            "n_sources": 12
+          }
+        },
+        "condition_outside_delta": {
+          "absolute": {
+            "median": 0.0072400633944198,
+            "source_bootstrap_95ci": [
+              0.0034576440230011498,
+              0.0219565657898783
+            ],
+            "min": 0.001884959754534,
+            "max": 0.1134941577911377,
+            "n_sources": 12
+          },
+          "paired_change_vs_B0": {
+            "median": 8.162076119329906e-05,
+            "source_bootstrap_95ci": [
+              4.7478883061600075e-05,
+              0.00027326587587589955
+            ],
+            "min": 2.9681541491300084e-05,
+            "max": 0.0009973384439945915,
+            "n_sources": 12
+          }
+        }
+      }
+    }
+  },
+  "gates": {
+    "B2_background": {
+      "values": {
+        "boundary_vs_B0": 0.9793241563953919,
+        "boundary_vs_B1": 1.0011041323175536,
+        "global_vs_B0": 0.9320014476533582,
+        "lesion_vs_B0": 1.0055144056959733,
+        "interior_vs_B0": 1.0119104826870093,
+        "boundary_p90_vs_B0": 0.9788263212669552,
+        "generated_boundary_vs_B0": 1.144446484986768,
+        "generated_support_vs_B0": 0.8914816950545648,
+        "generated_contrast_absolute_change": 0.00172501057386399,
+        "diversity_ratio": 1.0095676504614284,
+        "condition_lesion_ratio": 1.0148740593154495,
+        "condition_outside_ratio": 1.0145755910061873
+      },
+      "checks": {
+        "paired_boundary_improved": false,
+        "beats_equal_budget_control": false,
+        "global_preserved": true,
+        "lesion_preserved": true,
+        "interior_preserved": true,
+        "tail_preserved": true,
+        "generated_boundary_improved": false,
+        "generated_support_preserved": true,
+        "generated_lesion_contrast_preserved": true,
+        "diversity_preserved": true,
+        "condition_response_preserved": true,
+        "condition_outside_preserved": true
+      },
+      "pass": false
+    },
+    "B3_boundary": {
+      "values": {
+        "boundary_vs_B0": 0.9709588036954651,
+        "boundary_vs_B1": 0.9905652638812836,
+        "global_vs_B0": 0.9253984010721064,
+        "lesion_vs_B0": 1.0202080812884975,
+        "interior_vs_B0": 1.0102325417785265,
+        "boundary_p90_vs_B0": 0.9629449390830076,
+        "generated_boundary_vs_B0": 1.02534848153785,
+        "generated_support_vs_B0": 0.7795720230426911,
+        "generated_contrast_absolute_change": 0.0013964883983135015,
+        "diversity_ratio": 1.0085063448081053,
+        "condition_lesion_ratio": 1.013928352005161,
+        "condition_outside_ratio": 1.012130037638006
+      },
+      "checks": {
+        "paired_boundary_improved": false,
+        "beats_equal_budget_control": false,
+        "global_preserved": true,
+        "lesion_preserved": false,
+        "interior_preserved": true,
+        "tail_preserved": true,
+        "generated_boundary_improved": false,
+        "generated_support_preserved": true,
+        "generated_lesion_contrast_preserved": true,
+        "diversity_preserved": true,
+        "condition_response_preserved": true,
+        "condition_outside_preserved": true
+      },
+      "pass": false
+    }
+  },
+  "engineering_screen_not_clinical_margin": {
+    "paired_boundary_relative_improvement_vs_B0_min": 0.1,
+    "paired_boundary_relative_improvement_vs_B1_min": 0.05,
+    "paired_global_l1_relative_increase_max": 0.02,
+    "paired_lesion_l1_relative_increase_max": 0.02,
+    "paired_interior_l1_relative_increase_max": 0.02,
+    "paired_boundary_p90_relative_increase_max": 0.02,
+    "generated_boundary_excess_absolute_median_relative_improvement_min": 0.1,
+    "generated_support_absdelta_median_relative_increase_max": 0.02,
+    "generated_lesion_contrast_median_absolute_change_max": 0.01,
+    "generated_two_variant_interior_diversity_ratio_bounds": [
+      0.95,
+      1.05
+    ],
+    "generated_condition_lesion_delta_ratio_bounds": [
+      0.95,
+      1.05
+    ],
+    "generated_condition_outside_delta_ratio_upper": 1.05
+  },
+  "bootstrap_note": "Pointwise descriptive intervals from adaptation holdout sources, not external inference or simultaneous testing.",
+  "training": {
+    "B1_original": {
+      "status": "TRAIN_COMPLETE_NOT_QUALITY_PASS",
+      "updates": 192,
+      "head_parameters": 649,
+      "max_weight_change": 0.002330539748072624,
+      "runtime_seconds": 47.300230741500854,
+      "peak_gpu_gb": 0.4218926429748535,
+      "head_sha256": "1BB3CB848F26D8E0C3FBF9D312C3AA235233888A12924A1BA2F850B04C6F3484"
+    },
+    "B2_background": {
+      "status": "TRAIN_COMPLETE_NOT_QUALITY_PASS",
+      "updates": 192,
+      "head_parameters": 649,
+      "max_weight_change": 0.0022196322679519653,
+      "runtime_seconds": 35.81248140335083,
+      "peak_gpu_gb": 0.4218926429748535,
+      "head_sha256": "97AF35EFA237CB23A4570EDE9FB2CBB11F022311409D07CD0CF1DFD1BDDF61B8"
+    },
+    "B3_boundary": {
+      "status": "TRAIN_COMPLETE_NOT_QUALITY_PASS",
+      "updates": 192,
+      "head_parameters": 649,
+      "max_weight_change": 0.0024320781230926514,
+      "runtime_seconds": 35.767969608306885,
+      "peak_gpu_gb": 0.4218926429748535,
+      "head_sha256": "1A5D0F33C834B62F306147E7A59A80B4D1D2861DD201A3F2EDAE4B9C0551C74B"
+    }
+  },
+  "same_budget_and_order_verified": true,
+  "all_candidate_gates_passed": {
+    "B2_background": false,
+    "B3_boundary": false
+  }
+}

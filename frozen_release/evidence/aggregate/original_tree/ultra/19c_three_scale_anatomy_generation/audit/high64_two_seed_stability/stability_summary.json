@@ -1,0 +1,70 @@
+{
+  "status": "HIGH64_TWO_SEED_STABILITY_PASS_READY_FOR_FULL_DECODE_VALIDATION",
+  "flags": [],
+  "checks": {
+    "both_independent_audits_pass": true,
+    "seed_identities_exact": true,
+    "run_names_exact": true,
+    "contracts_identical_except_seed_and_run": true,
+    "both_test_unused": true,
+    "histories_same_nonzero_length": true,
+    "all_losses_finite": true,
+    "all_epochs_exact_28_28": true,
+    "best_relative_gap_within_5_percent": true,
+    "tail20_relative_gap_within_5_percent": true,
+    "best_epoch_gap_within_20": true,
+    "validation_curve_correlation_at_least_0p95": true,
+    "training_curve_correlation_at_least_0p90": true
+  },
+  "registered_engineering_thresholds": {
+    "best_relative_gap_max": 0.05,
+    "tail20_validation_mean_relative_gap_max": 0.05,
+    "best_epoch_absolute_gap_max": 20,
+    "validation_curve_correlation_min": 0.95,
+    "training_curve_correlation_min": 0.9
+  },
+  "seed_metrics": [
+    {
+      "seed": 20260736,
+      "run_name": "step19c_high64_q2_bc24_seed20260736",
+      "epochs_completed": 214,
+      "best_epoch": 194,
+      "best_val_weighted_projected_v_mse": 0.28159729689359664,
+      "tail20_validation_mean": 0.3516216433793306,
+      "tail20_validation_median": 0.35264026895165446,
+      "tail20_training_mean": 0.32210979616003377,
+      "run_contract_sha256": "529FFD11E981BB647BC0E8E67AB2836E3C74EC42E2A6C5310E9D2D72CE9D7FAB",
+      "training_summary_sha256": "AC3790CA1D360A8140D034CD31EBA2A2D318F1502385ADCD8C10D0501CBA5E37",
+      "training_history_sha256": "C876C98010D316E588CAF1FDDD6DED1B74814FA6768DA6CC896FAF3B91CF3EEA",
+      "independent_audit_sha256": "582ECACA1807F6DC7C5E6AE5B05DC052E95E5CAF9334238BD8DE280F5E493E1A"
+    },
+    {
+      "seed": 20260737,
+      "run_name": "step19c_high64_q2_bc24_seed20260737",
+      "epochs_completed": 214,
+      "best_epoch": 194,
+      "best_val_weighted_projected_v_mse": 0.2845464989542961,
+      "tail20_validation_mean": 0.3539653933048249,
+      "tail20_validation_median": 0.3554695598781109,
+      "tail20_training_mean": 0.3239410769194365,
+      "run_contract_sha256": "0AB5609DE7CB1FE16B68162EB6832E6BF866EFA55B316CD2C6F1F736FE72787A",
+      "training_summary_sha256": "7BCBF1F9C25CB08F14495A4584F079D936196ABBD505D5660740921ECC9082E3",
+      "training_history_sha256": "324712FCE22EC4152312C5878674CB6BB5EF97A1A13BA617F9B41FC6B5774AC5",
+      "independent_audit_sha256": "B5BE5A8E01C5DB713D1A009F956D9C8196C720C9AC03892C0506344BDA95B6CC"
+    }
+  ],
+  "comparison": {
+    "best_validation_relative_gap": 0.010418561794120073,
+    "tail20_validation_mean_relative_gap": 0.006643404154669695,
+    "best_epoch_absolute_gap": 0,
+    "validation_curve_correlation": 0.9999269575220078,
+    "training_curve_correlation": 0.9873554128237695,
+    "validation_curve_rmse": 0.004457115091880426
+  },
+  "test_access_authorized": false,
+  "test_used": false,
+  "decoded_mri_quality_claim_authorized": false,
+  "full_decode_validation_authorized": true,
+  "next_step": "Generate validation low32 and high64 residuals, compose z64, decode with the frozen transfer autoencoder, then run numeric and visual gates.",
+  "implementation_sha256": "05CE36A226CD5D04CBE2138A3980D0455577F5FE656DD11E95B6B107F98ECC82"
+}

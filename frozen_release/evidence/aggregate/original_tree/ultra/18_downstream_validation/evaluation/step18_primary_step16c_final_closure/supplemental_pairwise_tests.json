@@ -1,0 +1,224 @@
+{
+  "traditional": {
+    "dice": {
+      "target": "step16c",
+      "comparator": "traditional",
+      "metric": "dice",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": -0.0017086772561232734,
+      "ci95_low": -0.049764603002889325,
+      "ci95_high": 0.04279528123817132,
+      "sign_flip_p_two_sided": 0.945648193359375,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 1.0
+    },
+    "recall": {
+      "target": "step16c",
+      "comparator": "traditional",
+      "metric": "recall",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": -0.11083825767104984,
+      "ci95_low": -0.18251728612813703,
+      "ci95_high": -0.037782329891251173,
+      "sign_flip_p_two_sided": 0.013702392578125,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.150726318359375
+    },
+    "precision": {
+      "target": "step16c",
+      "comparator": "traditional",
+      "metric": "precision",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": 0.047821637475748975,
+      "ci95_low": 0.0008901037156538946,
+      "ci95_high": 0.08996376042933238,
+      "sign_flip_p_two_sided": 0.058074951171875,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.522674560546875
+    },
+    "hd95": {
+      "target": "step16c",
+      "comparator": "traditional",
+      "metric": "hd95",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": -0.8771050416282073,
+      "ci95_low": -3.0535935192773334,
+      "ci95_high": 1.2602812411509763,
+      "sign_flip_p_two_sided": 0.462738037109375,
+      "direction": "lower_is_better",
+      "holm_adjusted_p_supplemental_family": 1.0
+    },
+    "small_lesion_recall": {
+      "target": "step16c",
+      "comparator": "traditional",
+      "metric": "small_lesion_recall",
+      "paired_subjects": 15,
+      "mean_difference_step16c_minus_comparator": -0.12091428229917599,
+      "ci95_low": -0.24740826509437464,
+      "ci95_high": 0.001115810684461735,
+      "sign_flip_p_two_sided": 0.0869140625,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.6083984375
+    },
+    "large_lesion_dice": {
+      "target": "step16c",
+      "comparator": "traditional",
+      "metric": "large_lesion_dice",
+      "paired_subjects": 7,
+      "mean_difference_step16c_minus_comparator": -0.06653817200948962,
+      "ci95_low": -0.13668672309355345,
+      "ci95_high": 0.005716136435355258,
+      "sign_flip_p_two_sided": 0.140625,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.709716796875
+    }
+  },
+  "copy_paste": {
+    "dice": {
+      "target": "step16c",
+      "comparator": "copy_paste",
+      "metric": "dice",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": 0.02125814938984383,
+      "ci95_low": -0.0352377409405443,
+      "ci95_high": 0.07747627239233851,
+      "sign_flip_p_two_sided": 0.48388671875,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 1.0
+    },
+    "recall": {
+      "target": "step16c",
+      "comparator": "copy_paste",
+      "metric": "recall",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": -0.23856939376660544,
+      "ci95_low": -0.3312361178037596,
+      "ci95_high": -0.1476983780864566,
+      "sign_flip_p_two_sided": 0.00030517578125,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.0054931640625
+    },
+    "precision": {
+      "target": "step16c",
+      "comparator": "copy_paste",
+      "metric": "precision",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": 0.11050272817907669,
+      "ci95_low": 0.06110726732592254,
+      "ci95_high": 0.16102997831956406,
+      "sign_flip_p_two_sided": 0.000518798828125,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.0078125
+    },
+    "hd95": {
+      "target": "step16c",
+      "comparator": "copy_paste",
+      "metric": "hd95",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": -7.016847298058093,
+      "ci95_low": -14.283073239404212,
+      "ci95_high": -1.2446728375942837,
+      "sign_flip_p_two_sided": 0.0345458984375,
+      "direction": "lower_is_better",
+      "holm_adjusted_p_supplemental_family": 0.345458984375
+    },
+    "small_lesion_recall": {
+      "target": "step16c",
+      "comparator": "copy_paste",
+      "metric": "small_lesion_recall",
+      "paired_subjects": 15,
+      "mean_difference_step16c_minus_comparator": -0.24804346076350284,
+      "ci95_low": -0.3500042450772283,
+      "ci95_high": -0.14715572828961904,
+      "sign_flip_p_two_sided": 0.0009765625,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.0126953125
+    },
+    "large_lesion_dice": {
+      "target": "step16c",
+      "comparator": "copy_paste",
+      "metric": "large_lesion_dice",
+      "paired_subjects": 7,
+      "mean_difference_step16c_minus_comparator": -0.0766862709118907,
+      "ci95_low": -0.13798820846952206,
+      "ci95_high": -0.021928015505144918,
+      "sign_flip_p_two_sided": 0.0625,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.522674560546875
+    }
+  },
+  "step13": {
+    "dice": {
+      "target": "step16c",
+      "comparator": "step13",
+      "metric": "dice",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": 0.04285616809938894,
+      "ci95_low": -0.007049231146486846,
+      "ci95_high": 0.09190086759576985,
+      "sign_flip_p_two_sided": 0.1182861328125,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.709716796875
+    },
+    "recall": {
+      "target": "step16c",
+      "comparator": "step13",
+      "metric": "recall",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": -0.17339192217623045,
+      "ci95_low": -0.24296954261768727,
+      "ci95_high": -0.10225061056059981,
+      "sign_flip_p_two_sided": 0.0008544921875,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.011962890625
+    },
+    "precision": {
+      "target": "step16c",
+      "comparator": "step13",
+      "metric": "precision",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": 0.10708380436407686,
+      "ci95_low": 0.05892927668740761,
+      "ci95_high": 0.1607041977972486,
+      "sign_flip_p_two_sided": 0.00042724609375,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.00726318359375
+    },
+    "hd95": {
+      "target": "step16c",
+      "comparator": "step13",
+      "metric": "hd95",
+      "paired_subjects": 16,
+      "mean_difference_step16c_minus_comparator": -4.034760510108907,
+      "ci95_low": -7.176167485154441,
+      "ci95_high": -1.2705343960786009,
+      "sign_flip_p_two_sided": 0.012054443359375,
+      "direction": "lower_is_better",
+      "holm_adjusted_p_supplemental_family": 0.1446533203125
+    },
+    "small_lesion_recall": {
+      "target": "step16c",
+      "comparator": "step13",
+      "metric": "small_lesion_recall",
+      "paired_subjects": 15,
+      "mean_difference_step16c_minus_comparator": -0.196083316452159,
+      "ci95_low": -0.2931394173993871,
+      "ci95_high": -0.108565683971339,
+      "sign_flip_p_two_sided": 0.00048828125,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 0.0078125
+    },
+    "large_lesion_dice": {
+      "target": "step16c",
+      "comparator": "step13",
+      "metric": "large_lesion_dice",
+      "paired_subjects": 7,
+      "mean_difference_step16c_minus_comparator": -0.0196853584653755,
+      "ci95_low": -0.08943187836218768,
+      "ci95_high": 0.040899725310999675,
+      "sign_flip_p_two_sided": 0.609375,
+      "direction": "higher_is_better",
+      "holm_adjusted_p_supplemental_family": 1.0
+    }
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "status": "DESCRIPTIVE_MATCHED_TRIAL_COMPARISON_NOT_PROMOTION",
+  "n_sources": 12,
+  "seed": 20260920,
+  "split": "tune",
+  "implementation_sha256": "E1C021DDC4101C45D6652BEC889FF3E230E79A1DA635D6920F2D86BCA68EB1A0",
+  "identities": {
+    "previous": {
+      "PROTOCOL.json": "970957B2D1B390FC1381FB4AB46F7456B359637F7E4B28678C64C0C1EF85BC92",
+      "SELECTION.json": "A4CE80CAAB984125FA5CCA1878A3EDDDF10229EC163CB37FE38D245F76F0C637",
+      "VERIFICATION.json": "A0832CA163BB76903B6FA3CAEDCE33210459FE09245E95E860DE48AA15348864",
+      "SUPPLEMENTAL_SAFETY.json": "A32744581F01E2878652A2863083079CCF8B8F89AE63F53D7394FC307E97EC39"
+    },
+    "current": {
+      "PROTOCOL.json": "5F0E6036E1AA24D7A6913FD2634BCCA946AF532842D3D1980F63C40B23757ACB",
+      "SELECTION.json": "2879E058CA989BA585DE260A51EDBEAE1CABBC74A259178E173EA8630CB7F938",
+      "VERIFICATION.json": "766F1DFECCC00122FB1C6996F49F6114341C2AB7FA5BA9318FA3342274ED4AE6",
+      "SUPPLEMENTAL_SAFETY.json": "2BB1D35A084F9B228515B46B1740A63A31C9B21EC7AC87752D6D2C663882A9CF"
+    }
+  },
+  "unchanged_metric_reproduction": {
+    "paired_B0_metric_maxabs": 0.0,
+    "paired_B1_original_metric_maxabs": 0.0,
+    "generated_B0_metric_maxabs": 0.0,
+    "generated_B1_original_metric_maxabs": 0.0
+  },
+  "screens": {
+    "previous": {
+      "selection_status": "NO_CANDIDATE_PASSED",
+      "original_checks": {
+        "paired_boundary_improved": true,
+        "beats_equal_budget_control": true,
+        "global_preserved": true,
+        "lesion_preserved": true,
+        "interior_preserved": true,
+        "tail_preserved": true,
+        "generated_boundary_improved": true,
+        "generated_support_preserved": false,
+        "generated_lesion_contrast_preserved": true,
+        "diversity_preserved": true,
+        "condition_response_preserved": true,
+        "condition_outside_preserved": true
+      },
+      "expanded_checks": {
+        "independent_asd_vox_improved": false,
+        "independent_hd95_vox_improved": true,
+        "outer_absolute_error_improved": true,
+        "paired_global_l1_worst_preserved": true,
+        "paired_global_l1_failure_count_preserved": true,
+        "paired_lesion_l1_worst_preserved": true,
+        "paired_lesion_l1_failure_count_preserved": true,
+        "paired_boundary_l1_worst_preserved": true,
+        "paired_boundary_l1_failure_count_preserved": true,
+        "paired_interior_l1_worst_preserved": true,
+        "paired_interior_l1_failure_count_preserved": true,
+        "generated_independent_asd_vox_worst_preserved": true,
+        "generated_independent_asd_vox_failure_count_preserved": true,
+        "generated_independent_hd95_vox_worst_preserved": true,
+        "generated_independent_hd95_vox_failure_count_preserved": true,
+        "generated_outer_absolute_error_worst_preserved": true,
+        "generated_outer_absolute_error_failure_count_preserved": true
+      },
+      "supplemental_checks": {
+        "every_source_whole_volume_diversity_preserved": true,
+        "across_source_spread_preserved": true,
+        "every_source_lesion_response_preserved": true,
+        "every_source_outside_response_preserved": true
+      },
+      "whole_diversity_vs_B0_median": 0.9920481443405151,
+      "editable_band_diversity_vs_B0_median": 0.9698483645915985,
+      "across_source_spread_vs_B0": 1.0073919664724682
+    },
+    "current": {
+      "selection_status": "CANDIDATE_FOR_SECOND_SEED_AND_AUDIT",
+      "original_checks": {
+        "paired_boundary_improved": true,
+        "beats_equal_budget_control": true,
+        "global_preserved": true,
+        "lesion_preserved": true,
+        "interior_preserved": true,
+        "tail_preserved": true,
+        "generated_boundary_improved": true,
+        "generated_support_preserved": true,
+        "generated_lesion_contrast_preserved": true,
+        "diversity_preserved": true,
+        "condition_response_preserved": true,
+        "condition_outside_preserved": true
+      },
+      "expanded_checks": {
+        "independent_asd_vox_improved": true,
+        "independent_hd95_vox_improved": true,
+        "outer_absolute_error_improved": true,
+        "paired_global_l1_worst_preserved": true,
+        "paired_global_l1_failure_count_preserved": true,
+        "paired_lesion_l1_worst_preserved": true,
+        "paired_lesion_l1_failure_count_preserved": true,
+        "paired_boundary_l1_worst_preserved": true,
+        "paired_boundary_l1_failure_count_preserved": true,
+        "paired_interior_l1_worst_preserved": true,
+        "paired_interior_l1_failure_count_preserved": true,
+        "generated_independent_asd_vox_worst_preserved": true,
+        "generated_independent_asd_vox_failure_count_preserved": true,
+        "generated_independent_hd95_vox_worst_preserved": true,
+        "generated_independent_hd95_vox_failure_count_preserved": true,
+        "generated_outer_absolute_error_worst_preserved": true,
+        "generated_outer_absolute_error_failure_count_preserved": true
+      },
+      "supplemental_checks": {
+        "every_source_whole_volume_diversity_preserved": true,
+        "across_source_spread_preserved": true,
+        "every_source_lesion_response_preserved": true,
+        "every_source_outside_response_preserved": true
+      },
+      "whole_diversity_vs_B0_median": 0.9601903557777405,
+      "editable_band_diversity_vs_B0_median": 0.8535378575325012,
+      "across_source_spread_vs_B0": 1.002699912161875
+    }
+  },
+  "candidate_comparison": {
+    "paired": {
+      "global_l1": {
+        "previous_median": 0.02355403354493245,
+        "current_median": 0.02348857754888825,
+        "previous_vs_B0_median_ratio": 0.924999868467915,
+        "current_vs_B0_median_ratio": 0.9225546769122649,
+        "current_vs_previous_median_ratio": 0.9985651973963894,
+        "median_paired_difference": -2.8440136920998213e-05,
+        "previous_worst": 0.0300277456758923,
+        "current_worst": 0.0299514085975196,
+        "sources_better": 8,
+        "sources_worse": 4,
+        "sources_equal_tolerance1e8": 0
+      },
+      "lesion_l1": {
+        "previous_median": 0.02795197724069155,
+        "current_median": 0.02795197724069155,
+        "previous_vs_B0_median_ratio": 1.0,
+        "current_vs_B0_median_ratio": 1.0,
+        "current_vs_previous_median_ratio": 1.0,
+        "median_paired_difference": 0.0,
+        "previous_worst": 0.0746169390658419,
+        "current_worst": 0.0746169390658419,
+        "sources_better": 0,
+        "sources_worse": 0,
+        "sources_equal_tolerance1e8": 12
+      },
+      "boundary_l1": {
+        "previous_median": 0.0495881855901983,
+        "current_median": 0.0494842459307143,
+        "previous_vs_B0_median_ratio": 0.7741076641138391,
+        "current_vs_B0_median_ratio": 0.7728129353559675,
+        "current_vs_previous_median_ratio": 0.9946186001647455,
+        "median_paired_difference": -0.00027214761035834756,
+        "previous_worst": 0.0568138894483037,
+        "current_worst": 0.0572748607573176,
+        "sources_better": 7,
+        "sources_worse": 5,
+        "sources_equal_tolerance1e8": 0
+      },
+      "interior_l1": {
+        "previous_median": 0.039138090414813045,
+        "current_median": 0.039138090414813045,
+        "previous_vs_B0_median_ratio": 1.0,
+        "current_vs_B0_median_ratio": 1.0,
+        "current_vs_previous_median_ratio": 1.0,
+        "median_paired_difference": 0.0,
+        "previous_worst": 0.0673783158854672,
+        "current_worst": 0.0673783158854672,
+        "sources_better": 0,
+        "sources_worse": 0,
+        "sources_equal_tolerance1e8": 12
+      },
+      "independent_asd_vox": {
+        "previous_median": 0.14203069367293764,
+        "current_median": 0.14194912036250806,
+        "previous_vs_B0_median_ratio": 0.8554998350897132,
+        "current_vs_B0_median_ratio": 0.8514532905542417,
+        "current_vs_previous_median_ratio": 0.9959287716134351,
+        "median_paired_difference": -0.0005116087453827106,
+        "previous_worst": 0.2002671882858613,
+        "current_worst": 0.198954425595854,
+        "sources_better": 9,
+        "sources_worse": 3,
+        "sources_equal_tolerance1e8": 0
+      },
+      "independent_hd95_vox": {
+        "previous_median": 1.0,
+        "current_median": 1.0,
+        "previous_vs_B0_median_ratio": 1.0,
+        "current_vs_B0_median_ratio": 1.0,
+        "current_vs_previous_median_ratio": 1.0,
+        "median_paired_difference": 0.0,
+        "previous_worst": 1.0,
+        "current_worst": 1.0,
+        "sources_better": 0,
+        "sources_worse": 0,
+        "sources_equal_tolerance1e8": 12
+      }
+    },
+    "generated": {
+      "outer_absolute_error": {
+        "previous_median": 0.037851731213700654,
+        "current_median": 0.033369563931410454,
+        "previous_vs_B0_median_ratio": 0.7631641983577208,
+        "current_vs_B0_median_ratio": 0.6725446985071811,
+        "current_vs_previous_median_ratio": 0.879568261429786,
+        "median_paired_difference": -0.004828092038179396,
+        "previous_worst": 0.0540572538506728,
+        "current_worst": 0.0473354347849846,
+        "sources_better": 12,
+        "sources_worse": 0,
+        "sources_equal_tolerance1e8": 0
+      },
+      "independent_asd_vox": {
+        "previous_median": 0.4590255547841443,
+        "current_median": 0.44149339353484085,
+        "previous_vs_B0_median_ratio": 0.9799659140839292,
+        "current_vs_B0_median_ratio": 0.9442049922662316,
+        "current_vs_previous_median_ratio": 0.9629521107863674,
+        "median_paired_difference": -0.01693956503082894,
+        "previous_worst": 0.545249435171915,
+        "current_worst": 0.5336887878453431,
+        "sources_better": 12,
+        "sources_worse": 0,
+        "sources_equal_tolerance1e8": 0
+      },
+      "independent_hd95_vox": {
+        "previous_median": 1.0,
+        "current_median": 1.0,
+        "previous_vs_B0_median_ratio": 1.0,
+        "current_vs_B0_median_ratio": 1.0,
+        "current_vs_previous_median_ratio": 1.0,
+        "median_paired_difference": 0.0,
+        "previous_worst": 1.4142135623730951,
+        "current_worst": 1.4142135623730951,
+        "sources_better": 1,
+        "sources_worse": 0,
+        "sources_equal_tolerance1e8": 11
+      },
+      "boundary_excess": {
+        "previous_median": 0.0077186050416331,
+        "current_median": 0.00714002251676335,
+        "previous_vs_B0_median_ratio": 0.27493476340612083,
+        "current_vs_B0_median_ratio": 0.1854936310903674,
+        "current_vs_previous_median_ratio": 1.1078449587522348,
+        "median_paired_difference": 0.00019020050864604972,
+        "previous_worst": 0.0270249207156633,
+        "current_worst": 0.0215171319260733,
+        "sources_better": 6,
+        "sources_worse": 6,
+        "sources_equal_tolerance1e8": 0
+      },
+      "support_delta": {
+        "previous_median": 0.026575565338134752,
+        "current_median": 0.0239965915679931,
+        "previous_vs_B0_median_ratio": 1.025700067144905,
+        "current_vs_B0_median_ratio": 0.8928479235746218,
+        "current_vs_previous_median_ratio": 0.897351293644131,
+        "median_paired_difference": -0.0028957128524780477,
+        "previous_worst": 0.0468504428863525,
+        "current_worst": 0.0439651012420654,
+        "sources_better": 12,
+        "sources_worse": 0,
+        "sources_equal_tolerance1e8": 0
+      }
+    }
+  },
+  "limits": "Repeatedly reused adaptive tune sources. No independent generalization claim, no causal isolation of capacity from specialization. Signed bias/support use absolute values here; original gates remain authoritative. No selection or audit access."
+}

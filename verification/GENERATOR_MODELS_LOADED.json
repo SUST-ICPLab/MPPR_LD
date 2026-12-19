@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "models": {
+    "stage1_seed20260724": {
+      "loaded": true,
+      "parameters": 9644066,
+      "sha256": "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89"
+    },
+    "stage1_seed20260725": {
+      "loaded": true,
+      "parameters": 9644066,
+      "sha256": "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06"
+    },
+    "stage2_seed20260727": {
+      "loaded": true,
+      "parameters": 12003834,
+      "sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD"
+    }
+  },
+  "normalization_valid": true,
+  "sampling_performed": false
+}

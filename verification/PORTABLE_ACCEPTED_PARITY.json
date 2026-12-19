@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "case": "C001",
+  "inputs": [
+    {
+      "input": "paired",
+      "output_maxabs": 0.0,
+      "checks_exact": true
+    },
+    {
+      "input": "lesion0",
+      "output_maxabs": 0.0,
+      "checks_exact": true
+    },
+    {
+      "input": "lesion1",
+      "output_maxabs": 0.0,
+      "checks_exact": true
+    },
+    {
+      "input": "null0",
+      "output_maxabs": 0.0,
+      "checks_exact": true
+    },
+    {
+      "input": "null1",
+      "output_maxabs": 0.0,
+      "checks_exact": true
+    }
+  ],
+  "normalization_exact": true,
+  "accepted_head_sha256": "10C882B64CE78A1E717B62374075285B796D918CADE4EFCC96C77287B7F74F96",
+  "scope": "Loader integration only; not new quality evaluation"
+}

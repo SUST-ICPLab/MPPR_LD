@@ -1,0 +1,133 @@
+{
+  "status": "STEP19G_HELDOUT_SMOKE_AUDIT_COMPLETE_REQUIRES_VISUAL_REVIEW",
+  "split": "train_only_fold_heldout_smoke",
+  "subjects": [
+    "015",
+    "064"
+  ],
+  "checkpoint": "code/ultra/19g_deterministic_mid32_refiner/outputs/step19g_mid32_deterministic_fold0_smoke/checkpoints/best.pt",
+  "checkpoint_sha256": "1CD7FB580045286037C8D12B282865097AD34D531DF038E01C1690D2D59664EF",
+  "warm_start_checkpoint_sha256": "18401BDF3BF3619E45FE35F0623E9C5638D21CD596FAB8DA049DEAB82B22A1B0",
+  "rows": [
+    {
+      "subject_id": "015",
+      "group": "real",
+      "paired_mri_error_valid": false,
+      "gradient_energy": 0.03097592107951641,
+      "gradient_energy_distance_to_real_ae": 0.0,
+      "decoded_mri_mae": ""
+    },
+    {
+      "subject_id": "015",
+      "group": "true_low_only",
+      "paired_mri_error_valid": true,
+      "gradient_energy": 0.016704002395272255,
+      "gradient_energy_distance_to_real_ae": 0.014271918684244156,
+      "decoded_mri_mae": 0.08778715133666992
+    },
+    {
+      "subject_id": "015",
+      "group": "warm_true",
+      "paired_mri_error_valid": true,
+      "gradient_energy": 0.031836625188589096,
+      "gradient_energy_distance_to_real_ae": 0.0008607041090726852,
+      "decoded_mri_mae": 0.0342206209897995
+    },
+    {
+      "subject_id": "015",
+      "group": "step19g_true",
+      "paired_mri_error_valid": true,
+      "gradient_energy": 0.03181449696421623,
+      "gradient_energy_distance_to_real_ae": 0.0008385758846998215,
+      "decoded_mri_mae": 0.03410760685801506
+    },
+    {
+      "subject_id": "015",
+      "group": "oof_low_only",
+      "paired_mri_error_valid": false,
+      "gradient_energy": 0.018578676506876945,
+      "gradient_energy_distance_to_real_ae": 0.012397244572639465,
+      "decoded_mri_mae": ""
+    },
+    {
+      "subject_id": "015",
+      "group": "step19g_oof",
+      "paired_mri_error_valid": false,
+      "gradient_energy": 0.0325998030602932,
+      "gradient_energy_distance_to_real_ae": 0.0016238819807767868,
+      "decoded_mri_mae": ""
+    },
+    {
+      "subject_id": "064",
+      "group": "real",
+      "paired_mri_error_valid": false,
+      "gradient_energy": 0.027779797092080116,
+      "gradient_energy_distance_to_real_ae": 0.0,
+      "decoded_mri_mae": ""
+    },
+    {
+      "subject_id": "064",
+      "group": "true_low_only",
+      "paired_mri_error_valid": true,
+      "gradient_energy": 0.014101493172347546,
+      "gradient_energy_distance_to_real_ae": 0.01367830391973257,
+      "decoded_mri_mae": 0.0724361315369606
+    },
+    {
+      "subject_id": "064",
+      "group": "warm_true",
+      "paired_mri_error_valid": true,
+      "gradient_energy": 0.0299302339553833,
+      "gradient_energy_distance_to_real_ae": 0.0021504368633031845,
+      "decoded_mri_mae": 0.03374899923801422
+    },
+    {
+      "subject_id": "064",
+      "group": "step19g_true",
+      "paired_mri_error_valid": true,
+      "gradient_energy": 0.029902467504143715,
+      "gradient_energy_distance_to_real_ae": 0.0021226704120635986,
+      "decoded_mri_mae": 0.033632129430770874
+    },
+    {
+      "subject_id": "064",
+      "group": "oof_low_only",
+      "paired_mri_error_valid": false,
+      "gradient_energy": 0.016307560727000237,
+      "gradient_energy_distance_to_real_ae": 0.01147223636507988,
+      "decoded_mri_mae": ""
+    },
+    {
+      "subject_id": "064",
+      "group": "step19g_oof",
+      "paired_mri_error_valid": false,
+      "gradient_energy": 0.029201501980423927,
+      "gradient_energy_distance_to_real_ae": 0.001421704888343811,
+      "decoded_mri_mae": ""
+    }
+  ],
+  "paired_mri_error_valid_only_for": [
+    "true_low_only",
+    "warm_true",
+    "step19g_true"
+  ],
+  "paired_mri_error_not_computed_for": [
+    "oof_low_only",
+    "step19g_oof"
+  ],
+  "official_validation_samples_loaded": false,
+  "official_validation_used_for_selection": false,
+  "test_used": false,
+  "quality_claim_authorized": false,
+  "panel_count": 6,
+  "panel_sha256": {
+    "code/ultra/19g_deterministic_mid32_refiner/evaluation/step19g_fold0_heldout_smoke_audit_v4/per_subject/subject_015_axial.png": "27118FB2DCFC847D790412E1728ABD113697F09EC8D02E276B3B7B39A7D71FFE",
+    "code/ultra/19g_deterministic_mid32_refiner/evaluation/step19g_fold0_heldout_smoke_audit_v4/per_subject/subject_015_coronal.png": "BCE1792A4A1591B53EE73E9CA8036DA9B849B216FD94B06CDEFD976B54960D31",
+    "code/ultra/19g_deterministic_mid32_refiner/evaluation/step19g_fold0_heldout_smoke_audit_v4/per_subject/subject_015_sagittal.png": "497B58F6C60B50B9318E1DA7D3F91B6D7CC27D7BE09FB82CE269798CC2AF02AD",
+    "code/ultra/19g_deterministic_mid32_refiner/evaluation/step19g_fold0_heldout_smoke_audit_v4/per_subject/subject_064_axial.png": "4DAB8E0C964F299179814F83FDBECCC4247E5145F1EEF4639D19939293A27D2A",
+    "code/ultra/19g_deterministic_mid32_refiner/evaluation/step19g_fold0_heldout_smoke_audit_v4/per_subject/subject_064_coronal.png": "7D517836C31560C9C9CD09E3D5D66F023A2225A9BE0F4FDC991C01158981FABF",
+    "code/ultra/19g_deterministic_mid32_refiner/evaluation/step19g_fold0_heldout_smoke_audit_v4/per_subject/subject_064_sagittal.png": "61D188AE85260E2764197E26C02216B78D1EA4DFD4A586CC15A6D85EEE854A92"
+  },
+  "next_step": "manual_visual_review_then_authorize_formal_train_only_crossfit_or_close",
+  "implementation_sha256": "84989F8E9C3E3743D1C15259C935FBEF1163E97F9614BCA055FFE2791C0F69E4"
+}

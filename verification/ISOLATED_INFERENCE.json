@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "original_roots_access_denied_count": 3,
+  "original_roots_access_denied": "redacted private project roots",
+  "independent_output_directory": true,
+  "nifti_voxels_and_affines_exact": 13,
+  "inputs_checked": 5,
+  "scope": "Portable workflow validation on one fixed source, not quality generalization"
+}

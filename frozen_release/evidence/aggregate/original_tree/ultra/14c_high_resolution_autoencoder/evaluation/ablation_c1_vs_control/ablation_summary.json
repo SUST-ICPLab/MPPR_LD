@@ -1,0 +1,153 @@
+{
+  "control_csv": "code/ultra/14c_high_resolution_autoencoder/evaluation/step14c_lowres_control_test/reconstruction_metrics.csv",
+  "candidate_csv": "code/ultra/14c_high_resolution_autoencoder/evaluation/step14c_highres_c1_capacity_matched_test/reconstruction_metrics.csv",
+  "control_label": "lowres_control",
+  "candidate_label": "highres_c1_capacity_matched",
+  "case_count": 16,
+  "metrics": {
+    "gradient_energy_ratio_error": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.44893292850298816,
+      "candidate_mean": 0.26655594138091265,
+      "delta_candidate_minus_control": -0.18237698712207556,
+      "delta_95ci": [
+        -0.18970540519031873,
+        -0.17262791072542966
+      ],
+      "improvement_percent": 40.6245511395722,
+      "candidate_better_mean": true
+    },
+    "gradient_mae": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.029037040774710476,
+      "candidate_mean": 0.025740350130945444,
+      "delta_candidate_minus_control": -0.0032966906437650323,
+      "delta_95ci": [
+        -0.0036847059993306173,
+        -0.0029323115246370434
+      ],
+      "improvement_percent": 11.353397439301915,
+      "candidate_better_mean": true
+    },
+    "high_frequency_mae": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.022061681258492172,
+      "candidate_mean": 0.02047221385873854,
+      "delta_candidate_minus_control": -0.0015894673997536302,
+      "delta_95ci": [
+        -0.0018305185018107294,
+        -0.001360970363020897
+      ],
+      "improvement_percent": 7.204652180086224,
+      "candidate_better_mean": true
+    },
+    "lesion_boundary_mae": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.18955522263422608,
+      "candidate_mean": 0.11683860956691206,
+      "delta_candidate_minus_control": -0.07271661306731403,
+      "delta_95ci": [
+        -0.08949978788150474,
+        -0.0578844451752957
+      ],
+      "improvement_percent": 38.361703812102895,
+      "candidate_better_mean": true
+    },
+    "lesion_contrast_ratio_error": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.4507067926795497,
+      "candidate_mean": 0.19598012683115257,
+      "delta_candidate_minus_control": -0.2547266658483972,
+      "delta_95ci": [
+        -0.5217211781301325,
+        -0.06320107633700597
+      ],
+      "improvement_percent": 56.51715704881922,
+      "candidate_better_mean": true
+    },
+    "lesion_mae": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.16511025093495846,
+      "candidate_mean": 0.10287323780357838,
+      "delta_candidate_minus_control": -0.06223701313138008,
+      "delta_95ci": [
+        -0.08231431394815444,
+        -0.04485175053123385
+      ],
+      "improvement_percent": 37.69421509503791,
+      "candidate_better_mean": true
+    },
+    "mae": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.0637880980502814,
+      "candidate_mean": 0.0437420760281384,
+      "delta_candidate_minus_control": -0.020046022022143006,
+      "delta_95ci": [
+        -0.0250570178788621,
+        -0.01536845276132226
+      ],
+      "improvement_percent": 31.42595975559828,
+      "candidate_better_mean": true
+    },
+    "nonlesion_foreground_mae": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.058397859800606966,
+      "candidate_mean": 0.0391448843292892,
+      "delta_candidate_minus_control": -0.019252975471317768,
+      "delta_95ci": [
+        -0.024398929870221762,
+        -0.014432368491543456
+      ],
+      "improvement_percent": 32.96863196195019,
+      "candidate_better_mean": true
+    },
+    "rmse": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.14176058821294818,
+      "candidate_mean": 0.10463851509750538,
+      "delta_candidate_minus_control": -0.037122073115442786,
+      "delta_95ci": [
+        -0.041080680694686775,
+        -0.03381520152065776
+      ],
+      "improvement_percent": 26.1864553353004,
+      "candidate_better_mean": true
+    },
+    "ssim3d_local": {
+      "available": true,
+      "n": 16,
+      "control_mean": 0.8047437258064747,
+      "candidate_mean": 0.8867230378091335,
+      "delta_candidate_minus_control": 0.08197931200265884,
+      "delta_95ci": [
+        0.07104608379304408,
+        0.09555319538339972
+      ],
+      "improvement_percent": 10.18700853125673,
+      "candidate_better_mean": true
+    }
+  },
+  "gate": {
+    "global_mae_noninferior_5_percent": true,
+    "gradient_energy_closer_to_one": true,
+    "lesion_boundary_error_not_worse": true,
+    "lesion_contrast_closer_to_one": true,
+    "at_least_one_edge_metric_strictly_better": true,
+    "all_required_metrics_available": true,
+    "overall_pass": true
+  },
+  "gate_definition": {
+    "global_mae_tolerance": 0.05,
+    "metric_tolerance": 1e-08,
+    "note": "Ratios are judged by distance to 1.0; no test metric is used for training or checkpoint selection."
+  }
+}

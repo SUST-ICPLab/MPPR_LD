@@ -1,0 +1,211 @@
+{
+  "schema_version": "step16d_formal_synthetic_export_v1",
+  "status": "REGISTERED_BEFORE_FORMAL_SYNTHESIS",
+  "registered_utc": "2026-07-25T12:57:08.388655+00:00",
+  "scientific_role": "frozen train-only synthetic export after locked Step16C final-test PASS",
+  "step16c_final_gate": {
+    "path": "code/ultra/16c_multiscale_latent_diffusion/final_test/evaluation/step16c_stage2_final_test_gate/STAGE2_FINAL_TEST_GATE.json",
+    "sha256": "76B09FE2809EFA22696AB89C232A6DA293AABD941944A43BA2DAC1BAE6547B51"
+  },
+  "step16c_final_protocol": {
+    "path": "code/ultra/16c_multiscale_latent_diffusion/final_test/STAGE2_FINAL_TEST_PROTOCOL.json",
+    "sha256": "C822A1463A70202059BDADB0147122325BE211DE5D5CE75BA973AF7F9ECD9C06"
+  },
+  "locked_final_test_conclusion": {
+    "status": "PASS",
+    "test_subject_count": 16,
+    "rerun_authorized": false,
+    "test_driven_retuning_authorized": false
+  },
+  "train_validation_payload": {
+    "path": "code/ultra/16c_multiscale_latent_diffusion/dataset/step16c_multiscale_latents.pt",
+    "sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A"
+  },
+  "canonical_split": {
+    "path": "code/ultra/18_downstream_validation/datasets/step18_final/holdout/subject_split.csv",
+    "sha256": "1DA3AA2E19692307C6CAE930BEF43C16DD63FA09C5889119454B56A5E4933582"
+  },
+  "autoencoder": {
+    "path": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64/best.pt",
+    "sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361"
+  },
+  "autoencoder_implementation": {
+    "path": "code/ultra/14c_high_resolution_autoencoder/scripts/train_highres_autoencoder.py",
+    "sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434"
+  },
+  "stage1_models": [
+    {
+      "training_seed": 20260724,
+      "path": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage1_low16_seed20260724/checkpoints/best.pt",
+      "sha256": "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89"
+    },
+    {
+      "training_seed": 20260725,
+      "path": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage1_low16_seed20260725/checkpoints/best.pt",
+      "sha256": "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06"
+    }
+  ],
+  "stage2_model": {
+    "training_seed": 20260727,
+    "path": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_bc40_seed20260727/checkpoints/best.pt",
+    "sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD"
+  },
+  "train_subject_ids": [
+    "010",
+    "015",
+    "028",
+    "062",
+    "064",
+    "070",
+    "071",
+    "072",
+    "074",
+    "105",
+    "144",
+    "153",
+    "173",
+    "174",
+    "197",
+    "214",
+    "262",
+    "263",
+    "264",
+    "286",
+    "299",
+    "303",
+    "305",
+    "309",
+    "312",
+    "323",
+    "331",
+    "338",
+    "346",
+    "348",
+    "350",
+    "355",
+    "358",
+    "359",
+    "362",
+    "370",
+    "376",
+    "377",
+    "378",
+    "379",
+    "403",
+    "405",
+    "433",
+    "435",
+    "437",
+    "438",
+    "439",
+    "441",
+    "444",
+    "445",
+    "446",
+    "448",
+    "452",
+    "453",
+    "454",
+    "456"
+  ],
+  "source_boundary": {
+    "allowed": "all 56 canonical training conditions",
+    "validation_as_source_forbidden": true,
+    "test_as_source_forbidden": true,
+    "test_payload_read_forbidden": true
+  },
+  "sampling": {
+    "branches": [
+      "lesion_conditioned",
+      "lesion_null"
+    ],
+    "stage1_variants": 2,
+    "stage1_checkpoint_policy": "one variant from each promoted checkpoint",
+    "stage1_sample_seeds": [
+      20261101,
+      20261102
+    ],
+    "stage2_sample_seeds": [
+      20261201,
+      20261202
+    ],
+    "paired_noise_between_lesion_and_null": true,
+    "stage1_ddim_steps": 100,
+    "stage1_guidance_scale": 1.5,
+    "stage2_ddim_steps": 100,
+    "stage2_guidance_scale": 1.0,
+    "precision": "fp32",
+    "sample_batch_size": 1,
+    "samples_per_branch": 112,
+    "total_samples": 224
+  },
+  "downstream_policy": {
+    "primary_step18_branch": "lesion_conditioned",
+    "lesion_null_role": "generation capability and prespecified ablation only",
+    "lesion_null_in_primary_segmentation_augmentation": false,
+    "selection": "balanced deterministic cap before Step18 training; never select using Step18 performance",
+    "required_distinct_train_sources": 56
+  },
+  "thresholds": {
+    "q_residual_D_max_abs_exclusive": 1e-05,
+    "parent_low_preservation_max_abs_exclusive": 1e-05,
+    "manifold_rms_nn_train_max": 2.1002501249313354,
+    "manifold_fraction_min": 0.9,
+    "memorization_rms_nn_train_min": 0.02514990568161011,
+    "diversity_rms_interval_inclusive": [
+      0.06726378202438354,
+      2.2402807474136353
+    ],
+    "normalized_channel_abs_mean_max": 1.0,
+    "normalized_channel_std_interval_inclusive": [
+      0.25,
+      2.0
+    ],
+    "condition_response_ratio_median_min": 1.05,
+    "condition_response_fraction_gt_1_min": 0.6,
+    "decoded_gradient_interval_inclusive": [
+      0.015964132081717253,
+      0.044941943138837814
+    ],
+    "decoded_support_mae_max": 0.6081826686859131,
+    "own_support_mae_must_be_lower_than_shifted": true
+  },
+  "formal_qc": {
+    "require_all_finite": true,
+    "require_q_subspace": true,
+    "require_low_preservation": true,
+    "require_no_near_training_copy": true,
+    "require_distributional_manifold": true,
+    "require_condition_response": true,
+    "require_anatomical_support_consistency": true,
+    "require_all_lesion_sources_represented": true,
+    "require_three_plane_human_review": true,
+    "distance_batch_size": 4,
+    "stage1_low_manifold_threshold": "1.5 * maximum validation-to-train NN RMS in train-normalized low space",
+    "stage1_low_memorization_floor": "0.02 * median validation-to-train NN RMS in train-normalized low space",
+    "threshold_derivation_uses": "frozen 56 train + 10 validation payload only; never final-test data"
+  },
+  "registered_outputs": {
+    "output_dir": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1",
+    "latent_payload": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1/formal_synthetic_latents.pt",
+    "sampling_config": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1/sampling_config.json",
+    "generated_qc": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1/generated_qc.csv",
+    "run_receipt": "code/ultra/16d_formal_synthetic_export/outputs/step16d_formal_train56_v1/RUN_RECEIPT.json",
+    "audit_dir": "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate",
+    "audit_summary": "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/formal_synthetic_audit_summary.json",
+    "formal_gate": "code/ultra/16d_formal_synthetic_export/evaluation/step16d_formal_train56_v1_gate/FORMAL_SYNTHETIC_GATE.json"
+  },
+  "implementation_hashes": {
+    "code/ultra/16d_formal_synthetic_export/scripts/formal_synthesis_common.py": "158C7A0C112B3EAC2185C6334620149A07AA5B6CFC7B5B119A142EC84D84ACC5",
+    "code/ultra/16d_formal_synthetic_export/scripts/register_formal_synthesis_protocol.py": "418F2D55481F45424FFBACC5BE9A7F22D75B5D4FEE2DA51105EFDEBBF5FE63F9",
+    "code/ultra/16d_formal_synthetic_export/scripts/generate_formal_synthetic_set.py": "E83551D962634065F259D34CAEDFD325E6D0356B2990AD635B2D180D83BF562C",
+    "code/ultra/16d_formal_synthetic_export/scripts/audit_formal_synthetic_set.py": "61B8302A2C18C7F970258227C523199699B23A6265998BEEC18BD871D4B8091B",
+    "code/ultra/16d_formal_synthetic_export/scripts/record_formal_synthetic_gate.py": "95996577C619D3AD2EE6C4E0D8D82D6840CCC810A1FF50E24D5FA56DF3616CD6",
+    "code/ultra/16c_multiscale_latent_diffusion/scripts/common.py": "497B5040D9ECC61A9C0DAC44178BEEE2F2D5B1D800587A3925DEA13FE8D6FB8F",
+    "code/ultra/16c_multiscale_latent_diffusion/scripts/stage1_common.py": "70F8531ECCF5F5A17840DE13DB6CC00835F5B5D58F3A7A7A775168794C258B71",
+    "code/ultra/16c_multiscale_latent_diffusion/scripts/stage2_common.py": "7CC3B4D29E5C46F7ECFE664DA51F911261729B958D5EA1F6007CA3FA7F7159AF",
+    "code/ultra/16c_multiscale_latent_diffusion/scripts/sample_stage2_final_test.py": "BA1FFEF11EA9EAB1F7A754A405935B3DE3021186D033311A40F2BD1801628A08"
+  },
+  "test_used_for_generation": false,
+  "test_used_for_qc_or_selection": false
+}

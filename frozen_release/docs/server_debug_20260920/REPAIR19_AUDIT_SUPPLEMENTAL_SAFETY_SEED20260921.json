@@ -1,0 +1,55 @@
+{
+  "status": "PASS_SUPPLEMENTAL_SAFETY",
+  "split": "audit",
+  "seed": 20260921,
+  "n_sources": 12,
+  "checks": {
+    "every_source_whole_volume_diversity_preserved": true,
+    "across_source_spread_preserved": true,
+    "every_source_lesion_response_preserved": true,
+    "every_source_outside_response_preserved": true
+  },
+  "whole_volume_diversity_ratio": {
+    "median": 0.9615452289581299,
+    "source_bootstrap_95ci": [
+      0.9599204063415527,
+      0.9644906222820282
+    ],
+    "min": 0.9592310190200806,
+    "max": 0.9697849154472351,
+    "n_sources": 12
+  },
+  "editable_band_diversity_ratio_descriptive": {
+    "median": 0.8572998344898224,
+    "source_bootstrap_95ci": [
+      0.8507876396179199,
+      0.859658807516098
+    ],
+    "min": 0.8325899243354797,
+    "max": 0.8728818297386169,
+    "n_sources": 12
+  },
+  "condition_lesion_ratio": {
+    "median": 1.0,
+    "source_bootstrap_95ci": [
+      1.0,
+      1.0
+    ],
+    "min": 1.0,
+    "max": 1.0,
+    "n_sources": 12
+  },
+  "condition_outside_ratio": {
+    "median": 0.9828679753247552,
+    "source_bootstrap_95ci": [
+      0.9825029709668612,
+      0.9854903750255808
+    ],
+    "min": 0.9790939545264504,
+    "max": 0.9902236160353335,
+    "n_sources": 12
+  },
+  "across_source_mean_voxel_std_ratio": 1.0014843897135761,
+  "limits": "Two existing latent variants, source-assisted conditions, adaptation holdout only. Not a comprehensive multi-seed distribution or clinical assessment.",
+  "supplemental_protocol_sha256": "334F27234C4D3A76B7D714C9F4EE62D68F538C23F8067CFA8DA5CDF21B3D4B6A"
+}

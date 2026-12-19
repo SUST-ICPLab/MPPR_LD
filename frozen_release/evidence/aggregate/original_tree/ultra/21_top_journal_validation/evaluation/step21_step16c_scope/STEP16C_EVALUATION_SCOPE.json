@@ -1,0 +1,35 @@
+{
+  "status": "PASS_STEP16C_GENERATOR_SCOPE_BOUND",
+  "generator_under_evaluation": {
+    "name": "Step16C Stage2",
+    "stage1_training_seeds": [
+      20260724,
+      20260725
+    ],
+    "stage2_selected_training_seed": 20260727,
+    "stage1_checkpoints": [
+      "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89",
+      "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06"
+    ],
+    "stage2_checkpoint_sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD",
+    "stage2_checkpoint": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_bc40_seed20260727/checkpoints/best.pt",
+    "sampling_candidate": null
+  },
+  "decoder_used_for_step20_images": {
+    "path": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64/best.pt",
+    "sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361"
+  },
+  "synthetic_manifest": {
+    "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/FINAL_DATASET_MANIFEST.csv",
+    "sha256": "ADFFBC83007799D2EC15CEDD1D0D259DC4AABD523DB251637DA97FE6AFF1D263",
+    "rows": 224,
+    "source_subjects": 56
+  },
+  "evaluation_encoder": {
+    "role": "frozen learned medical feature sensitivity analysis only",
+    "not_generator": true,
+    "checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt"
+  },
+  "test_accessed": false,
+  "claim_boundary": "All Step21 metrics evaluate Step16C generated images. The Step19B/Step14C encoder is an evaluator representation, not the generator under evaluation."
+}

@@ -1,0 +1,479 @@
+{
+  "status": "FIT_ONLY_FIXED_INNER_JOINT_OBJECTIVE_AUDIT",
+  "n_fit_sources": 16,
+  "optimizer_updates": 0,
+  "new_fits": 0,
+  "endpoint_reproduction_maxabs": 2.08080429275892e-08,
+  "joint_gradient_sum_maxabs": 2.384185791015625e-07,
+  "unchanged_outer_side_exact": true,
+  "fixed_parameters_exact": true,
+  "protection_and_cap": "PASS",
+  "metrics": {
+    "paired": {
+      "trial12_original": {
+        "median": 0.06050145626068115,
+        "min": 0.053903572261333466,
+        "max": 0.07688002288341522
+      },
+      "trial12_boundary": {
+        "median": 0.05706231668591499,
+        "min": 0.04838630184531212,
+        "max": 0.08275908976793289
+      },
+      "trial12_displacement": {
+        "median": 0.038036009296774864,
+        "min": 0.03053121268749237,
+        "max": 0.05736889690160751
+      },
+      "trial12_total": {
+        "median": 0.15376895666122437,
+        "min": 0.13842067122459412,
+        "max": 0.21048450469970703
+      },
+      "direction_original_derivative": {
+        "median": -0.0012918820514649008,
+        "min": -0.0018349023948201143,
+        "max": -0.0003862377569857328
+      },
+      "direction_original_gradient_norm": {
+        "median": 0.0542158249997559,
+        "min": 0.017745050567325508,
+        "max": 0.3417457647414445
+      },
+      "direction_original_direction_norm": {
+        "median": 4.050253769800447,
+        "min": 4.050253769800447,
+        "max": 4.050253769800447
+      },
+      "direction_original_cosine": {
+        "median": -0.004974450562077292,
+        "min": -0.020171747731094657,
+        "max": -0.0012712531374102633
+      },
+      "direction_original_cosine_defined": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "direction_boundary_derivative": {
+        "median": -0.003634792969356848,
+        "min": -0.006229794805294818,
+        "max": -0.0018762045095952254
+      },
+      "direction_boundary_gradient_norm": {
+        "median": 0.08845785351751981,
+        "min": 0.03094538208126987,
+        "max": 0.22952075740465264
+      },
+      "direction_boundary_direction_norm": {
+        "median": 4.050253769800447,
+        "min": 4.050253769800447,
+        "max": 4.050253769800447
+      },
+      "direction_boundary_cosine": {
+        "median": -0.011391819611105025,
+        "min": -0.0281644000372121,
+        "max": -0.0027045665368326806
+      },
+      "direction_boundary_cosine_defined": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "direction_displacement_derivative": {
+        "median": -0.005502262791086903,
+        "min": -0.007633709950614778,
+        "max": -0.0031836468939288346
+      },
+      "direction_displacement_gradient_norm": {
+        "median": 0.15062323253547322,
+        "min": 0.03753573088560886,
+        "max": 0.39227570648821336
+      },
+      "direction_displacement_direction_norm": {
+        "median": 4.050253769800447,
+        "min": 4.050253769800447,
+        "max": 4.050253769800447
+      },
+      "direction_displacement_cosine": {
+        "median": -0.008320813755716205,
+        "min": -0.027832152220673693,
+        "max": -0.0032775425185688585
+      },
+      "direction_displacement_cosine_defined": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "direction_total_derivative": {
+        "median": -0.010418636749259289,
+        "min": -0.015546973124729264,
+        "max": -0.005831981242391795
+      },
+      "direction_total_gradient_norm": {
+        "median": 0.30116201303877765,
+        "min": 0.06895732327845282,
+        "max": 0.7644124711931145
+      },
+      "direction_total_direction_norm": {
+        "median": 4.050253769800447,
+        "min": 4.050253769800447,
+        "max": 4.050253769800447
+      },
+      "direction_total_cosine": {
+        "median": -0.008426281523960844,
+        "min": -0.03058312858217698,
+        "max": -0.0035888221572347103
+      },
+      "direction_total_cosine_defined": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "tanh_inner_original": {
+        "median": 0.06023256853222847,
+        "min": 0.05378757417201996,
+        "max": 0.07602892816066742
+      },
+      "tanh_inner_boundary": {
+        "median": 0.05612385645508766,
+        "min": 0.04699386656284332,
+        "max": 0.08036157488822937
+      },
+      "tanh_inner_displacement": {
+        "median": 0.03610716201364994,
+        "min": 0.029618456959724426,
+        "max": 0.052907925099134445
+      },
+      "tanh_inner_total": {
+        "median": 0.15104231983423233,
+        "min": 0.13695643842220306,
+        "max": 0.20391803979873657
+      },
+      "endpoint_original_difference": {
+        "median": -0.0002916604280471802,
+        "min": -0.0008510947227478027,
+        "max": -5.863606929779053e-06
+      },
+      "endpoint_original_ratio": {
+        "median": 0.9956689909609309,
+        "min": 0.9889295724581346,
+        "max": 0.9999108415436716
+      },
+      "endpoint_boundary_difference": {
+        "median": -0.0013412944972515106,
+        "min": -0.0027699321508407593,
+        "max": -0.0003844350576400757
+      },
+      "endpoint_boundary_ratio": {
+        "median": 0.9798316001543124,
+        "min": 0.9652752766590201,
+        "max": 0.9944920437370028
+      },
+      "endpoint_displacement_difference": {
+        "median": -0.0018863733857870102,
+        "min": -0.004460971802473068,
+        "max": -0.0007770918309688568
+      },
+      "endpoint_displacement_ratio": {
+        "median": 0.9504572315744861,
+        "min": 0.9163062570660161,
+        "max": 0.9775072185353485
+      },
+      "endpoint_total_difference": {
+        "median": -0.0034499093890190125,
+        "min": -0.007759466767311096,
+        "max": -0.0013030469417572021
+      },
+      "endpoint_total_ratio": {
+        "median": 0.9781005289238677,
+        "min": 0.961804233207855,
+        "max": 0.9921547461650475
+      }
+    },
+    "generated": {
+      "trial12_background": {
+        "median": 0.038611410185694695,
+        "min": 0.03200966864824295,
+        "max": 0.04635972902178764
+      },
+      "trial12_structure": {
+        "median": 0.062332434579730034,
+        "min": 0.049282804131507874,
+        "max": 0.08288773894309998
+      },
+      "trial12_displacement": {
+        "median": 0.06120789982378483,
+        "min": 0.046393804252147675,
+        "max": 0.08059479296207428
+      },
+      "trial12_total": {
+        "median": 0.16238629072904587,
+        "min": 0.13387632369995117,
+        "max": 0.20693813264369965
+      },
+      "direction_background_derivative": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "direction_background_gradient_norm": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "direction_background_direction_norm": {
+        "median": 4.880176910918791,
+        "min": 4.880176910918791,
+        "max": 4.880176910918791
+      },
+      "direction_background_cosine": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "direction_background_cosine_defined": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "direction_structure_derivative": {
+        "median": -0.0030639400445921505,
+        "min": -0.005220702033730595,
+        "max": -0.0011755257867907577
+      },
+      "direction_structure_gradient_norm": {
+        "median": 0.09592218631967554,
+        "min": 0.043541147563602604,
+        "max": 0.28755412181309215
+      },
+      "direction_structure_direction_norm": {
+        "median": 4.880176910918791,
+        "min": 4.880176910918791,
+        "max": 4.880176910918791
+      },
+      "direction_structure_cosine": {
+        "median": -0.005612028075982059,
+        "min": -0.011589264424893973,
+        "max": -0.0018652464500439046
+      },
+      "direction_structure_cosine_defined": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "direction_displacement_derivative": {
+        "median": -0.00830002235990655,
+        "min": -0.014941504304573621,
+        "max": -0.005008750837926679
+      },
+      "direction_displacement_gradient_norm": {
+        "median": 0.13320603722214336,
+        "min": 0.044947123108077504,
+        "max": 0.29948672122209297
+      },
+      "direction_displacement_direction_norm": {
+        "median": 4.880176910918791,
+        "min": 4.880176910918791,
+        "max": 4.880176910918791
+      },
+      "direction_displacement_cosine": {
+        "median": -0.01221701331707424,
+        "min": -0.038576099900118135,
+        "max": -0.0048040180596892025
+      },
+      "direction_displacement_cosine_defined": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "direction_total_derivative": {
+        "median": -0.011503261279417849,
+        "min": -0.01953860595851547,
+        "max": -0.006725672786956718
+      },
+      "direction_total_gradient_norm": {
+        "median": 0.2007678045984363,
+        "min": 0.0920277217015164,
+        "max": 0.5592343820081436
+      },
+      "direction_total_direction_norm": {
+        "median": 4.880176910918791,
+        "min": 4.880176910918791,
+        "max": 4.880176910918791
+      },
+      "direction_total_cosine": {
+        "median": -0.010811091318346271,
+        "min": -0.030716556223454726,
+        "max": -0.0038918287173856773
+      },
+      "direction_total_cosine_defined": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "tanh_inner_background": {
+        "median": 0.038611410185694695,
+        "min": 0.03200966864824295,
+        "max": 0.04635972902178764
+      },
+      "tanh_inner_structure": {
+        "median": 0.06053690053522587,
+        "min": 0.048494622111320496,
+        "max": 0.0815376490354538
+      },
+      "tanh_inner_displacement": {
+        "median": 0.055396731942892075,
+        "min": 0.043635450303554535,
+        "max": 0.07344156503677368
+      },
+      "tanh_inner_total": {
+        "median": 0.15596189349889755,
+        "min": 0.13003921508789062,
+        "max": 0.19843481481075287
+      },
+      "endpoint_background_difference": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "endpoint_background_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "endpoint_structure_difference": {
+        "median": -0.001006660982966423,
+        "min": -0.002651616930961609,
+        "max": 0.00029565393924713135
+      },
+      "endpoint_structure_ratio": {
+        "median": 0.9845246939632595,
+        "min": 0.9600077985545705,
+        "max": 1.0042117780768045
+      },
+      "endpoint_displacement_difference": {
+        "median": -0.0044271983206272125,
+        "min": -0.007337659597396851,
+        "max": -0.002512935549020767
+      },
+      "endpoint_displacement_ratio": {
+        "median": 0.9196596470246503,
+        "min": 0.8910768844799895,
+        "max": 0.9555752293283134
+      },
+      "endpoint_total_difference": {
+        "median": -0.005995623767375946,
+        "min": -0.009154245257377625,
+        "max": -0.0027766525745391846
+      },
+      "endpoint_total_ratio": {
+        "median": 0.9611105075763341,
+        "min": 0.9465223338728708,
+        "max": 0.9795235532214212
+      }
+    }
+  },
+  "negative_counts": {
+    "paired": {
+      "direction_original_derivative": 16,
+      "direction_boundary_derivative": 16,
+      "direction_displacement_derivative": 16,
+      "direction_total_derivative": 16,
+      "endpoint_original_difference": 16,
+      "endpoint_boundary_difference": 16,
+      "endpoint_displacement_difference": 16,
+      "endpoint_total_difference": 16
+    },
+    "generated": {
+      "direction_background_derivative": 0,
+      "direction_structure_derivative": 16,
+      "direction_displacement_derivative": 16,
+      "direction_total_derivative": 16,
+      "endpoint_background_difference": 0,
+      "endpoint_structure_difference": 15,
+      "endpoint_displacement_difference": 16,
+      "endpoint_total_difference": 16
+    }
+  },
+  "means": {
+    "paired": {
+      "trial12_original": 0.061931244330480695,
+      "trial12_boundary": 0.061049785232171416,
+      "trial12_displacement": 0.04053166229277849,
+      "trial12_total": 0.16351269092410803,
+      "direction_original_derivative": -0.0012662245477031166,
+      "direction_original_gradient_norm": 0.09055973502728268,
+      "direction_original_direction_norm": 4.050253769800447,
+      "direction_original_cosine": -0.006808510152916475,
+      "direction_original_cosine_defined": 1.0,
+      "direction_boundary_derivative": -0.0037192698701463403,
+      "direction_boundary_gradient_norm": 0.10504395901719414,
+      "direction_boundary_direction_norm": 4.050253769800447,
+      "direction_boundary_cosine": -0.01207519984994605,
+      "direction_boundary_cosine_defined": 1.0,
+      "direction_displacement_derivative": -0.005492462434413379,
+      "direction_displacement_gradient_norm": 0.18113357370100563,
+      "direction_displacement_direction_norm": 4.050253769800447,
+      "direction_displacement_cosine": -0.01135285008704428,
+      "direction_displacement_cosine_defined": 1.0,
+      "direction_total_derivative": -0.01047795058063192,
+      "direction_total_gradient_norm": 0.3258440560642991,
+      "direction_total_direction_norm": 4.050253769800447,
+      "direction_total_cosine": -0.01139457367231153,
+      "direction_total_cosine_defined": 1.0,
+      "tanh_inner_original": 0.06158875417895615,
+      "tanh_inner_boundary": 0.0597717622295022,
+      "tanh_inner_displacement": 0.03836713614873588,
+      "tanh_inner_total": 0.15972765255719423,
+      "endpoint_original_difference": -0.00034249015152454376,
+      "endpoint_original_ratio": 0.9946500706924768,
+      "endpoint_boundary_difference": -0.0012780230026692152,
+      "endpoint_boundary_ratio": 0.9795324109095543,
+      "endpoint_displacement_difference": -0.002164526144042611,
+      "endpoint_displacement_ratio": 0.9494494832890411,
+      "endpoint_total_difference": -0.0037850383669137955,
+      "endpoint_total_ratio": 0.9777476544175524
+    },
+    "generated": {
+      "trial12_background": 0.03854393330402672,
+      "trial12_structure": 0.0632113569881767,
+      "trial12_displacement": 0.06037621316500008,
+      "trial12_total": 0.162131505087018,
+      "direction_background_derivative": 0.0,
+      "direction_background_gradient_norm": 0.0,
+      "direction_background_direction_norm": 4.880176910918791,
+      "direction_background_cosine": 0.0,
+      "direction_background_cosine_defined": 0.0,
+      "direction_structure_derivative": -0.0028739779755805354,
+      "direction_structure_gradient_norm": 0.12578401554994653,
+      "direction_structure_direction_norm": 4.880176910918791,
+      "direction_structure_cosine": -0.005681624132724761,
+      "direction_structure_cosine_defined": 1.0,
+      "direction_displacement_derivative": -0.00923981169870542,
+      "direction_displacement_gradient_norm": 0.15129412874297388,
+      "direction_displacement_direction_norm": 4.880176910918791,
+      "direction_displacement_cosine": -0.016268998863453402,
+      "direction_displacement_cosine_defined": 1.0,
+      "direction_total_derivative": -0.012113789741094609,
+      "direction_total_gradient_norm": 0.26223446879741197,
+      "direction_total_direction_norm": 4.880176910918791,
+      "direction_total_cosine": -0.012305408147096325,
+      "direction_total_cosine_defined": 1.0,
+      "tanh_inner_background": 0.03854393330402672,
+      "tanh_inner_structure": 0.06216121092438698,
+      "tanh_inner_displacement": 0.055565409595146775,
+      "tanh_inner_total": 0.15627055428922176,
+      "endpoint_background_difference": 0.0,
+      "endpoint_background_ratio": 1.0,
+      "endpoint_structure_difference": -0.0010501460637897253,
+      "endpoint_structure_ratio": 0.9833036069187953,
+      "endpoint_displacement_difference": -0.004810803569853306,
+      "endpoint_displacement_ratio": 0.9219270377090774,
+      "endpoint_total_difference": -0.005860950797796249,
+      "endpoint_total_ratio": 0.9644703669186865
+    }
+  },
+  "protocol_sha256": "6B9344B75A446DB8A9424A7FAAB78E35CF04E20835901E22FD52610A621996FA",
+  "limits": "Adaptive16fit-check, one generated variant. Analytic trained16 other fit sources while trial12 sawall32. Fixed endpoints differ in fit objectives/data/regularization. Raw local derivatives are not historical Adam updates; finite endpoint gains do not guarantee a gradient path or full quality/safety. No tune/audit or promotion."
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "step16c_stage2_one_time_final_test_v1",
+  "status": "REGISTERED_BEFORE_TEST_ACCESS",
+  "registered_utc": "2026-07-25T08:41:57.915701+00:00",
+  "scientific_role": "single immutable final evaluation after all model selection",
+  "stage1_promotion": {
+    "path": "code/ultra/16c_multiscale_latent_diffusion/evaluation/STAGE1_TWO_SEED_PROMOTION.json",
+    "sha256": "CB12D3A7F6180CF981BE09C5BA1FE81D448EEB413FF1E6947BC22669223A009E"
+  },
+  "stage2_promotion": {
+    "path": "code/ultra/16c_multiscale_latent_diffusion/evaluation/STAGE2_TWO_SEED_PROMOTION.json",
+    "sha256": "813D9D6BB2C9D36797EFB24D558A0C38D4005F03E4CC0E2B5B4640A515B9670F"
+  },
+  "stage1_models": [
+    {
+      "training_seed": 20260724,
+      "path": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage1_low16_seed20260724/checkpoints/best.pt",
+      "sha256": "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89"
+    },
+    {
+      "training_seed": 20260725,
+      "path": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage1_low16_seed20260725/checkpoints/best.pt",
+      "sha256": "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06"
+    }
+  ],
+  "stage2_model": {
+    "training_seed": 20260727,
+    "path": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_bc40_seed20260727/checkpoints/best.pt",
+    "sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD"
+  },
+  "autoencoder": {
+    "path": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64/best.pt",
+    "sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361"
+  },
+  "source_latents": {
+    "path": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64_reencoded_latents/reencoded_latents.pt",
+    "sha256": "16F07AA7F0543BA5EFC03194CA94AC7FFA21A4E776423F5FA7032BFDD2FAFEA1",
+    "content_opened_at_registration": false
+  },
+  "train_validation_payload": {
+    "path": "code/ultra/16c_multiscale_latent_diffusion/dataset/step16c_multiscale_latents.pt",
+    "sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A"
+  },
+  "latent_metadata": {
+    "path": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64_reencoded_latents/reencoded_latent_metadata.csv",
+    "sha256": "D913B1AFBF0A739BBCE133345A1A16A1F479027EBE6C3325602CE4AD474574E4",
+    "metadata_only": true
+  },
+  "canonical_split": {
+    "path": "code/ultra/18_downstream_validation/datasets/step18_final/holdout/subject_split.csv",
+    "sha256": "1DA3AA2E19692307C6CAE930BEF43C16DD63FA09C5889119454B56A5E4933582"
+  },
+  "test_manifest": {
+    "path": "code/ultra/16c_multiscale_latent_diffusion/final_test/TEST_SUBJECT_MANIFEST.csv",
+    "sha256": "12907BDFF4C3A56526A9C9F78EB1EC8E14B737935B54059DDCF54F9CE6D00C09",
+    "subject_count": 16
+  },
+  "sampling": {
+    "stage1_ddim_steps": 100,
+    "stage1_guidance_scale": 1.5,
+    "stage2_ddim_steps": 100,
+    "stage2_guidance_scale": 1.0,
+    "precision": "fp32",
+    "stage1_sample_seeds": [
+      20261001,
+      20261002,
+      20261003,
+      20261004
+    ],
+    "stage2_oracle_sample_seeds": [
+      20261001,
+      20261002
+    ],
+    "stage2_end_to_end_sample_seeds": [
+      20261001,
+      20261002,
+      20261003,
+      20261004
+    ],
+    "stage1_generated_low_variants_per_subject": 4,
+    "stage2_oracle_samples_per_subject": 2,
+    "stage2_end_to_end_samples_per_subject": 4,
+    "stage2_lesion_null_samples_per_subject": 1
+  },
+  "thresholds": {
+    "q_residual_D_max_abs_exclusive": 1e-05,
+    "parent_low_preservation_max_abs_exclusive": 1e-05,
+    "manifold_rms_nn_train_max": 2.1002501249313354,
+    "manifold_fraction_min": 0.9,
+    "memorization_rms_nn_train_min": 0.02514990568161011,
+    "diversity_rms_interval_inclusive": [
+      0.06726378202438354,
+      2.2402807474136353
+    ],
+    "normalized_channel_abs_mean_max": 1.0,
+    "normalized_channel_std_interval_inclusive": [
+      0.25,
+      2.0
+    ],
+    "condition_response_ratio_median_min": 1.05,
+    "condition_response_fraction_gt_1_min": 0.6,
+    "decoded_gradient_interval_inclusive": [
+      0.015964132081717253,
+      0.044941943138837814
+    ],
+    "decoded_support_mae_max": 0.6081826686859131,
+    "own_support_mae_must_be_lower_than_shifted": true
+  },
+  "registered_outputs": {
+    "sample_output_dir": "code/ultra/16c_multiscale_latent_diffusion/final_test/samples/step16c_stage2_final_test",
+    "sample_payload": "code/ultra/16c_multiscale_latent_diffusion/final_test/samples/step16c_stage2_final_test/stage2_final_test_samples.pt",
+    "run_receipt": "code/ultra/16c_multiscale_latent_diffusion/final_test/samples/step16c_stage2_final_test/RUN_RECEIPT.json",
+    "audit_output_dir": "code/ultra/16c_multiscale_latent_diffusion/final_test/evaluation/step16c_stage2_final_test_gate",
+    "audit_summary": "code/ultra/16c_multiscale_latent_diffusion/final_test/evaluation/step16c_stage2_final_test_gate/stage2_final_test_audit_summary.json",
+    "final_gate": "code/ultra/16c_multiscale_latent_diffusion/final_test/evaluation/step16c_stage2_final_test_gate/STAGE2_FINAL_TEST_GATE.json"
+  },
+  "implementation_hashes": {
+    "common_sha256": "497B5040D9ECC61A9C0DAC44178BEEE2F2D5B1D800587A3925DEA13FE8D6FB8F",
+    "stage1_common_sha256": "70F8531ECCF5F5A17840DE13DB6CC00835F5B5D58F3A7A7A775168794C258B71",
+    "stage2_common_sha256": "7CC3B4D29E5C46F7ECFE664DA51F911261729B958D5EA1F6007CA3FA7F7159AF",
+    "train_stage1_low16_sha256": "373B749FF5C766D7CF39298930EF6B9112AAF1C3D0CB13143C0CC63D2175562F",
+    "train_stage2_residual_sha256": "B0BB0AFE37FFF82495889C11F342A1D2EEB1D9B6218B56ADFE0D75DE536C7362",
+    "audit_stage1_low16_sha256": "8759C1188AB8DC4C98B6F7207FC64C2CE0BD27CC5C5188583555E7A90DF24151",
+    "audit_stage2_validation_sha256": "37C56DECF977924FA48FB33400F7D44F0124D02E1009EAD280A8CB3A954951CE",
+    "final_test_common_sha256": "BC8FDB2EDE6D6531EE25327A1C1C165A4A859025AB046665675A6B458DA9D17D",
+    "register_stage2_final_test_protocol_sha256": "6111F14028B69355CC2DF693DE33304196F9EFE430ACA84797ADCC3AF6E293A9",
+    "sample_stage2_final_test_sha256": "BA1FFEF11EA9EAB1F7A754A405935B3DE3021186D033311A40F2BD1801628A08",
+    "audit_stage2_final_test_sha256": "962CDFCF2CEED9F0A21111761CAE2B52F0C5BA6189CB4C3A3742D1C6BAF0F851",
+    "record_stage2_final_test_gate_sha256": "91FD0499DE3A93C4DF5F6046C28DB3D7FBBC7A18F1754EDA9056090D2D75880F"
+  },
+  "test_access_authorized": true,
+  "test_used_at_registration": false,
+  "one_time_execution": true,
+  "rerun_after_fail_forbidden": true,
+  "test_driven_retuning_forbidden": true,
+  "random_generated_to_real_paired_metrics_forbidden": true,
+  "allowed_test_metrics": "distributional, structural, conditional-response and human visual assessment only"
+}

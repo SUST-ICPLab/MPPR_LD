@@ -1,0 +1,107 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_HIGH64_FULL_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_full_validation_tensors_finite": true,
+    "all_high_residuals_in_Q2": true,
+    "generated_low32_preserved": true,
+    "generated_high_manifold_fraction_at_least_0p90": true,
+    "no_near_training_copy": true,
+    "within_condition_diversity_not_collapsed": true,
+    "within_condition_diversity_not_explosive": true,
+    "two_models_not_identical": true,
+    "two_model_difference_not_explosive": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "lesion_condition_response_localized": true,
+    "lesion_condition_response_majority": true,
+    "both_seeds_recover_registered_high_gradient": true,
+    "decoded_support_error_calibrated": true,
+    "decoded_support_matches_own_better_than_shifted": true,
+    "mid32_visual_failure_disclosed": true,
+    "official_validation_only": true,
+    "test_unused": true,
+    "random_paired_target_error_forbidden": true
+  },
+  "stage": "step19c_high64_q2_residual_v1",
+  "split": "validation_only",
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "sample_payload": "code/ultra/19c_three_scale_anatomy_generation/samples/step19c_high64_two_seed_full_val_ddim100_g1p0/high64_full_validation_samples.pt",
+  "sample_payload_sha256": "6C65A4CFAEB2BB98C367784EF00B2A81E9361D5BE4B7829D11B10B3C55446C86",
+  "autoencoder_checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+  "autoencoder_checkpoint_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+  "q2_contract": {
+    "high_residual_D2_max_abs": 2.5331974029541016e-07,
+    "generated_low32_preservation_max_abs": 4.76837158203125e-07
+  },
+  "manifold": {
+    "registered_limit": 1.9867175817489624,
+    "memorization_floor": 0.024026968479156495,
+    "generated_nn_train_median": 1.1419788599014282,
+    "generated_fraction": 1.0,
+    "minimum_generated_nn_train": 1.0780664682388306
+  },
+  "diversity": {
+    "registered_lower": 0.06601137518882752,
+    "registered_upper": 2.1984461545944214,
+    "within_condition_median": 0.8606862425804138,
+    "between_model_median": 0.26856181025505066,
+    "channel_mean": [
+      -2.1682353135155097e-10,
+      1.7607817981435403e-10
+    ],
+    "channel_std": [
+      0.9541828036308289,
+      0.9356184005737305
+    ]
+  },
+  "condition_response": {
+    "ratio_median": 8.673413276672363,
+    "fraction_gt_1": 0.8500000238418579,
+    "valid_rows": 20
+  },
+  "gradient_recovery": {
+    "real_ae_median": 0.03027330059558153,
+    "generated_mid32_median": 0.022221393883228302,
+    "registered_lower": 0.02423437056131661,
+    "registered_upper": 0.0454099508933723,
+    "by_high64_seed": {
+      "20260736": 0.033073144033551216,
+      "20260737": 0.033849555999040604
+    }
+  },
+  "decoded_support": {
+    "registered_limit": 0.8248765468597412,
+    "final_mae_median": 0.20810794830322266,
+    "final_soft_dice_median": 0.6641740029976495,
+    "own_mae_mean": 0.22048041820526124,
+    "shifted_mae_mean": 0.29127609729766846
+  },
+  "montage_sha256": {
+    "sagittal": "EB0BE095C7A50C8F18885028C740503C3792A7E8365E0C633805F1BD6766FCFB",
+    "coronal": "19A30E6921DFF6FA176A0C9771387BBB940817C78E6EEC6BDC0511A6EE7C7481",
+    "axial": "5D7585A5AA475E56E9FD03FB4403AA0FC7C95EB1DE8B93D61A0B7A941F8F0B08"
+  },
+  "mid32_intermediate_visual_gate_status": "FAIL",
+  "official_validation_used": true,
+  "test_access_authorized": false,
+  "test_used": false,
+  "random_generated_to_real_paired_error_computed": false,
+  "quality_claim_authorized": false,
+  "next_gate": "Human review of all ten subjects in all three views is required.",
+  "implementation_hashes": {
+    "sampler_sha256": "E5AC80209C472686F91681C6F8C82A2D70092518C7D56AFC1BF0190A93E8EBC0",
+    "auditor_sha256": "942764E232005A089B0DDE9BA73BEE4ADBAECC8AF1219ED445337DC1FAF3F3CC"
+  }
+}

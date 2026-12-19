@@ -1,0 +1,60 @@
+{
+  "schema_version": "step19_external_anatomy_v1",
+  "status": "PASS",
+  "run_name": "step19_contract_v1",
+  "seed": 20260728,
+  "hash_mode": "full",
+  "manifest_rows": 540,
+  "dataset_counts": {
+    "BONBID_HIE": 82,
+    "FeTA": 80,
+    "dHCP": 378
+  },
+  "split_counts": {
+    "BONBID_HIE": {
+      "test": 16,
+      "train": 56,
+      "val": 10
+    },
+    "dHCP": {
+      "train": 340,
+      "val": 38
+    },
+    "FeTA": {
+      "train": 72,
+      "val": 8
+    }
+  },
+  "bonbid_frozen_split": {
+    "train": 56,
+    "val": 10,
+    "test": 16
+  },
+  "bonbid_test_rows": 16,
+  "bonbid_test_use_for_pretraining": 0,
+  "bonbid_test_use_for_finetune": 0,
+  "external_val_fraction": 0.1,
+  "canonical_grid_required": {
+    "shape": [
+      128,
+      128,
+      128
+    ],
+    "spacing_mm": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "label_contract": "dataset-specific integer labels -> common binary anatomical support (mask > 0)",
+  "modality_contract": "external T2w anatomy pretraining; BONBID-train-only ADC fine-tuning",
+  "age_condition_available": false,
+  "errors": [],
+  "warnings": [
+    "Age/gestational-age fields are absent; Step19 Phase A does not claim age control.",
+    "dHCP and FeTA label vocabularies are not assumed equivalent; training uses mask>0 binary support only.",
+    "External T2w data are never used as ADC intensity targets."
+  ],
+  "manifest_sha256": "617DD8BEF07D7D62B3A080A4684CEA21F346F98B5E2A23F1BB4B9CC57F3293C1",
+  "test_used": false
+}

@@ -1,0 +1,155 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_MID32_OOF_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_payload_tensors_finite": true,
+    "exact_56_train_coverage_once": true,
+    "fold_counts_frozen": true,
+    "zero_subject_leakage": true,
+    "all_mid_residuals_in_Q2": true,
+    "source_low16_preserved": true,
+    "all_fold_manifold_fraction_at_least_0p90": true,
+    "no_exact_or_near_fit_copy": true,
+    "all_generated_low32_unique": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "lesion_condition_response_localized": true,
+    "lesion_condition_response_majority": true,
+    "generated_low32_recovers_mid_gradient": true,
+    "decoded_support_error_calibrated": true,
+    "decoded_support_matches_own_better_than_shifted": true,
+    "official_validation_unused": true,
+    "test_unused": true,
+    "paired_target_error_forbidden": true
+  },
+  "stage": "step19c_mid32_q2_crossfit_v1",
+  "oof_payload": "code/ultra/19c_three_scale_anatomy_generation/oof/step19c_mid32_crossfit_v1/mid32_train_oof_low32.pt",
+  "oof_payload_sha256": "438E416F02290AFC52BE306AA721938BF14855CEE72CABACB816809CB18B4CD6",
+  "fold_metrics": [
+    {
+      "fold": 0,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 1.0778443813323975,
+      "generated_nn_fit_min": 0.820256233215332,
+      "heldout_real_nn_fit_median": 1.0860754251480103,
+      "manifold_limit": 1.8371472358703613,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.021721508502960205,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 1,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 1.109256386756897,
+      "generated_nn_fit_min": 0.9340516924858093,
+      "heldout_real_nn_fit_median": 1.10486900806427,
+      "manifold_limit": 1.9097351431846619,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.0220973801612854,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 2,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 1.0911939144134521,
+      "generated_nn_fit_min": 0.8116523027420044,
+      "heldout_real_nn_fit_median": 1.0607423782348633,
+      "manifold_limit": 1.8047788739204407,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.021214847564697267,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 3,
+      "fit_count": 45,
+      "heldout_count": 11,
+      "generated_nn_fit_median": 1.0555419921875,
+      "generated_nn_fit_min": 0.8944283723831177,
+      "heldout_real_nn_fit_median": 1.0651347637176514,
+      "manifold_limit": 1.8877705335617065,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.021302695274353026,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    },
+    {
+      "fold": 4,
+      "fit_count": 44,
+      "heldout_count": 12,
+      "generated_nn_fit_median": 0.9582256078720093,
+      "generated_nn_fit_min": 0.8440221548080444,
+      "heldout_real_nn_fit_median": 0.9250006079673767,
+      "manifold_limit": 1.9080036878585815,
+      "manifold_fraction": 1.0,
+      "memorization_floor": 0.018500012159347535,
+      "manifold_pass": true,
+      "no_near_copy_pass": true
+    }
+  ],
+  "q2_contract": {
+    "residual_D2_max_abs": 1.6391277313232422e-07,
+    "low16_preservation_max_abs": 4.76837158203125e-07
+  },
+  "normalized_residual": {
+    "channel_mean": [
+      1.843675628832031e-10,
+      -7.068073210048098e-11
+    ],
+    "channel_std": [
+      0.9993729591369629,
+      0.9811425805091858
+    ]
+  },
+  "condition_response": {
+    "ratio_median": 13.391343116760254,
+    "fraction_gt_1": 0.9642857313156128,
+    "valid_cases": 56
+  },
+  "gradient_recovery": {
+    "true_full_median": 0.029666075482964516,
+    "source_low16_median": 0.016702672466635704,
+    "true_low32_median": 0.02162002120167017,
+    "generated_low32_median": 0.02276898082345724,
+    "registered_lower": 0.01793200965039432,
+    "registered_upper": 0.044499113224446774
+  },
+  "decoded_support": {
+    "registered_limit": 0.6301567554473877,
+    "generated_mae_median": 0.19916462898254395,
+    "generated_soft_dice_median": 0.6949337728832016,
+    "own_mae_mean": 0.19756396327699935,
+    "shifted_mae_mean": 0.2685826931680952
+  },
+  "montage_subjects": [
+    "015",
+    "437",
+    "062",
+    "454",
+    "010",
+    "438",
+    "105",
+    "452",
+    "072",
+    "456"
+  ],
+  "montage_sha256": {
+    "sagittal": "FC39DA4F3024190E11E73E7E048CDB9EB3569CA75C37D72FE35A051AB3CFC6ED",
+    "coronal": "1068F7A3DA72A5C26F130EE256085BB2B3EBA5DF1A0478927AF10E5466319D12",
+    "axial": "FAC451436F101C5CAD6844F9B0D80462286B0935CBE5EE14703DA6536BB05695"
+  },
+  "implementation_hashes": {
+    "export_oof_sha256": "1EEA709B870F67AA05B84416B03A627056F3459FD24B00BAFF8319A1F43233D4",
+    "audit_oof_sha256": "080481CAFDBE420281F4E74BFD893ABFF4A8C28201195E7352C26FCE0750064D"
+  },
+  "official_validation_used": false,
+  "test_access_authorized": false,
+  "test_used": false,
+  "random_generated_to_real_paired_error_computed": false,
+  "next_gate": "Human review of all five folds in all three views is required before High64 formal training."
+}

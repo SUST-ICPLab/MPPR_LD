@@ -1,0 +1,28 @@
+{
+  "schema_version": "step19b_integration_v1",
+  "status": "LATENT_EXPORT_PASS_REQUIRES_MULTISCALE_AUDIT",
+  "selection_rule": "minimum transfer validation lesion_l1 among promoted seeds",
+  "selected_seed": 20260729,
+  "selected_validation_lesion_l1": 0.017817063909024,
+  "source_checkpoint_sha256": "9A61862DB0BD1ACAEDFC3DBC2E7F4CC3C31D64E088A9683DDB1E3E562B8005B7",
+  "autoencoder_checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+  "autoencoder_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+  "autoencoder_implementation": "<PROJECT_ROOT>/code/ultra/14c_high_resolution_autoencoder/scripts/train_highres_autoencoder.py",
+  "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+  "equivalence": {
+    "mu_max_abs": 0.0,
+    "logvar_max_abs": 0.0,
+    "reconstruction_max_abs": 0.0
+  },
+  "equivalence_tolerance": 1e-07,
+  "latent_sha256": "B7CD44E5E781B34DB7E07B2E946CAE2DF8698842491785C80CD5B264B92469F2",
+  "test_used": false,
+  "next_required_step": "build_and_audit_multiscale_payload",
+  "latent_path": "code/ultra/19b_external_anatomy_generation/integration/reencoded_train_val/reencoded_latents.pt",
+  "latent_case_count": 66,
+  "latent_splits": [
+    "train",
+    "val"
+  ],
+  "test_physically_excluded": true
+}

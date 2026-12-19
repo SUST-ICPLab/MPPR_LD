@@ -1,0 +1,443 @@
+{
+  "status": "complete",
+  "test_used": false,
+  "real_latent_contract": {
+    "shape": [
+      82,
+      2,
+      64,
+      64,
+      64
+    ],
+    "split_counts": {
+      "train": 56,
+      "val": 10,
+      "test": 16
+    },
+    "normalization_fit_split": "train",
+    "channel_mean": [
+      0.09026850014925003,
+      -0.3169794976711273
+    ],
+    "channel_std": [
+      0.635887622833252,
+      0.7422208786010742
+    ]
+  },
+  "real_train_normalized_distribution": {
+    "sample_count": 56,
+    "channels": [
+      {
+        "mean": -3.5124166686273384e-08,
+        "std": 1.0,
+        "min": -4.339834690093994,
+        "q001_q01_q50_q99_q999": [
+          -1.8211979866027832,
+          -0.9963991045951843,
+          -0.47140729427337646,
+          3.5459189414978027,
+          4.952410697937012
+        ],
+        "max": 8.39652156829834,
+        "fraction_abs_gt_3": 0.020224979147315025,
+        "fraction_abs_gt_5": 0.0009448868804611266,
+        "gradient_energy": 0.21579338610172272,
+        "high_frequency_energy": 0.20008783042430878
+      },
+      {
+        "mean": -4.7896588029061604e-08,
+        "std": 1.0,
+        "min": -7.183728218078613,
+        "q001_q01_q50_q99_q999": [
+          -3.264084577560425,
+          -2.143345594406128,
+          -0.36319854855537415,
+          3.2170207500457764,
+          4.073307514190674
+        ],
+        "max": 6.589488506317139,
+        "fraction_abs_gt_3": 0.016933169215917587,
+        "fraction_abs_gt_5": 7.104873657226562e-05,
+        "gradient_energy": 0.24759246408939362,
+        "high_frequency_energy": 0.23021720349788666
+      }
+    ],
+    "within_case_channel_correlation_mean": 0.6357542276382446,
+    "within_case_channel_correlation_min": 0.3853324353694916,
+    "within_case_channel_correlation_max": 0.7535239458084106
+  },
+  "real_validation_normalized_distribution": {
+    "sample_count": 10,
+    "channels": [
+      {
+        "mean": 0.017705703154206276,
+        "std": 1.0465943813323975,
+        "min": -5.078925132751465,
+        "q001_q01_q50_q99_q999": [
+          -1.8602244853973389,
+          -0.9974427819252014,
+          -0.4712269604206085,
+          3.9494760036468506,
+          5.514743328094482
+        ],
+        "max": 8.363590240478516,
+        "fraction_abs_gt_3": 0.025579070672392845,
+        "fraction_abs_gt_5": 0.0023899078369140625,
+        "gradient_energy": 0.22289784252643585,
+        "high_frequency_energy": 0.20589502155780792
+      },
+      {
+        "mean": -0.060540515929460526,
+        "std": 0.9180072546005249,
+        "min": -6.319027900695801,
+        "q001_q01_q50_q99_q999": [
+          -3.4409711360931396,
+          -2.2453055381774902,
+          -0.34867653250694275,
+          3.141043186187744,
+          4.048878192901611
+        ],
+        "max": 6.346354961395264,
+        "fraction_abs_gt_3": 0.015010451897978783,
+        "fraction_abs_gt_5": 0.00011405944678699598,
+        "gradient_energy": 0.25415265560150146,
+        "high_frequency_energy": 0.23817026615142822
+      }
+    ],
+    "within_case_channel_correlation_mean": 0.5524038672447205,
+    "within_case_channel_correlation_min": 0.30011245608329773,
+    "within_case_channel_correlation_max": 0.7163165807723999
+  },
+  "distance_reference": {
+    "feature_contract": "channel-normalized latent average-pooled 64^3 to 16^3; RMS Euclidean distance",
+    "train_leave_one_out_nearest": {
+      "min": 0.2950873374938965,
+      "p05": 0.30053940415382385,
+      "p25": 0.3523690104484558,
+      "median": 0.39910203218460083,
+      "p75": 0.43415504693984985,
+      "p95": 0.5352298021316528,
+      "max": 0.6625864505767822
+    },
+    "validation_to_train_nearest": {
+      "min": 0.3171962797641754,
+      "p05": 0.32457688450813293,
+      "p25": 0.34879177808761597,
+      "median": 0.3836324214935303,
+      "p75": 0.45669421553611755,
+      "p95": 0.4962255656719208,
+      "max": 0.5075000524520874
+    },
+    "full_resolution_contract": "channel-normalized full 2x64^3 latent RMS distance",
+    "validation_to_train_full_resolution_nearest": {
+      "min": 0.7962629199028015,
+      "p05": 0.8001103401184082,
+      "p25": 0.8088922500610352,
+      "median": 0.8616223335266113,
+      "p75": 0.8999437093734741,
+      "p95": 0.9559808373451233,
+      "max": 0.9752673506736755
+    }
+  },
+  "sample_reports": [
+    {
+      "sample_path": "code/ultra/16b_64_latent_diffusion/samples/step16b_val014_ddim50/sampled_latents.pt",
+      "sample_index": 0,
+      "subject_id": "014",
+      "normalization_max_abs_error": 0.0,
+      "pooled_nearest_train_rms": 0.5882779955863953,
+      "nearest_train_subject": "264",
+      "top5_train_subjects": [
+        "264",
+        "299",
+        "403",
+        "358",
+        "197"
+      ],
+      "top5_train_rms": [
+        0.5882779955863953,
+        0.592157781124115,
+        0.608606219291687,
+        0.611766517162323,
+        0.6183937191963196
+      ],
+      "distance_to_condition_subject_real_latent": 0.6412322521209717,
+      "percentile_vs_validation_to_train": 100.0,
+      "ratio_to_validation_nearest_median": 1.5400181843743266,
+      "full_resolution_nearest_train_rms": 0.9851189851760864,
+      "full_resolution_nearest_train_subject": "403",
+      "full_resolution_percentile_vs_validation_to_train": 100.0,
+      "full_resolution_ratio_to_validation_nearest_median": 1.1581276655197144,
+      "distribution": {
+        "sample_count": 1,
+        "channels": [
+          {
+            "mean": 0.15576855838298798,
+            "std": 1.0151495933532715,
+            "min": -13.010564804077148,
+            "q001_q01_q50_q99_q999": [
+              -1.593561053276062,
+              -0.8476248383522034,
+              -0.3088638186454773,
+              3.8837270736694336,
+              6.3053741455078125
+            ],
+            "max": 11.465317726135254,
+            "fraction_abs_gt_3": 0.02581024169921875,
+            "fraction_abs_gt_5": 0.00313568115234375,
+            "gradient_energy": 0.2667703628540039,
+            "high_frequency_energy": 0.21482080221176147
+          },
+          {
+            "mean": 0.05489956960082054,
+            "std": 0.9572026133537292,
+            "min": -7.589446067810059,
+            "q001_q01_q50_q99_q999": [
+              -2.975203514099121,
+              -1.7259037494659424,
+              -0.2934376001358032,
+              3.3835501670837402,
+              4.898736000061035
+            ],
+            "max": 10.888586044311523,
+            "fraction_abs_gt_3": 0.017791748046875,
+            "fraction_abs_gt_5": 0.001049041748046875,
+            "gradient_energy": 0.29552897810935974,
+            "high_frequency_energy": 0.24187450110912323
+          }
+        ],
+        "within_case_channel_correlation_mean": 0.6182776689529419,
+        "within_case_channel_correlation_min": 0.6182776689529419,
+        "within_case_channel_correlation_max": 0.6182776689529419
+      }
+    },
+    {
+      "sample_path": "code/ultra/16b_64_latent_diffusion/samples/step16b_val014_ddim50_g1p0/sampled_latents.pt",
+      "sample_index": 0,
+      "subject_id": "014",
+      "normalization_max_abs_error": 0.0,
+      "pooled_nearest_train_rms": 0.584022581577301,
+      "nearest_train_subject": "264",
+      "top5_train_subjects": [
+        "264",
+        "299",
+        "305",
+        "197",
+        "358"
+      ],
+      "top5_train_rms": [
+        0.584022581577301,
+        0.5883238911628723,
+        0.59840989112854,
+        0.607869565486908,
+        0.6086664795875549
+      ],
+      "distance_to_condition_subject_real_latent": 0.644573986530304,
+      "percentile_vs_validation_to_train": 100.0,
+      "ratio_to_validation_nearest_median": 1.5288781876292266,
+      "full_resolution_nearest_train_rms": 0.9580360054969788,
+      "full_resolution_nearest_train_subject": "263",
+      "full_resolution_percentile_vs_validation_to_train": 90.0,
+      "full_resolution_ratio_to_validation_nearest_median": 1.1262882947921753,
+      "distribution": {
+        "sample_count": 1,
+        "channels": [
+          {
+            "mean": 0.1521645039319992,
+            "std": 0.9285066723823547,
+            "min": -12.378626823425293,
+            "q001_q01_q50_q99_q999": [
+              -1.4522839784622192,
+              -0.7918543815612793,
+              -0.27317187190055847,
+              3.5444564819335938,
+              5.733633041381836
+            ],
+            "max": 9.783910751342773,
+            "fraction_abs_gt_3": 0.018726348876953125,
+            "fraction_abs_gt_5": 0.002017974853515625,
+            "gradient_energy": 0.2568052411079407,
+            "high_frequency_energy": 0.20713768899440765
+          },
+          {
+            "mean": -0.001888033002614975,
+            "std": 0.8449131846427917,
+            "min": -7.653040885925293,
+            "q001_q01_q50_q99_q999": [
+              -2.728515863418579,
+              -1.5214592218399048,
+              -0.3057396411895752,
+              2.912583112716675,
+              4.3025383949279785
+            ],
+            "max": 10.331853866577148,
+            "fraction_abs_gt_3": 0.009761810302734375,
+            "fraction_abs_gt_5": 0.000431060791015625,
+            "gradient_energy": 0.2834681570529938,
+            "high_frequency_energy": 0.2337118536233902
+          }
+        ],
+        "within_case_channel_correlation_mean": 0.5865859389305115,
+        "within_case_channel_correlation_min": 0.5865859389305115,
+        "within_case_channel_correlation_max": 0.5865859389305115
+      }
+    },
+    {
+      "sample_path": "code/ultra/16b_64_latent_diffusion/samples/step16b_val014_ddim200_g1p0/sampled_latents.pt",
+      "sample_index": 0,
+      "subject_id": "014",
+      "normalization_max_abs_error": 0.0,
+      "pooled_nearest_train_rms": 0.5884364247322083,
+      "nearest_train_subject": "264",
+      "top5_train_subjects": [
+        "264",
+        "299",
+        "305",
+        "197",
+        "358"
+      ],
+      "top5_train_rms": [
+        0.5884364247322083,
+        0.5918890833854675,
+        0.5986478328704834,
+        0.6142532825469971,
+        0.6148548722267151
+      ],
+      "distance_to_condition_subject_real_latent": 0.6492363810539246,
+      "percentile_vs_validation_to_train": 100.0,
+      "ratio_to_validation_nearest_median": 1.5404329266684755,
+      "full_resolution_nearest_train_rms": 0.9649041295051575,
+      "full_resolution_nearest_train_subject": "263",
+      "full_resolution_percentile_vs_validation_to_train": 90.0,
+      "full_resolution_ratio_to_validation_nearest_median": 1.1343625783920288,
+      "distribution": {
+        "sample_count": 1,
+        "channels": [
+          {
+            "mean": 0.15807200968265533,
+            "std": 0.9254003763198853,
+            "min": -10.61384391784668,
+            "q001_q01_q50_q99_q999": [
+              -1.4743305444717407,
+              -0.7731676697731018,
+              -0.2660443186759949,
+              3.554166555404663,
+              5.727675914764404
+            ],
+            "max": 9.72115707397461,
+            "fraction_abs_gt_3": 0.01891326904296875,
+            "fraction_abs_gt_5": 0.002044677734375,
+            "gradient_energy": 0.2574940621852875,
+            "high_frequency_energy": 0.2082608938217163
+          },
+          {
+            "mean": -0.009253354743123055,
+            "std": 0.8359930515289307,
+            "min": -6.618790626525879,
+            "q001_q01_q50_q99_q999": [
+              -2.695779800415039,
+              -1.550498127937317,
+              -0.30558156967163086,
+              2.898725748062134,
+              4.323113441467285
+            ],
+            "max": 8.96828556060791,
+            "fraction_abs_gt_3": 0.0096893310546875,
+            "fraction_abs_gt_5": 0.00040435791015625,
+            "gradient_energy": 0.2844986617565155,
+            "high_frequency_energy": 0.23509864509105682
+          }
+        ],
+        "within_case_channel_correlation_mean": 0.5716150999069214,
+        "within_case_channel_correlation_min": 0.5716150999069214,
+        "within_case_channel_correlation_max": 0.5716150999069214
+      }
+    }
+  ],
+  "decoder_robustness": {
+    "checkpoint": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64/best.pt",
+    "subject_id": "014",
+    "split": "val",
+    "perturbation_contract": "fixed Gaussian direction scaled by train channel std in raw-mu space",
+    "rows": [
+      {
+        "subject_id": "014",
+        "normalized_noise_sigma": 0.0,
+        "mae": 0.026274852454662323,
+        "foreground_mae": 0.025411218404769897,
+        "lesion_mae": 0.020048396661877632,
+        "lesion_boundary_mae": 0.0332045741379261,
+        "gradient_mae": 0.013956474140286446,
+        "change_from_mu_reconstruction_mae": 0.0,
+        "min": -0.9908669590950012,
+        "max": 0.9933143258094788,
+        "finite_fraction": 1.0
+      },
+      {
+        "subject_id": "014",
+        "normalized_noise_sigma": 0.01,
+        "mae": 0.026285991072654724,
+        "foreground_mae": 0.025422368198633194,
+        "lesion_mae": 0.020072706043720245,
+        "lesion_boundary_mae": 0.033215541392564774,
+        "gradient_mae": 0.01404599379748106,
+        "change_from_mu_reconstruction_mae": 0.0006103036575950682,
+        "min": -0.9908488988876343,
+        "max": 0.9932844638824463,
+        "finite_fraction": 1.0
+      },
+      {
+        "subject_id": "014",
+        "normalized_noise_sigma": 0.02,
+        "mae": 0.02634027600288391,
+        "foreground_mae": 0.025477387011051178,
+        "lesion_mae": 0.020143870264291763,
+        "lesion_boundary_mae": 0.033274367451667786,
+        "gradient_mae": 0.014162488281726837,
+        "change_from_mu_reconstruction_mae": 0.0012206205865368247,
+        "min": -0.990942656993866,
+        "max": 0.9932538270950317,
+        "finite_fraction": 1.0
+      },
+      {
+        "subject_id": "014",
+        "normalized_noise_sigma": 0.05,
+        "mae": 0.02668767422437668,
+        "foreground_mae": 0.02582993172109127,
+        "lesion_mae": 0.020638035610318184,
+        "lesion_boundary_mae": 0.03370911255478859,
+        "gradient_mae": 0.014601754024624825,
+        "change_from_mu_reconstruction_mae": 0.00305160298012197,
+        "min": -0.991214394569397,
+        "max": 0.9931567907333374,
+        "finite_fraction": 1.0
+      },
+      {
+        "subject_id": "014",
+        "normalized_noise_sigma": 0.1,
+        "mae": 0.027645040303468704,
+        "foreground_mae": 0.026801463216543198,
+        "lesion_mae": 0.022328190505504608,
+        "lesion_boundary_mae": 0.035208068788051605,
+        "gradient_mae": 0.015523049980401993,
+        "change_from_mu_reconstruction_mae": 0.006103069055825472,
+        "min": -0.991637110710144,
+        "max": 0.9929777979850769,
+        "finite_fraction": 1.0
+      },
+      {
+        "subject_id": "014",
+        "normalized_noise_sigma": 0.2,
+        "mae": 0.030343983322381973,
+        "foreground_mae": 0.029538176953792572,
+        "lesion_mae": 0.027986641973257065,
+        "lesion_boundary_mae": 0.04015950858592987,
+        "gradient_mae": 0.017765529453754425,
+        "change_from_mu_reconstruction_mae": 0.012203384190797806,
+        "min": -0.9923791289329529,
+        "max": 0.9931007623672485,
+        "finite_fraction": 1.0
+      }
+    ]
+  }
+}

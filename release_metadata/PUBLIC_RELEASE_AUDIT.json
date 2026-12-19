@@ -1,0 +1,17 @@
+{
+  "status": "PASS_WITH_RELEASE_METADATA_PENDING",
+  "generated_at": "2026-12-19T12:29:02.707339+00:00",
+  "package": "GitHub_Paper_Release_MPPR_LD_20261219",
+  "file_count": 1460,
+  "total_bytes": 11472098,
+  "forbidden_binary_files": [],
+  "python_parse_errors": [],
+  "json_parse_errors": [],
+  "sensitive_path_hits": [],
+  "server_modified": false,
+  "notes": [
+    "Weights, MRI volumes, latent tensors, source mappings and private debug records were excluded.",
+    "No software license or repository DOI has been selected yet.",
+    "The author list follows the approved manuscript list."
+  ]
+}

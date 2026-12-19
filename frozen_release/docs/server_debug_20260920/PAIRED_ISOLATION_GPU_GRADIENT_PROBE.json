@@ -1,0 +1,47 @@
+{
+  "status": "ZERO_UPDATE_GPU_GRADIENT_ISOLATION_DIAGNOSTIC",
+  "optimizer_updates": 0,
+  "fit_sources": 1,
+  "core_losses_exact": true,
+  "parameters": {
+    "intensity.weight": {
+      "duplicate_reference_maxabs": 7.450580596923828e-09,
+      "candidate_before_vs_reference_maxabs": 1.4901161193847656e-08,
+      "private_backward_change_maxabs": 0.0,
+      "reference_gradient_norm": 6.080418586730957
+    },
+    "intensity.bias": {
+      "duplicate_reference_maxabs": 0.0,
+      "candidate_before_vs_reference_maxabs": 0.0,
+      "private_backward_change_maxabs": 0.0,
+      "reference_gradient_norm": 0.40215134620666504
+    },
+    "outer_transport.weight": {
+      "duplicate_reference_maxabs": 0.0,
+      "candidate_before_vs_reference_maxabs": 0.0,
+      "private_backward_change_maxabs": 0.0,
+      "reference_gradient_norm": 2.4038004875183105
+    },
+    "outer_transport.bias": {
+      "duplicate_reference_maxabs": 0.0,
+      "candidate_before_vs_reference_maxabs": 0.0,
+      "private_backward_change_maxabs": 0.0,
+      "reference_gradient_norm": 0.16017712652683258
+    },
+    "inner_transport.paired.theta": {
+      "duplicate_reference_maxabs": 2.60770320892334e-08,
+      "candidate_before_vs_reference_maxabs": 2.60770320892334e-08,
+      "private_backward_change_maxabs": 0.0,
+      "reference_gradient_norm": 0.17339137196540833
+    },
+    "inner_transport.generated.theta": {
+      "duplicate_reference_maxabs": 0.0,
+      "candidate_before_vs_reference_maxabs": 0.0,
+      "private_backward_change_maxabs": 0.0,
+      "reference_gradient_norm": 0.12719891965389252
+    }
+  },
+  "interpretation_limit": "One real source at zero heads. Distinguishes private-backward contamination from duplicate-computation differences; not full-path or quality verification.",
+  "script_sha256": "23BEDFFF370C6E52141646127368AF4D813A78F1DB33FF3FC8E92F8FC3EE07B3",
+  "failed_smoke_protocol_sha256": "4F1D3609F370F9F8394AFEC11F2927CE31C827DADA89184630E68C0740462481"
+}

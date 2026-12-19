@@ -1,0 +1,28 @@
+{
+  "status": "REGISTERED_BEFORE_SINGLE_COMMON_DESCENT_CHECK",
+  "hashes": {
+    "implementation": "73B88E22240314A8C1252176EEDD81516FD293FDFF33E4A0179ECBE988681318",
+    "direction_helper": "DF3603C826034A176FC5B652F9E8DFB7EA4C6F5967EF0242DF401762813EE6D8",
+    "independent_audit": "677FD7DF3EEECC39C27FAB5388B64B21A5BBCF4861988CE84F0F4644E476AE25",
+    "PROTOCOL.json": "A640C22A74A70BA64EA6A73D38C388A7577EB0FC1804404703FEE705F851D028",
+    "RESULT.json": "2D46508372B78BA77E4C8E532568E44E954D4678E5E461F1EEBA4A00D98C65B7",
+    "CASES_PRIVATE.json": "AA2805A47D363E7CDEDC3DB045FBCC51CE7F547D53E9458A35BA1C47B2D7E48E",
+    "DIRECTIONS_PRIVATE.pt": "27C1D52DB10EB1507BC517F82D3A2C3BFAC2D7927087E95F9C1A3A5C18AEA553"
+  },
+  "training_seeds": [
+    20260920,
+    20260921
+  ],
+  "optimizer_updates": 0,
+  "coefficient_fits": 0,
+  "direction_steps": 0,
+  "image_reads": 0,
+  "new_backpropagation": 0,
+  "rule": "One direction per seed: negative sum of unit core and unit discrepancy gradients in proposed outer-conditioned coordinates; convert to native direction using B, then normalize to same five-block raw-prediction RMS as prior study. Equivalent objective weight is derived analytically from coordinate gradient norms; no grid, threshold or step-size search.",
+  "rationale": "The fixed unit-weight discrepancy objective still gives positive discrepancy derivatives and negative diversity derivatives for all16first-seed check cases. Test analytic common descent instead of arbitrarily escalating penalty weights.",
+  "decision": "Require observed core/paired/background descent and discrepancy/diversity compatibility on both original16fit-check sets before any zero-start training candidate. Solve common descent alone is not sufficient.",
+  "limits": "Exploratory reuse of stored adaptive fit gradients. No finite step, image quality, null-response, AdamW trajectory, or independent-generalization claim. Original full gates and closed audit unchanged.",
+  "fit_solve_sources": 16,
+  "fit_check_sources": 16,
+  "protocol_sha256": "043A655F3914454B080FF237271D6BA1B322C1570DFC653AA292D833A130187A"
+}

@@ -1,0 +1,14 @@
+{
+  "gate": "support_visual",
+  "status": "PASS",
+  "reviewer": "jackey+Codex",
+  "note": "Six train-only cases were reviewed in all three planes. Anatomical support follows neonatal brain tissue and excludes the main background. No empty, near-full-volume, or obvious extracranial support masks were observed. All lesion voxels are contained. Subjects 456 and 173 have extensive lesions consistent with the source labels. Numeric audit flags are empty.",
+  "recorded_utc": "2026-07-29T09:07:53.399086+00:00",
+  "dataset": "code/ultra/19b_external_anatomy_generation/dataset/step19b_multiscale_latents.pt",
+  "dataset_sha256": "D8F5F7EA1050164728096252E5E894A02D6066EBB979EC2E2070430CD9266DED",
+  "evidence": "code/ultra/19b_external_anatomy_generation/audit/dataset_contract/anatomical_support_train_only_montage.png",
+  "evidence_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+  "numeric_audit": "code/ultra/19b_external_anatomy_generation/audit/dataset_contract/audit_summary.json",
+  "numeric_audit_sha256": "29480140D2629D027F444965836F5FDF78ABB2C93004A1365BC2FF33CB869114",
+  "manual_decision": true
+}

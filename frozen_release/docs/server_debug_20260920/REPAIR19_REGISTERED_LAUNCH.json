@@ -1,0 +1,57 @@
+{
+  "bounded_diversity_implementation_hashes": {
+    "repair_bounded_diversity_trial.py": "8526AF67210B75B914BD097AD6641FFBD6748EC8CEC2970D373D4DECF5996FEC",
+    "conditioned_outer_core.py": "E9634277B387B167EBCB3B2E7F3F143E98934DD923C57E33565A57FCCF0BB064",
+    "verify_bounded_diversity_trial.py": "61DEF82D8B33FF009ABDECE2996BCA78658E6B67352B5864E497E687F849E834",
+    "bounded_diversity.py": "FB524B0FBCFCB4FCA3B7D082373B805B6A943146908C429ABFE700F4756CC3E2",
+    "run_bounded_diversity_screen.sh": "531223C23BAC32AE930EC9B80CF135CD0CF91006EAEBFF04DC33BF21319CE952"
+  },
+  "previous_trial_protocol_sha256": "970957B2D1B390FC1381FB4AB46F7456B359637F7E4B28678C64C0C1EF85BC92",
+  "previous_trial_selection_sha256": "A4CE80CAAB984125FA5CCA1878A3EDDDF10229EC163CB37FE38D245F76F0C637",
+  "geometry_diagnostic_protocol_sha256": "5F3B7D38578E55295ED7FE99678ECA7E6AA8A793EFDC405192AE9243A162E8F7",
+  "geometry_diagnostic_result_sha256": "342D6E3E26E93FE171FCF63894F6056535FB1038210B3652B1299F400523DE86",
+  "geometry_independent_audit_sha256": "C54CC41D4D2CAA9F92BC9C3381AB87D116E78D7F2F8410EF4FA6C225BDBB90E1",
+  "initialization": "All4056 coefficients zero, exact18 input-only matrices. No diagnostic/native old candidate coefficients.",
+  "rationale": "Fixed16fit18/17 branch decomposition associates inner transport retreat with ASD loss, and joint inner changes improve ASD/support together in14/16 while retaining whole diversity >=.95. This motivates bounded diversity instead of exact pointwise difference matching; swaps are not trainability proof.",
+  "bounded_diversity_training": {
+    "ratio": "Whole-volume mean absolute generated0-generated1 divided by corresponding frozenB0 mean. Baseline detached; nonfinite/degenerate baseline rejected.",
+    "lower": 0.96,
+    "upper": 1.04,
+    "loss": "relu(lower-ratio)+relu(ratio-upper), zero throughout the interval. Allows spatial redistribution; does not preserve the whole distribution or semantics.",
+    "margin_choice": "Fixed one percentage point inset from unchanged [.95,1.05] evaluation interval. One pretraining choice, no margin/weight grid. Chosen after exploratory fixed-fit diagnostic, not prospectively specified at project start.",
+    "core": "Same18 original single primary generated variant/source schedule and all paired/background/structure/displacement objectives.",
+    "combination": "Same18 norm-balanced gc+norm(gc)*gd/norm(gd) when gd active; exactly gc when gd0. Separate core/residual clipping1.",
+    "scope": "Training-only two-variant fit data, no automatic evaluation contour as training target, no tune/audit images, no inference routing change."
+  },
+  "arm_meaning": {
+    "B1_original": "Exact original17 matched repair07 B3 control per seed reused via18; zero new fitting.",
+    "B3_boundary": "All-zero192 updates with bounded whole-volume diversity. Native4056 and source/primaryvariant schedule unchanged."
+  },
+  "budget_note": "Same18 192updates/6epochs/lr1e-4/wd1e-4, two generated forwards, separate constraint gradient, final checkpoint only. No extra epochs or checkpoint/seed selection; FLOPs not equal to historical intensity control.",
+  "selection": "Unchanged original/expanded/supplemental gates for both seeds. First seed independently recomputed before second; then separately registered closed audit and inference integration. No swapped diagnostic weights.",
+  "outer_transform_sha256": "5C4C6EFF9FFA1120969FC496AE1ADBF6872C15A2637E68A79209191F3F2C86FD",
+  "input_transforms_sha256": "79A0D5270C29758CC6A711C44983265B631992265BBF25834E7E4ADEFB826336",
+  "residual_transform_sha256": "50DCC34FB92ADB8C2DE5D9C0CB85635825E610E806CECA3549C84A4CB01DFAAE",
+  "status": "REGISTERED_REAL_INPUT_SMOKE_PASSED_FIRST_SEED_TRAINING_STARTED",
+  "protocol_sha256": "5F0E6036E1AA24D7A6913FD2634BCCA946AF532842D3D1980F63C40B23757ACB",
+  "started_utc": "2026-09-22T06:55:25.759391+00:00",
+  "training_seeds": [
+    20260920,
+    20260921
+  ],
+  "seed": 20260920,
+  "updates": 192,
+  "native_parameters": 4056,
+  "split_counts": {
+    "fit": 32,
+    "tune": 12,
+    "audit": 12
+  },
+  "numerical_tests": 3,
+  "replication_barrier_tests": 1,
+  "second_seed_started": false,
+  "audit_opened": false,
+  "formal_model_replaced": false,
+  "quality_pass_proven": false,
+  "real_input_smoke_sha256": "6075B03842243249E973B726DD1455720007D5F76D6B4F138AE5FBC1C765B90C"
+}

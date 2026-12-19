@@ -1,0 +1,237 @@
+{
+  "schema_version": "step20_generation_parameter_evaluation_v1",
+  "status": "NUMERIC_COMPLETE_REQUIRES_MANUAL_PARAMETER_SELECTION",
+  "protocol": {
+    "path": "code/ultra/20_generation_parameter_evaluation/protocol/STEP20_PARAMETER_STUDY.json",
+    "bytes": 8352,
+    "sha256": "1A00D5D56B6041A49E7DDCFD94D15BCFB01748080CBBB9F72BD12397C3F1E657"
+  },
+  "candidate_count": 13,
+  "sample_metric_rows": 416,
+  "screen_subjects": [
+    "309",
+    "263",
+    "348",
+    "439",
+    "174",
+    "438",
+    "456",
+    "305"
+  ],
+  "numeric_eligible_candidates": [
+    "baseline",
+    "s1_steps_50",
+    "s1_steps_200",
+    "s1_guidance_1p0",
+    "s1_guidance_2p0",
+    "s2_steps_50",
+    "s2_steps_200",
+    "s2_guidance_0p5",
+    "s2_guidance_1p5",
+    "joint_guidance_low",
+    "joint_guidance_high",
+    "fast_50_50",
+    "slow_200_200"
+  ],
+  "automatic_best_candidate": null,
+  "automatic_best_claim_forbidden": true,
+  "required_visual_review": "Review all three planes for every candidate before recording the parameter gate.",
+  "montages": [
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/baseline/sagittal.png",
+      "bytes": 408660,
+      "sha256": "61F1A646D94A3116A9D49F79AF0716C8AAC0472D4F0E39A6A045739C9F174087"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/baseline/coronal.png",
+      "bytes": 393391,
+      "sha256": "3EB845B1D50EC1709F61A432FAEA516EFFB6B450BFDB787D622EA2992E65FBEE"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/baseline/axial.png",
+      "bytes": 441402,
+      "sha256": "FD0AC0D27B6AA0F08E1404626FEA986DC0FDC6F5D940F89568FBC2A4984701BB"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_steps_50/sagittal.png",
+      "bytes": 408701,
+      "sha256": "9AEC5F394BC51FA4BE84B3151D28848F64300CD22D8274EDD8363943D7CFECA0"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_steps_50/coronal.png",
+      "bytes": 393329,
+      "sha256": "F74A06FCDC59A9D257E2315AFBA05B4B68A1113E38DBBB413F64ADB273353CF0"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_steps_50/axial.png",
+      "bytes": 441111,
+      "sha256": "16F7A9D10DDFFBD9B0945F5BCEABB9BBB28E4B9C8E2BFB4B520C27882716C41D"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_steps_200/sagittal.png",
+      "bytes": 408876,
+      "sha256": "642F9C295B366964DA37B71EAF8CED03AA6F92BD90C590FB96BB88D64B3A1A58"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_steps_200/coronal.png",
+      "bytes": 394591,
+      "sha256": "487EA876B194D167A849111712EE370271025CD2D530E21A03A6B252E106EF57"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_steps_200/axial.png",
+      "bytes": 440819,
+      "sha256": "9572271B89250BDFE9278E0B5AC55A3E1671A99EF74D960B427801420079E6E8"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_guidance_1p0/sagittal.png",
+      "bytes": 406559,
+      "sha256": "188B3AB82BC5374DC4B96FAC431765A55A2F46C7A8A5B78AE52B27BDD0A01264"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_guidance_1p0/coronal.png",
+      "bytes": 391705,
+      "sha256": "84C298A61CF96A95BBDE414C2D837E841D5EE8B6C0272F0402DD6F823F34C47F"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_guidance_1p0/axial.png",
+      "bytes": 438571,
+      "sha256": "16F5097D8664E066785AEE0B271C1B93A8782DB61358E670A4146C0A1902C02C"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_guidance_2p0/sagittal.png",
+      "bytes": 411738,
+      "sha256": "70286347F155668D5F10A022D919DAAAAAAF8DFCFE282928E047918EF7FC15D2"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_guidance_2p0/coronal.png",
+      "bytes": 395532,
+      "sha256": "AB95400A4BCD863C098881DBB1B08097B5329CA2F838169FD01BD84BE64E47BE"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s1_guidance_2p0/axial.png",
+      "bytes": 443724,
+      "sha256": "228E80014F6448DC2B57AF89846C30817497F377E346EEC16E62F1459A41F526"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_steps_50/sagittal.png",
+      "bytes": 407030,
+      "sha256": "F98719CB3A86CF2831B8A0C6616E02D13191F2DA8C9D11024DFAD4C4AA56DA97"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_steps_50/coronal.png",
+      "bytes": 392885,
+      "sha256": "CE42312A1CA523E7FA15DFC8B95A5666635AFDD0556B4324CF0E6B58A8ABC606"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_steps_50/axial.png",
+      "bytes": 439868,
+      "sha256": "83635ECE9D8759D1596925894EE5D03B75CC80146DD39DFEAFAD9418E0438822"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_steps_200/sagittal.png",
+      "bytes": 409699,
+      "sha256": "0ED5255D8F8C3DB395B8E16DF72C5E4F29B02C105A1076607E77163DCF19D63E"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_steps_200/coronal.png",
+      "bytes": 394532,
+      "sha256": "F154F1C230519A90561FD5918CCF4924389AA67954F7879D83295883016369F6"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_steps_200/axial.png",
+      "bytes": 442311,
+      "sha256": "5B4F7DAAC7C59E23955B967A540E6EEDB246459704EBC6B30315AD42BAB35DF5"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_guidance_0p5/sagittal.png",
+      "bytes": 406398,
+      "sha256": "87F0F921872F92402611EFC453DA2D0F2125702FAC2F0683438B16403BE28E4F"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_guidance_0p5/coronal.png",
+      "bytes": 391115,
+      "sha256": "A43F5185478917900BF231BCF2110E26FB22BF9D791FC2676ED87B9539CCF91D"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_guidance_0p5/axial.png",
+      "bytes": 435798,
+      "sha256": "03E0F252AE748287614FBBD5D4307B70301F7542F84AFC66AEAE44495A641253"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_guidance_1p5/sagittal.png",
+      "bytes": 412849,
+      "sha256": "B254DE602DB0BAF52553BC86BF5636A0F9E4127E6BA46041F0060A24DC0D11D5"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_guidance_1p5/coronal.png",
+      "bytes": 397937,
+      "sha256": "B663BB226F200241FA22E645B4E2B516E7D63FEF1CC8B480B23828E7F6245342"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/s2_guidance_1p5/axial.png",
+      "bytes": 446762,
+      "sha256": "1C3306B66F4DD016A7F036B8CFDF4F07FF142057277D5076DBF7028E26036283"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/joint_guidance_low/sagittal.png",
+      "bytes": 404117,
+      "sha256": "C53808A1F9B13499CB9CB2F4E3FA5386CD924867DB1C5E0E334BF13D5BA95CC8"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/joint_guidance_low/coronal.png",
+      "bytes": 389438,
+      "sha256": "B5A22A602F7B7FC888EE19EAC8C78299141288570842C78BD7DF239A5C2A07F8"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/joint_guidance_low/axial.png",
+      "bytes": 433478,
+      "sha256": "F3F80C899DB0E9E93360953EF2FF18CB9F954FF0080B48003E7930F386B145BC"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/joint_guidance_high/sagittal.png",
+      "bytes": 414572,
+      "sha256": "4313E398D867B65E371BD661120DDD7B5C6C4646437534A5F55F9CC7A3523F7F"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/joint_guidance_high/coronal.png",
+      "bytes": 401453,
+      "sha256": "4F7DF50B93DCDB9512F83B9F1F3F6C5CD314FA0C9D8C658B07DC0CF6BB8998A0"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/joint_guidance_high/axial.png",
+      "bytes": 448611,
+      "sha256": "CFD705A0F2DCA3293DF1484EEE708F95D83FA267AECF016E4EA0467D88A67E99"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/fast_50_50/sagittal.png",
+      "bytes": 407606,
+      "sha256": "61922CEE3E507E5199C55DC472398B87A9C18F28AD949BCB43129D98DEAB2221"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/fast_50_50/coronal.png",
+      "bytes": 391873,
+      "sha256": "1907FDD20BA18DB66C53B16B513B7B994F406BD4DB73F0127B623D820B32AE5A"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/fast_50_50/axial.png",
+      "bytes": 439366,
+      "sha256": "1261041BFBC8E4E55C5FCB9323A7224A87E733B1C276E9F9B34DF60E7BAA4B29"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/slow_200_200/sagittal.png",
+      "bytes": 409519,
+      "sha256": "32465565957119F99F2A5639BA0172DF0F1CF4EBE232363CF694F69606D87A19"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/slow_200_200/coronal.png",
+      "bytes": 394963,
+      "sha256": "6C5CFACEC3CF9888F5FA90EFAA6B5729035CBD8589265C27D917EDBEB3CEF248"
+    },
+    {
+      "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_parameter_study_v1/montages/slow_200_200/axial.png",
+      "bytes": 442245,
+      "sha256": "790CA0C01FEE65B7A2485BCFDCB505E40D4A1A341310067CCAB357505D2A27B9"
+    }
+  ],
+  "test_used": false
+}

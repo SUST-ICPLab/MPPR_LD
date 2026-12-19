@@ -1,0 +1,84 @@
+{
+  "seed": 20260921,
+  "first_seed": 20260920,
+  "protocol_sha256": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+  "implementation_sha256": "2D4842CC13ED93FBE75FF0A71B785CAEC4E1872069517FF3DAE88B42AA57581C",
+  "pipeline_sha256": "FC48775C5B5F33EB17A782553081CC52472994CB4BCE18AFE6C87D35D0933085",
+  "candidate_implementation_hashes": {
+    "repair_conditioned_residual_trial.py": "641E34E54514468FD31533DDA5BB8524FA0809DB9FE68A3AA0F3BAD36D476709",
+    "evaluate_conditioned_residual.py": "1BFF5E3C72EF8CFF204AD21950027A801C58F685854703647F544F72C6454ABA",
+    "check_conditioned_residual_safety.py": "00230A28F1E7FE31015C94EF4A36AA32AA8CC71BA39F4D8C6B19F9E6C2E26942",
+    "verify_conditioned_residual_trial.py": "8D4FC925F50BF7B3A75D10B1BAC4A60E570A3D00610061A67F91AB690BCB2CFE",
+    "conditioned_paired_residual.py": "044B047615735188AA4EADF5749946B8D8C41E7F4C69E51E8AA6DCD91240D680",
+    "verify_conditioned_residual_shadow.py": "CEE57CDDCAF05C228F9E1CBF7F0D7E8A5A9E71ED3F67743167A1EF47C75F8655",
+    "run_conditioned_residual_screen.sh": "4A3E4B63C76D74F2EDB278205110FA1E6D26D47DDE2C2A620C3B4E0A8EFB7C1C"
+  },
+  "control_reference_protocol_sha256": "F2B19FD843923EE8E09092A9D6C6D5CB98A0948440CF781FBE67660BEFDE274C",
+  "control_reference_head_sha256": "90D9C786EF79CB173A2895CCE9BB629B8716AFE0DF2B40F29674B040908234CF",
+  "control_training": "Exact repair07 B3 implementation: paired original AE plus boundary L1, generated outer L1 plus SAME-SIDE width3/5 normalized residual means; 1352 zero parameters, original global clip1, 192 updates.",
+  "candidate_training": "Unchanged repair17 implementation, 4056 zero coefficients, fixed input transforms, isolated actual paired objective, separate block clipping, 192 updates. Only training seed/order changes.",
+  "control_mapping": "Exact intensity tensors; every transport and paired residual tensor zero. Native inference mapping checked on4fit x paired/generated0/generated1.",
+  "first_control_tensor_mapping_exact": true,
+  "unchanged_acceptance": {
+    "original": {
+      "paired_boundary_relative_improvement_vs_B0_min": 0.1,
+      "paired_boundary_relative_improvement_vs_B1_min": 0.05,
+      "paired_global_l1_relative_increase_max": 0.02,
+      "paired_lesion_l1_relative_increase_max": 0.02,
+      "paired_interior_l1_relative_increase_max": 0.02,
+      "paired_boundary_p90_relative_increase_max": 0.02,
+      "generated_boundary_excess_absolute_median_relative_improvement_min": 0.1,
+      "generated_support_absdelta_median_relative_increase_max": 0.02,
+      "generated_lesion_contrast_median_absolute_change_max": 0.01,
+      "generated_two_variant_interior_diversity_ratio_bounds": [
+        0.95,
+        1.05
+      ],
+      "generated_condition_lesion_delta_ratio_bounds": [
+        0.95,
+        1.05
+      ],
+      "generated_condition_outside_delta_ratio_upper": 1.05
+    },
+    "expanded": {
+      "independent_boundary_operator": "Evaluation-only Gaussian sigma0.6 + Otsu256 [-1,1], largest 26-connected component filled holes. Independent of training loss/support operator, not expert anatomy.",
+      "independent_boundary_implementation_sha256": "AA5D51DC8617DCCE603C71A94C3675953C11635477A00CF7202FF8CD22308D90",
+      "generated_asd_median_ratio_max": 0.95,
+      "generated_hd95_median_ratio_max": 1.0,
+      "generated_boundary_abs_error_ratio_max": 0.95,
+      "tail": "Worst absolute metric and count exceeding B0 p90 must not increase for global/lesion/boundary/interior paired L1 and generated independent ASD, HD95, outer-band absolute error.",
+      "projection_tolerance": 1e-05,
+      "latent_low_preservation_tolerance": 1e-05,
+      "limits": "These fixed engineering screens do not establish independently labelled anatomical validity. Overall success remains unproven without appropriate independent evidence."
+    },
+    "supplemental": {
+      "status": "REGISTERED_BEFORE_SUPPLEMENTAL_METRICS_COMPUTED",
+      "primary_evaluation_may_already_be_running": false,
+      "routing": "Explicit generated for all synthesis variants",
+      "purpose": "Additional guards only; cannot override a failed original or expanded screen.",
+      "whole_volume_two_variant_diversity_ratio_bounds": [
+        0.95,
+        1.05
+      ],
+      "across_source_voxel_std_ratio_min": 0.95,
+      "each_source_condition_lesion_ratio_bounds": [
+        0.95,
+        1.05
+      ],
+      "each_source_condition_outside_ratio_max": 1.05,
+      "boundary_band_diversity": "Report descriptively; reducing boundary noise is not automatically diversity collapse.",
+      "implementation_sha256": "00230A28F1E7FE31015C94EF4A36AA32AA8CC71BA39F4D8C6B19F9E6C2E26942",
+      "protocol_sha256": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+      "limits": "Two existing latent variants, source-assisted conditions, adaptation holdout only. Not a comprehensive multi-seed distribution or clinical assessment."
+    }
+  },
+  "selection_rule": "Both seeds must individually pass original, expanded and supplemental gates. Keep first-seed selection unchanged. No checkpoint/seed cherry-picking. Audit remains closed pending separate registration.",
+  "control_description_clarification": "Inherited nested generated_control prose describes earlier mixed neighborhoods. Actual first-seed control is repair07 B3, proved by checkpoint hash and exact tensor mapping; replication uses same-side losses. No old protocol/result is rewritten.",
+  "audit_access": false,
+  "formal_model_replaced": false,
+  "status": "SECOND_SEED_REGISTERED_AND_STARTED_NO_QUALITY_RESULT",
+  "started_utc": "2026-09-22T04:48:03.050067+00:00",
+  "replication_protocol_sha256": "AADD219E56C385AC14D415BEDF907D7AE819E3055BC7CCF9D46C1F7D03A6920E",
+  "first_seed_all_gates_pass": true,
+  "full_goal_achieved": false
+}

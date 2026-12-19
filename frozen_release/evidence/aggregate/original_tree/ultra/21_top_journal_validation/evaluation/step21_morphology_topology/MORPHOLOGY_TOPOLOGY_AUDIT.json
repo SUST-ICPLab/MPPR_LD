@@ -1,0 +1,23 @@
+{
+  "status": "PASS_GLOBAL_SUPPORT_AUDIT_REQUIRES_ANATOMICAL_INTERPRETATION",
+  "n_real_train": 56,
+  "n_synthetic": 112,
+  "n_synthetic_sources": 56,
+  "analysis_unit": "source subject; two synthetic variants summarized by within-source median",
+  "support_definition": "per-volume 1st/99th percentile normalization; candidate > -0.95; largest 26-connected component; holes filled",
+  "metrics": [
+    "support_volume_fraction",
+    "component_count_ge_min",
+    "largest_component_ratio",
+    "euler_characteristic",
+    "surface_area_proxy",
+    "compactness",
+    "left_right_symmetry_dice",
+    "center_of_mass_shift"
+  ],
+  "bootstrap_repeats": 10000,
+  "multiple_testing": "Holm adjustment across eight prespecified global-support metrics",
+  "test_accessed": false,
+  "segmentation_model_used": false,
+  "claim_boundary": "This evaluates global image foreground/support morphology only. It is not tissue segmentation, lesion segmentation, cortical/ventricular morphometry, or clinical utility."
+}

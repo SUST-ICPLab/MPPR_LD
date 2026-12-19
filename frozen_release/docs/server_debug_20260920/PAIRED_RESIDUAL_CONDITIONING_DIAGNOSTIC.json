@@ -1,0 +1,85 @@
+{
+  "status": "FIT_ONLY_PAIRED_RESIDUAL_CONDITIONING_DIAGNOSIS",
+  "n_fit_solve": 16,
+  "n_fit_check": 16,
+  "optimizer_updates": 0,
+  "coefficient_fits": 0,
+  "direction_steps": 0,
+  "samples": 32768,
+  "input_moments": {
+    "dimension": 676,
+    "normalized_rank_tolerance1e8": 675,
+    "normalized_min_eigenvalue": 1.5711949837680804e-06,
+    "normalized_max_eigenvalue": 335.7304222213529,
+    "regularized_condition_number": 335204.85394363257,
+    "feature_rms_min": 0.18974665463715126,
+    "feature_rms_max": 1.7931263913969324,
+    "whitening_maxabs": 5.794031920913767e-12,
+    "raw_unnormalized_rms": 35.504270486242,
+    "raw_solve_derivative": -0.1953876445888218,
+    "raw_toward_calibration_parameter_cosine": 0.003041916296791115,
+    "raw_toward_calibration_sampled_raw_prediction_cosine": 0.5607049395411675,
+    "conditioned_unnormalized_rms": 0.23563614891475101,
+    "conditioned_solve_derivative": -0.23780658796284562,
+    "conditioned_toward_calibration_parameter_cosine": 0.47175528523401183,
+    "conditioned_toward_calibration_sampled_raw_prediction_cosine": 0.719078093163404
+  },
+  "directional_derivatives": {
+    "raw_original_derivative": {
+      "median": -0.04430949921285979,
+      "min": -0.05594618905364635,
+      "max": -0.0014693104052111246
+    },
+    "conditioned_original_derivative": {
+      "median": -0.05228860051644937,
+      "min": -0.07344382091246732,
+      "max": -0.0178239714317679
+    },
+    "raw_boundary_derivative": {
+      "median": -0.17467037325974735,
+      "min": -0.22241820287734743,
+      "max": -0.10304662493664868
+    },
+    "conditioned_boundary_derivative": {
+      "median": -0.21947123372008498,
+      "min": -0.2699519920480295,
+      "max": -0.12147602423521454
+    },
+    "raw_total_derivative": {
+      "median": -0.22915607212380926,
+      "min": -0.2745854800406275,
+      "max": -0.113813364702306
+    },
+    "conditioned_total_derivative": {
+      "median": -0.27327303446265166,
+      "min": -0.33381051111482063,
+      "max": -0.13930015254641953
+    }
+  },
+  "mean_derivatives": {
+    "raw_original_derivative": -0.040032806492658536,
+    "conditioned_original_derivative": -0.04913706614456062,
+    "raw_boundary_derivative": -0.16864674456778034,
+    "conditioned_boundary_derivative": -0.206047465287258,
+    "raw_total_derivative": -0.2086795677885611,
+    "conditioned_total_derivative": -0.2551844487314038
+  },
+  "negative_counts": {
+    "raw_original_derivative": 16,
+    "conditioned_original_derivative": 16,
+    "raw_boundary_derivative": 16,
+    "conditioned_boundary_derivative": 16,
+    "raw_total_derivative": 16,
+    "conditioned_total_derivative": 16
+  },
+  "conditioned_more_negative_counts": {
+    "original": 14,
+    "boundary": 16,
+    "total": 16
+  },
+  "objective_reproduction_maxabs": 0.0,
+  "fixed_model_exact": true,
+  "protection_and_cap": "PASS",
+  "protocol_sha256": "9CA4C07BF1C008C4A1CCB7A8E8A6F67655DF5D46248287802A34844C828C0526",
+  "limits": "Adaptive original16/16fit;16 core sawall32. No optimizer steps, new coefficient fit, tune/audit images, generated quality test or promotion. Fixed matrices and gradients private."
+}

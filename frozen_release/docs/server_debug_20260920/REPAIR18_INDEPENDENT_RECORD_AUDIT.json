@@ -1,0 +1,109 @@
+{
+  "status": "INDEPENDENT_RECORD_RECOMPUTATION_PASS_NOT_FULL_GOAL_COMPLETION",
+  "n_tune_sources": 12,
+  "seed": 20260920,
+  "protocol_sha256": "970957B2D1B390FC1381FB4AB46F7456B359637F7E4B28678C64C0C1EF85BC92",
+  "original_values": {
+    "boundary_vs_B0": 0.7741076641138391,
+    "boundary_vs_B1": 0.91573432977143,
+    "global_vs_B0": 0.924999868467915,
+    "lesion_vs_B0": 1.0,
+    "interior_vs_B0": 1.0,
+    "boundary_p90_vs_B0": 0.7744595511249323,
+    "generated_boundary_vs_B0": 0.27493476340612083,
+    "generated_support_vs_B0": 1.025700067144905,
+    "generated_contrast_absolute_change": 0.0,
+    "diversity_ratio": 1.0,
+    "condition_lesion_ratio": 1.0,
+    "condition_outside_ratio": 0.9984069607475923
+  },
+  "expanded_values": {
+    "independent_asd_vox_ratio": 0.9799659140839292,
+    "independent_hd95_vox_ratio": 1.0,
+    "outer_absolute_error_ratio": 0.7631641983577208,
+    "paired_global_l1": {
+      "baseline_max": 0.0319960713672021,
+      "candidate_max": 0.0300277456758923,
+      "failure_threshold_B0_p90": 0.03180485418661266,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    },
+    "paired_lesion_l1": {
+      "baseline_max": 0.0746169390658419,
+      "candidate_max": 0.0746169390658419,
+      "failure_threshold_B0_p90": 0.05422714911785344,
+      "baseline_failures": 2,
+      "candidate_failures": 2
+    },
+    "paired_boundary_l1": {
+      "baseline_max": 0.0724896677120299,
+      "candidate_max": 0.0568138894483037,
+      "failure_threshold_B0_p90": 0.07135470754254007,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    },
+    "paired_interior_l1": {
+      "baseline_max": 0.0673783158854672,
+      "candidate_max": 0.0673783158854672,
+      "failure_threshold_B0_p90": 0.0427933808134888,
+      "baseline_failures": 2,
+      "candidate_failures": 2
+    },
+    "generated_independent_asd_vox": {
+      "baseline_max": 0.5566344472385905,
+      "candidate_max": 0.545249435171915,
+      "failure_threshold_B0_p90": 0.5273483829545912,
+      "baseline_failures": 2,
+      "candidate_failures": 1
+    },
+    "generated_independent_hd95_vox": {
+      "baseline_max": 1.4142135623730951,
+      "candidate_max": 1.4142135623730951,
+      "failure_threshold_B0_p90": 1.4142135623730951,
+      "baseline_failures": 0,
+      "candidate_failures": 0
+    },
+    "generated_outer_absolute_error": {
+      "baseline_max": 0.0699593622593851,
+      "candidate_max": 0.0540572538506728,
+      "failure_threshold_B0_p90": 0.06073820355061191,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    }
+  },
+  "failed_checks": [
+    "generated_support_preserved",
+    "independent_asd_vox_improved"
+  ],
+  "first_seed_all_gates_pass": false,
+  "full_goal_achieved": false,
+  "whole_diversity_ratio": {
+    "median": 0.9920481443405151,
+    "source_bootstrap_95ci": [
+      0.9914549589157104,
+      0.9924314618110657
+    ],
+    "min": 0.9900208115577698,
+    "max": 0.9938046336174011,
+    "n_sources": 12
+  },
+  "editable_band_diversity_ratio": {
+    "median": 0.9698483645915985,
+    "source_bootstrap_95ci": [
+      0.9681070446968079,
+      0.9708579778671265
+    ],
+    "min": 0.9547909498214722,
+    "max": 0.9720786213874817,
+    "n_sources": 12
+  },
+  "source_variant_order_exact": true,
+  "baseline_control_reproduction_exact": true,
+  "original_thresholds_unchanged": true,
+  "balanced_training_records_recomputed": true,
+  "outer_input_matrix_provenance_exact": true,
+  "diagnostic_coefficients_used": false,
+  "training_runtime_seconds": 618.1765239238739,
+  "auditor_sha256": "FB69ED4394725C4526A9326C459CF6EAD0B1411211EC466588CD2654E20FBD71",
+  "limits": "Original/expanded per-source metrics independently recomputed. Supplemental whole-image statistics rely on the unchanged, identity-checked evaluator. Adaptive tune, not expert anatomy or independent generalization. No guarantee that finite AdamW updates follow infinitesimal common descent."
+}

@@ -1,0 +1,24 @@
+{
+  "gate": "step16c_stage1_crossfit_oof_visual",
+  "status": "PASS",
+  "manual_decision": true,
+  "reviewer": "jackey+Codex",
+  "note": "机器审计全部通过；已逐例复核五折十例的矢状、冠状和轴状图，脑轮廓连续完整，无空脑、整体断裂、脑外大块伪影、结构塌缩或跨病例复制；低分辨率块状和平滑符合Stage 1职责。",
+  "recorded_utc": "2026-07-24T08:18:15.246634+00:00",
+  "oof_payload": "code/ultra/16c_multiscale_latent_diffusion/oof/step16c_stage1_crossfit_v1/stage1_train_oof_low.pt",
+  "oof_payload_sha256": "82CAB9627E0B8DB03E45D59985B442440500E4ECA23E9BACE5390B13A8A42DE2",
+  "audit_summary": "code/ultra/16c_multiscale_latent_diffusion/evaluation/step16c_stage1_crossfit_oof_gate/stage1_oof_audit_summary.json",
+  "audit_summary_sha256": "054E62DAC9B562F8AAB2BE42707EF36B55B1815680036E45ADE9125EE444217B",
+  "audit_status": "NUMERIC_PASS_REQUIRES_OOF_VISUAL_REVIEW",
+  "montage_sha256": {
+    "sagittal": "A005CD817269089FBD48DE650F57CABEEAA45E4AD4CDF9D049C23F9B33593C8E",
+    "coronal": "54969BD3A561D960A1EAF0CA619CCD4A2D8A74743BDBE0D6C72D71E3F70A2BBA",
+    "axial": "7C79DF47760FAD2835B1330C0A47BC9E91E67ADE0D9E9A28B069D8CFA7B5F9CB"
+  },
+  "promotion_sha256": "CB12D3A7F6180CF981BE09C5BA1FE81D448EEB413FF1E6947BC22669223A009E",
+  "stage2_authorized": true,
+  "test_access_authorized": false,
+  "test_used": false,
+  "next_authorized_stage": "stage2_residual_implementation_and_validation",
+  "interpretation": "PASS validates leakage-free OOF low conditions for Stage 2 training; it does not validate Stage 2 or authorize test access."
+}

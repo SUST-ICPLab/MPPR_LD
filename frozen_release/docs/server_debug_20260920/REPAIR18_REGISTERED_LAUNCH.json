@@ -1,0 +1,48 @@
+{
+  "status": "REGISTERED_BEFORE_BALANCED_CORE_TRAINING",
+  "parameter_count": 4056,
+  "epochs": 6,
+  "updates": 192,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "training_seeds": [
+    20260920,
+    20260921
+  ],
+  "initialization": "All4056coefficients zero. Fixed17 inner/residual matrices and new input-only outer matrix; no fitted17 or diagnostic coefficients.",
+  "module": "Unchanged native14/17 forward4056. Additional outer intensity and outer transport training coordinates fold to same native inference.",
+  "arm_meaning": {
+    "B1_original": "Exact native17 matched repair07 B3 control for each seed; no new optimizer steps.",
+    "B3_boundary": "All-zero192updates, outer input coordinates, per-step core/discrepancy gradient norm balancing, separately isolated paired residual."
+  },
+  "balanced_core_training": {
+    "core": "Original17 core objective with original single selected variant, source order and alternating0/1schedule.",
+    "difference": "Editable-band mean absolute signed difference discrepancy between both generated variants and their frozen B0 outputs; never source MRI.",
+    "combination": "In trainable coordinates, g=gc+||gc||*(gd/||gd||). If gd exactly zero use gc. Norms/combination in double then gradients cast toFP32. No tuned scalar coefficient; directions are algebraically common descent before AdamW when both active and nonopposed.",
+    "optimizer_limit": "AdamW momentum/diagonal scaling and finite updates do not preserve this infinitesimal guarantee. Final two-seed quality gates remain necessary.",
+    "residual": "Original17 actual paired objective with every core parameter detached; core/residual separately clipped at1, combined norm<=sqrt2.",
+    "diagnostic_difference": "Prior direction used mean two generated core variants at frozen endpoints. Training retains original single-variant core schedule and uses both variants only for added difference preservation; per-step norms differ from averaged fit gradients."
+  },
+  "budget_note": "Original6epochs/192updates, final checkpoint,lr1e-4,wd1e-4 and source/primary-variant order retained. Extra generated forward and separate core/discrepancy backpropagation plus outer matrices increase compute; not FLOP matched. Controls retain same192updates.",
+  "selection": "Both seeds must pass all original/expanded/supplemental gates; first seed independently verified before second, then separately registered closed audit. No tune-based checkpoint/seed selection.",
+  "balanced_core_implementation_hashes": {
+    "repair_balanced_core_trial.py": "67E0C4117E0041F61C236283E1F6600136CF24E60CEAAC0069955715BFA351AB",
+    "conditioned_outer_core.py": "E9634277B387B167EBCB3B2E7F3F143E98934DD923C57E33565A57FCCF0BB064",
+    "verify_balanced_core_trial.py": "FBB409DB610B167A67F000EF0EA0258EF35033303FAF00F2652F4DB71F4A602B",
+    "diagnose_outer_diversity_conditioning.py": "DF3603C826034A176FC5B652F9E8DFB7EA4C6F5967EF0242DF401762813EE6D8",
+    "run_balanced_core_screen.sh": "FBE10F529570B46C6CF92FE87AB4B57CD3FF36850825FB4F82A131AA6C505D76"
+  },
+  "outer_transform_sha256": "5C4C6EFF9FFA1120969FC496AE1ADBF6872C15A2637E68A79209191F3F2C86FD",
+  "outer_direction_payload_sha256": "27C1D52DB10EB1507BC517F82D3A2C3BFAC2D7927087E95F9C1A3A5C18AEA553",
+  "balanced_diagnostic_protocol_sha256": "043A655F3914454B080FF237271D6BA1B322C1570DFC653AA292D833A130187A",
+  "balanced_diagnostic_result_sha256": "6E2F8B26F5F80E6912B35A65FA0A33DBCDEC4A1C50D0DF410576C7D04AEB5644",
+  "balanced_independent_sha256": "FC29873F091CA8E54A521C307B3DE797E1A9B4F37D98DA5FCE5258AC0088902D",
+  "protocol_sha256": "970957B2D1B390FC1381FB4AB46F7456B359637F7E4B28678C64C0C1EF85BC92",
+  "fit_sources": 32,
+  "tune_sources": 12,
+  "audit_sources": 12,
+  "pipeline_status": "FIRST_SEED_TRAINING_AFTER_REAL_INPUT_SMOKE",
+  "audit_unopened": true,
+  "quality_result_available": false,
+  "independent_boundary_is_automatic": true
+}

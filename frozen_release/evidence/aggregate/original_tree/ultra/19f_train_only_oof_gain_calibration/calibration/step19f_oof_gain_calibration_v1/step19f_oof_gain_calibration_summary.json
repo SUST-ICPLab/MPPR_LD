@@ -1,0 +1,132 @@
+{
+  "status": "CALIBRATION_PASS_READY_FOR_FROZEN_VALIDATION",
+  "candidate_gains": [
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "selection_rule": "Among train-only OOF candidates satisfying all frozen support/gradient checks, minimize median decoded gradient distance to real-AE; ties choose the larger gain.",
+  "selected_gain": 1.0,
+  "eligibility": {
+    "gain_0.70": {
+      "gain": 0.7,
+      "eligible": true,
+      "checks": {
+        "gradient_distance_to_real_better_than_low32_only": true,
+        "gradient_improves_at_least_75_percent_samples": true,
+        "gradient_does_not_overshoot_real_by_10_percent": true,
+        "support_mae_within_0p005_of_low32_only": true,
+        "support_dice_within_0p005_of_low32_only": true
+      },
+      "gradient_distance_improved_fraction": 1.0,
+      "gradient_distance_to_real": 0.003452284261584282,
+      "support_mae_change_median": -0.01329493522644043,
+      "support_dice_change_median": 0.010817543552958775
+    },
+    "gain_0.80": {
+      "gain": 0.8,
+      "eligible": true,
+      "checks": {
+        "gradient_distance_to_real_better_than_low32_only": true,
+        "gradient_improves_at_least_75_percent_samples": true,
+        "gradient_does_not_overshoot_real_by_10_percent": true,
+        "support_mae_within_0p005_of_low32_only": true,
+        "support_dice_within_0p005_of_low32_only": true
+      },
+      "gradient_distance_improved_fraction": 1.0,
+      "gradient_distance_to_real": 0.002555570565164089,
+      "support_mae_change_median": -0.014711856842041016,
+      "support_dice_change_median": 0.01054184076753123
+    },
+    "gain_0.90": {
+      "gain": 0.9,
+      "eligible": true,
+      "checks": {
+        "gradient_distance_to_real_better_than_low32_only": true,
+        "gradient_improves_at_least_75_percent_samples": true,
+        "gradient_does_not_overshoot_real_by_10_percent": true,
+        "support_mae_within_0p005_of_low32_only": true,
+        "support_dice_within_0p005_of_low32_only": true
+      },
+      "gradient_distance_improved_fraction": 1.0,
+      "gradient_distance_to_real": 0.0016396790742874146,
+      "support_mae_change_median": -0.015640974044799805,
+      "support_dice_change_median": 0.00940398581207974
+    },
+    "gain_1.00": {
+      "gain": 1.0,
+      "eligible": true,
+      "checks": {
+        "gradient_distance_to_real_better_than_low32_only": true,
+        "gradient_improves_at_least_75_percent_samples": true,
+        "gradient_does_not_overshoot_real_by_10_percent": true,
+        "support_mae_within_0p005_of_low32_only": true,
+        "support_dice_within_0p005_of_low32_only": true
+      },
+      "gradient_distance_improved_fraction": 1.0,
+      "gradient_distance_to_real": 0.000681612640619278,
+      "support_mae_change_median": -0.015251398086547852,
+      "support_dice_change_median": 0.008742384252462765
+    }
+  },
+  "groups": {
+    "gain_0.70": {
+      "count": 56,
+      "gradient_energy_median": 0.026213791221380234,
+      "support_mae_median": 0.1978151798248291,
+      "support_soft_dice_median": 0.7059867497327672
+    },
+    "gain_0.80": {
+      "count": 56,
+      "gradient_energy_median": 0.027110504917800426,
+      "support_mae_median": 0.19840550422668457,
+      "support_soft_dice_median": 0.7059735742813165
+    },
+    "gain_0.90": {
+      "count": 56,
+      "gradient_energy_median": 0.0280263964086771,
+      "support_mae_median": 0.1975107192993164,
+      "support_soft_dice_median": 0.7069898395028582
+    },
+    "gain_1.00": {
+      "count": 56,
+      "gradient_energy_median": 0.028984462842345238,
+      "support_mae_median": 0.1983015537261963,
+      "support_soft_dice_median": 0.7065175904983896
+    },
+    "generated_low32_only": {
+      "count": 56,
+      "gradient_energy_median": 0.02276898082345724,
+      "support_mae_median": 0.20253682136535645,
+      "support_soft_dice_median": 0.6982529985183216
+    },
+    "real_ae": {
+      "count": 56,
+      "gradient_energy_median": 0.029666075482964516,
+      "support_mae_median": 0.1853950023651123,
+      "support_soft_dice_median": 0.6992174456130362
+    }
+  },
+  "q2_constraint_max_abs": 2.682209014892578e-07,
+  "generated_low32_preservation_max_abs": 4.76837158203125e-07,
+  "subject_count": 56,
+  "split": "train_only_crossfit_oof",
+  "oof_payload_sha256": "438E416F02290AFC52BE306AA721938BF14855CEE72CABACB816809CB18B4CD6",
+  "oof_gate_sha256": "B54626F5F1AF87C324E665B96A43C71F2492B93A6E7D91B5D513E60904F7516C",
+  "step19e_checkpoint_sha256": "18401BDF3BF3619E45FE35F0623E9C5638D21CD596FAB8DA049DEAB82B22A1B0",
+  "step19e_full_chain_fail_gate_sha256": "775A943FE14FAE7487FD401A33D040F758D7BFE5195201ECC1AA524D1957A2B2",
+  "montage_sha256": {
+    "sagittal": "25BA3D613BCA6C15AB2CCAA7C88A4C4382B3B2D4DB501349AFD32F4EEEAD636A",
+    "coronal": "37AFF4E18CF8FB3B7FA440C6E7840DC486F22DBA3C2480C12E2540272E163F24",
+    "axial": "E5A2110551D565F3BCDBB998AFA6A33A0A75D9D00722F983A40FDCC2FA9B3A71"
+  },
+  "official_validation_used": false,
+  "validation_tuning_authorized": false,
+  "quality_claim_authorized": false,
+  "frozen_validation_authorized": true,
+  "next_step": "apply_selected_gain_once_to_frozen_validation",
+  "test_access_authorized": false,
+  "test_used": false,
+  "implementation_sha256": "937A897F3A59DECBE1679967F38560FBEED85B87ECDB7733E963D4814FDFE3A0"
+}

@@ -1,0 +1,20 @@
+{
+  "gate": "step19c_mid32_visual",
+  "status": "FAIL",
+  "manual_decision": true,
+  "reviewer": "user_reported_visual_review",
+  "note": "Human review confirmed that Mid32 oracle and end-to-end images are visually worse than the previous MRI results; this intermediate result must not be promoted.",
+  "training_seed": 20260734,
+  "audit_summary": "code/ultra/19c_three_scale_anatomy_generation/evaluation/step19c_mid32_q2_seed20260734_val_gate/mid32_audit_summary.json",
+  "audit_summary_sha256": "BB8CAC9DC184D2A2C8326369E0D5BD63ABCB89F76CF801EC77722B757EDAB051",
+  "montage_sha256": {
+    "sagittal": "5FA75444FB479F1AC93982B9938CF943C14C25CAFA0510A15B87B7D33EEEE654",
+    "coronal": "EA461B0A7CDD0259316FD300E96901943B2ECF2ACC6AD7F10D976A368759CAC1",
+    "axial": "FBC29436A0926ED1B088CEC76F6440605928D9D648C4F23194D1FE444FB9C3AD"
+  },
+  "numeric_status": "NUMERIC_PASS_REQUIRES_MID32_VISUAL_REVIEW",
+  "test_access_authorized": false,
+  "test_used": false,
+  "quality_claim_authorized": false,
+  "next_authorized_stage": "investigate_mid32_visual_failure"
+}

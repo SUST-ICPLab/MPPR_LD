@@ -1,0 +1,28 @@
+{
+  "status": "PASS_SERVER_VERIFICATION",
+  "python": "3.9.25",
+  "torch": "2.7.1+cu118",
+  "gpu": "NVIDIA GeForce RTX 2080 Ti",
+  "diagnostic_unit_tests_passed": 3,
+  "oracle_source_order_matches_frozen_generation": true,
+  "oracle_variant0_noise_seed_matches": true,
+  "conditions_equal": true,
+  "core_implementation_matches_original": true,
+  "generated_images_reexported": 112,
+  "all_voxel_arrays_unchanged": true,
+  "old_qform_codes": [
+    0
+  ],
+  "old_sform_codes": [
+    0
+  ],
+  "new_qform_codes": [
+    2
+  ],
+  "new_sform_codes": [
+    2
+  ],
+  "model_weight_updates": 0,
+  "val_test_images_evaluated": 0,
+  "combined_train_val_latents_deserialized_train_subset_only": true
+}

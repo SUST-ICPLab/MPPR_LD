@@ -1,0 +1,15 @@
+{
+  "status": "PASS_BACKWARD_FEASIBILITY_ONLY",
+  "optimizer_steps": 0,
+  "weights_unchanged": true,
+  "frozen_decoder_parameter_grad_absent": true,
+  "residual_gradient_finite": true,
+  "residual_gradient_l2": 0.00040453788824379444,
+  "residual_gradient_blockmean_max_abs": 4.476419235288631e-13,
+  "proxy_background_l1": 0.013310276576786559,
+  "peak_gpu_gb": 2.04412841796875,
+  "val_test_images_used": 0,
+  "mask_status": "train source-support-derived diagnostic proxy, not validated anatomy",
+  "claim_boundary": "Verifies gradient plumbing only; no UNet training, clinical improvement or repaired checkpoint.",
+  "script_sha256": "E00F271C6BF0D197ECA5B6D891F7C6EF67DA786FE91E4EEDE15D0056DBAC6A9E"
+}

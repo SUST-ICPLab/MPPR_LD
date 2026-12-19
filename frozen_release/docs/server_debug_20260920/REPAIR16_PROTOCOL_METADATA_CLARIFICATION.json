@@ -1,0 +1,20 @@
+{
+  "status": "IMMUTABLE_PROTOCOL_METADATA_CLARIFICATION_NO_TRAINING_OR_GATE_CHANGE",
+  "protocol_sha256": "0994640DF831256C3248DDD36B140ADB6D0F97CCE362BB00B24667CF654DE818",
+  "recorded_utc": "2026-09-22T00:39:02.180666+00:00",
+  "optimizer_note": {
+    "inherited_field": "Original AdamWlr1e-4 wd1e-4 and global gradient clip1 applied in new theta coordinates for inner heads; intensity/outer coordinates unchanged. This changes effective step geometry, weight decay and clipping, not just feature scaling; the earlier raw-gradient preconditioning audit is motivation, not a prediction of actual Adam trajectories.",
+    "scope": "This inherited text describes historical13. For16, explicit gradient_clipping, loss and budget_note plus registered implementation govern: separate core3380/residual676 norm1; extra paired objective; combined norm may reach sqrt2."
+  },
+  "previous_trial_selection_sha256": {
+    "inherited_value": "A110C9E6F421DAAC5A66B65A6E184FE0EB085276FABDB68134825181085C9A97",
+    "actual_referenced_trial": "repair12",
+    "correct_core_reference_trial": "repair13",
+    "correct_core_reference_selection_sha256": "0767AF25E28DA74A946DA6E2C8124C4CA007FFDE7DCEC2DA34EBFA1965DD6C40",
+    "core_reference_protocol_sha256": "C234FB91BDFF73855CCAC975DF74F13373C16DFD987875E3718C7BDA16651DF7"
+  },
+  "original_protocol_unchanged": true,
+  "training_implementation_unchanged": true,
+  "quality_gates_unchanged": true,
+  "impact": "Description and inherited selection-pointer ambiguity only. Correct13 protocol and input-matrix identity were checked before training. No result-based training or threshold change; original records retained."
+}

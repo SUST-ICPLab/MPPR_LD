@@ -1,0 +1,111 @@
+{
+  "status": "INDEPENDENT_RECORD_RECOMPUTATION_PASS_NOT_FULL_GOAL_COMPLETION",
+  "n_audit_sources": 12,
+  "seed": 20260921,
+  "protocol_sha256": "5F0E6036E1AA24D7A6913FD2634BCCA946AF532842D3D1980F63C40B23757ACB",
+  "original_values": {
+    "boundary_vs_B0": 0.7372931522033508,
+    "boundary_vs_B1": 0.9179378159434798,
+    "global_vs_B0": 0.9074652778020185,
+    "lesion_vs_B0": 1.0,
+    "interior_vs_B0": 1.0,
+    "boundary_p90_vs_B0": 0.7655455767244673,
+    "generated_boundary_vs_B0": 0.2824018831537131,
+    "generated_support_vs_B0": 0.7828641532971679,
+    "generated_contrast_absolute_change": 0.0,
+    "diversity_ratio": 1.0,
+    "condition_lesion_ratio": 1.0,
+    "condition_outside_ratio": 0.9828679753247552
+  },
+  "expanded_values": {
+    "independent_asd_vox_ratio": 0.9255134116955315,
+    "independent_hd95_vox_ratio": 1.0,
+    "outer_absolute_error_ratio": 0.5604058755228385,
+    "paired_global_l1": {
+      "baseline_max": 0.0307492146333737,
+      "candidate_max": 0.0287624103578829,
+      "failure_threshold_B0_p90": 0.028572855424120622,
+      "baseline_failures": 2,
+      "candidate_failures": 1
+    },
+    "paired_lesion_l1": {
+      "baseline_max": 0.093439596427943,
+      "candidate_max": 0.093439596427943,
+      "failure_threshold_B0_p90": 0.06321042170881475,
+      "baseline_failures": 2,
+      "candidate_failures": 2
+    },
+    "paired_boundary_l1": {
+      "baseline_max": 0.0939704104238166,
+      "candidate_max": 0.0731252918534574,
+      "failure_threshold_B0_p90": 0.07588026715741812,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    },
+    "paired_interior_l1": {
+      "baseline_max": 0.0492385124794325,
+      "candidate_max": 0.0492385124794325,
+      "failure_threshold_B0_p90": 0.04350455778842737,
+      "baseline_failures": 2,
+      "candidate_failures": 2
+    },
+    "generated_independent_asd_vox": {
+      "baseline_max": 0.5742320085077564,
+      "candidate_max": 0.5510560731634175,
+      "failure_threshold_B0_p90": 0.5251099668134164,
+      "baseline_failures": 2,
+      "candidate_failures": 1
+    },
+    "generated_independent_hd95_vox": {
+      "baseline_max": 1.4142135623730951,
+      "candidate_max": 1.4142135623730951,
+      "failure_threshold_B0_p90": 1.3935028842544406,
+      "baseline_failures": 2,
+      "candidate_failures": 2
+    },
+    "generated_outer_absolute_error": {
+      "baseline_max": 0.0746544655309312,
+      "candidate_max": 0.0439874529929263,
+      "failure_threshold_B0_p90": 0.06425739888801889,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    }
+  },
+  "failed_checks": [],
+  "audit_seed_all_gates_pass": true,
+  "full_goal_achieved": false,
+  "whole_diversity_ratio": {
+    "median": 0.9615452289581299,
+    "source_bootstrap_95ci": [
+      0.9599204063415527,
+      0.9644906222820282
+    ],
+    "min": 0.9592310190200806,
+    "max": 0.9697849154472351,
+    "n_sources": 12
+  },
+  "editable_band_diversity_ratio": {
+    "median": 0.8572998344898224,
+    "source_bootstrap_95ci": [
+      0.8507876396179199,
+      0.859658807516098
+    ],
+    "min": 0.8325899243354797,
+    "max": 0.8728818297386169,
+    "n_sources": 12
+  },
+  "source_variant_order_exact": true,
+  "baseline_reference_exact_across_seeds": true,
+  "original_thresholds_unchanged": true,
+  "bounded_training_records_recomputed": true,
+  "outer_input_matrix_provenance_exact": true,
+  "diagnostic_coefficients_used": false,
+  "training_runtime_seconds": 581.0145375728607,
+  "active_constraint_steps": 12,
+  "training_constraint_interval": [
+    0.96,
+    1.04
+  ],
+  "auditor_sha256": "61C2395E6ED870EEF839390EF5584D7D1E7082CCD16A4B2343B33A6F4326883A",
+  "limits": "Original/expanded per-source metrics independently recomputed. Supplemental whole-image statistics rely on the unchanged, identity-checked evaluator. Closed adaptation audit, historically pretrained cases; not expert anatomy or independent generalization. No guarantee that finite AdamW updates follow infinitesimal common descent."
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS_INDEPENDENT_COMMON_DIRECTION_RECOMPUTATION",
+  "seeds": 2,
+  "fit_check": 16,
+  "checks": 484,
+  "analytic_direction_recomputed": true,
+  "solve_common_descent_verified": true,
+  "result_sha256": "6E2F8B26F5F80E6912B35A65FA0A33DBCDEC4A1C50D0DF410576C7D04AEB5644",
+  "protocol_sha256": "043A655F3914454B080FF237271D6BA1B322C1570DFC653AA292D833A130187A",
+  "auditor_sha256": "4485D9ACDE8E0DA077C217A1F0A42D3A28F4B9E0B39B7894A2B647E2F822374B",
+  "limits": "Fixed-fit infinitesimal direction evidence, not a trained candidate, AdamW guarantee or clinical/generalization claim."
+}

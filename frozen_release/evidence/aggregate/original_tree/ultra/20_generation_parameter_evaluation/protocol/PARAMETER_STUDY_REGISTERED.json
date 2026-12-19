@@ -1,0 +1,8 @@
+{
+  "status": "REGISTERED",
+  "protocol": {
+    "path": "code/ultra/20_generation_parameter_evaluation/protocol/STEP20_PARAMETER_STUDY.json",
+    "bytes": 8352,
+    "sha256": "1A00D5D56B6041A49E7DDCFD94D15BCFB01748080CBBB9F72BD12397C3F1E657"
+  }
+}

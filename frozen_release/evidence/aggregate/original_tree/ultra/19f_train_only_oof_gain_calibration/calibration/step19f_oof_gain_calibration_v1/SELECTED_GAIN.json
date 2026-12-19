@@ -1,0 +1,17 @@
+{
+  "status": "CALIBRATION_PASS_READY_FOR_FROZEN_VALIDATION",
+  "selected_gain": 1.0,
+  "selection_summary": "code/ultra/19f_train_only_oof_gain_calibration/calibration/step19f_oof_gain_calibration_v1/step19f_oof_gain_calibration_summary.json",
+  "selection_summary_sha256": "615E3FB67F470EF1528EEB86C9E9A1D00FCC7B0F1FA26F1F45DFB944817C8468",
+  "candidate_gains": [
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "split": "train_only_crossfit_oof",
+  "official_validation_used": false,
+  "validation_tuning_authorized": false,
+  "test_access_authorized": false,
+  "test_used": false
+}

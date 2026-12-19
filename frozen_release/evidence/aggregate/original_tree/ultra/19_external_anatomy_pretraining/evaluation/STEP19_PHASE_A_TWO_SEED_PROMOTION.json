@@ -1,0 +1,61 @@
+{
+  "schema_version": "step19_external_anatomy_v1",
+  "status": "PROMOTED",
+  "decision": "external_anatomy_pretraining_supported",
+  "recorded_utc": "2026-07-29T07:35:54.953467+00:00",
+  "fine_tune_seeds": [
+    20260728,
+    20260729
+  ],
+  "fixed_external_pretrain_checkpoint_sha256": "5FB6DD849F59FE483EBB14ECB1F176E26D13C5591E3FED1DDE990820CB707553",
+  "manifest_sha256": "617DD8BEF07D7D62B3A080A4684CEA21F346F98B5E2A23F1BB4B9CC57F3293C1",
+  "criteria": {
+    "primary": "transfer lesion_l1 lower than scratch in both seeds",
+    "lesion_guardrail": "at least 2/3 lesion endpoints improve in each seed",
+    "global_guardrail": "global_l1 degradation <= 2% in each seed",
+    "anatomy_guardrail": "support_dice decrease <= 0.02 in each seed",
+    "visual_guardrail": "both paired visual gates PASS"
+  },
+  "seed_checks": [
+    {
+      "seed": 20260728,
+      "primary_lesion_l1_improved": true,
+      "lesion_endpoints_improved_count": 3,
+      "at_least_two_of_three_lesion_endpoints_improved": true,
+      "global_l1_relative_change": -0.4580955845359392,
+      "global_l1_degradation_at_most_2_percent": true,
+      "support_dice_change": 0.0012078690218995547,
+      "support_dice_decrease_at_most_0_02": true,
+      "visual_gate_pass": true,
+      "pass": true
+    },
+    {
+      "seed": 20260729,
+      "primary_lesion_l1_improved": true,
+      "lesion_endpoints_improved_count": 3,
+      "at_least_two_of_three_lesion_endpoints_improved": true,
+      "global_l1_relative_change": -0.4883248245496799,
+      "global_l1_degradation_at_most_2_percent": true,
+      "support_dice_change": 0.0014061038033924222,
+      "support_dice_decrease_at_most_0_02": true,
+      "visual_gate_pass": true,
+      "pass": true
+    }
+  ],
+  "evidence": [
+    {
+      "numeric_audit": "code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260728_val/numeric_audit.json",
+      "numeric_audit_sha256": "C7EF8C05AB05A8557111AB31C8B8BDE9CD43377F4C6BC50C35F7232D5FDB05D9",
+      "visual_gate": "code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260728_val/TRANSFER_VISUAL_GATE.json",
+      "visual_gate_sha256": "3060C330DA6D055AF259BA057B366C57CD3F466222F93C0E407FA2EA03BD305E"
+    },
+    {
+      "numeric_audit": "code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260729_val/numeric_audit.json",
+      "numeric_audit_sha256": "E33C0E6AC4E7F82674842DEFC18506B7D119ED76AF2E848D45B4F34661023267",
+      "visual_gate": "code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260729_val/TRANSFER_VISUAL_GATE.json",
+      "visual_gate_sha256": "661A3A4EF21B174FC6C2CCA13854B1C5D3B6BD7F48CBE389BD13CF4B7DF6E7F8"
+    }
+  ],
+  "test_used": false,
+  "next_authorized_step": "design_generative_integration_without_test_access"
+}

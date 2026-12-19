@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "sources": 56,
+  "existing_generated_volumes": 224,
+  "model_hashes": {
+    "autoencoder": {
+      "path": "models/autoencoder.pt",
+      "sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361"
+    },
+    "repair_head": {
+      "path": "models/repair_head.pt",
+      "sha256": "10C882B64CE78A1E717B62374075285B796D918CADE4EFCC96C77287B7F74F96"
+    },
+    "stage1_seed20260724": {
+      "path": "models/stage1_seed20260724.pt",
+      "sha256": "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89"
+    },
+    "stage1_seed20260725": {
+      "path": "models/stage1_seed20260725.pt",
+      "sha256": "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06"
+    },
+    "stage2_seed20260727": {
+      "path": "models/stage2_seed20260727.pt",
+      "sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD"
+    }
+  },
+  "locked_test_used": false,
+  "new_random_samples": 0
+}

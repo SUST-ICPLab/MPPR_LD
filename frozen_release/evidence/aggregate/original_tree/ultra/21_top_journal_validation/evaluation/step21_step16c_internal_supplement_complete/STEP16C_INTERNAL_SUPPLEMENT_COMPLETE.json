@@ -1,0 +1,750 @@
+{
+  "status": "COMPLETE_STEP16C_INTERNAL_SUPPLEMENT_EXTERNAL_EXPERT_EXCLUDED",
+  "generator_under_evaluation": {
+    "name": "Step16C Stage2",
+    "stage1_training_seeds": [
+      20260724,
+      20260725
+    ],
+    "stage2_selected_training_seed": 20260727,
+    "stage1_checkpoints": [
+      "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89",
+      "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06"
+    ],
+    "stage2_checkpoint_sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD",
+    "stage2_checkpoint": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_bc40_seed20260727/checkpoints/best.pt",
+    "sampling_candidate": {
+      "candidate_id": "baseline",
+      "stage1_ddim_steps": 100,
+      "stage1_guidance_scale": 1.5,
+      "stage2_ddim_steps": 100,
+      "stage2_guidance_scale": 1.0
+    }
+  },
+  "decoder_used_for_step20_images": {
+    "path": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64/best.pt",
+    "sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361"
+  },
+  "evaluation_encoder_role": {
+    "role": "frozen learned medical feature sensitivity analysis only",
+    "not_generator": true,
+    "checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt"
+  },
+  "completed_results": {
+    "scope": {
+      "status": "PASS_STEP16C_GENERATOR_SCOPE_BOUND",
+      "generator_under_evaluation": {
+        "name": "Step16C Stage2",
+        "stage1_training_seeds": [
+          20260724,
+          20260725
+        ],
+        "stage2_selected_training_seed": 20260727,
+        "stage1_checkpoints": [
+          "C2EB3EB1C1E4DB34900E949FD257CD8C9C5415DE5E4C1F8FC33E49F3A925BC89",
+          "18CDA79964B6D3AE47A6C4BBE8BF4097775E98216008C4A3F9D532D50236EE06"
+        ],
+        "stage2_checkpoint_sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD",
+        "stage2_checkpoint": "code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_bc40_seed20260727/checkpoints/best.pt",
+        "sampling_candidate": null
+      },
+      "decoder_used_for_step20_images": {
+        "path": "code/ultra/14d_64_latent_autoencoder/outputs/step14d_highres_c2_s64/best.pt",
+        "sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361"
+      },
+      "synthetic_manifest": {
+        "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/FINAL_DATASET_MANIFEST.csv",
+        "sha256": "ADFFBC83007799D2EC15CEDD1D0D259DC4AABD523DB251637DA97FE6AFF1D263",
+        "rows": 224,
+        "source_subjects": 56
+      },
+      "evaluation_encoder": {
+        "role": "frozen learned medical feature sensitivity analysis only",
+        "not_generator": true,
+        "checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt"
+      },
+      "test_accessed": false,
+      "claim_boundary": "All Step21 metrics evaluate Step16C generated images. The Step19B/Step14C encoder is an evaluator representation, not the generator under evaluation."
+    },
+    "manifest": {
+      "status": "PASS_INTERNAL_TRAIN_VAL_LOCKED_TEST_EXCLUDED",
+      "counts": {
+        "train": 56,
+        "val": 10
+      },
+      "total": 66,
+      "test_rows_written": 0,
+      "source_split_manifest": "code/ultra/18_downstream_validation/datasets/step18_split_final/holdout/subject_split.csv",
+      "manifest_sha256": "5262C52D2039F88784909D38E23BB48116222DBE370C6B40EEDAC4C19889D11B",
+      "scope": "internal privacy/distribution sensitivity analysis only; not external generalization"
+    },
+    "numeric": {
+      "status": "PASS_NUMERIC_REQUIRES_VISUAL_REVIEW",
+      "samples": 224,
+      "errors": [],
+      "paired_metrics_authorized": false,
+      "note": "This audit does not prove realism and does not use random-generation paired MAE/PSNR/SSIM."
+    },
+    "proxy_distribution": {
+      "status": "PASS_PROXY_METRICS_REQUIRES_EXPERT_REVIEW",
+      "n_real": 56,
+      "n_synthetic": 112,
+      "feature_dim": 547,
+      "feature_definition": "deterministic pooled voxel/histogram/gradient proxy; not a clinical embedding",
+      "fid_proxy": 239.01144162918462,
+      "mmd_rbf_proxy": 0.2446696853483079,
+      "nearest_real_to_synthetic_median": 4.35333449049721,
+      "nearest_synthetic_to_real_median": 5.160363967007033,
+      "real_diversity_median": 19.7936334196228,
+      "synthetic_diversity_median": 12.10972763388618,
+      "paired_metrics_authorized": false,
+      "warning": "For a top-journal claim, repeat with a frozen 3D medical/self-supervised encoder and report this proxy as sensitivity analysis."
+    },
+    "counterfactual": {
+      "status": "PASS_NUMERIC_REQUIRES_EXPERT_INTERPRETATION",
+      "pairs": 112,
+      "unique_sources": 56,
+      "bootstrap_repeats": 10000,
+      "lesion_abs_delta_median": 0.10240282540745069,
+      "lesion_abs_delta_median_ci95": [
+        0.09849778023270833,
+        0.1087406632298013
+      ],
+      "outside_abs_delta_median": 0.0016710829913438342,
+      "outside_abs_delta_median_ci95": [
+        0.0011827974934236361,
+        0.0022994433961872982
+      ],
+      "condition_response_ratio_median": 58.80541587240437,
+      "condition_response_ratio_median_ci95": [
+        39.903203784295094,
+        95.87650768499346
+      ],
+      "fraction_response_ratio_gt_1": 1.0,
+      "fraction_response_ratio_gt_2": 1.0,
+      "annotation_semantics": "conditioning mask, not model-predicted segmentation",
+      "claim_boundary": "Measures counterfactual localization only; does not establish lesion realism or segmentation accuracy."
+    },
+    "medical_distribution": {
+      "status": "PASS_LEARNED_MEDICAL_SENSITIVITY_REQUIRES_INTERPRETATION",
+      "analysis_unit": "56 source-subject centroids; two variants averaged within each source",
+      "n_real_train": 56,
+      "n_real_val_encoded_for_internal_privacy_only": 10,
+      "n_synthetic": 112,
+      "n_synthetic_sources": 56,
+      "feature_definition": "deterministic mu from frozen Step19B/Step14C 3D ADC autoencoder; 4x4x4 adaptive pooling plus latent moments; real-train z-score and real-train PCA",
+      "projected_feature_dim": 32,
+      "checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+      "checkpoint_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+      "encoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+      "primary_source_clustered": {
+        "fid3d": 21.47475471242119,
+        "kid3d": 9.957438726792752,
+        "mmd_rbf": 0.01913603806435904,
+        "precision": 1.0,
+        "recall": 1.0,
+        "density": 0.9642857142857142,
+        "coverage": 1.0,
+        "real_diversity_median": 15.027518281080077,
+        "synthetic_diversity_median": 16.204442969790612,
+        "synthetic_to_real_diversity_ratio": 1.0783179675244385
+      },
+      "primary_case_clustered_ci95": {
+        "fid3d_ci95": [
+          16.253606281431566,
+          29.017762573091268
+        ],
+        "kid3d_ci95": [
+          -6.093511660208279,
+          33.957636272350285
+        ],
+        "mmd_rbf_ci95": [
+          0.008486578972688197,
+          0.03638465920629681
+        ],
+        "diversity_ratio_ci95": [
+          1.0310679795995856,
+          1.1259610998707639
+        ]
+      },
+      "secondary_all_variants_descriptive_only": {
+        "fid3d": 21.40552997268088,
+        "kid3d": 16.24279521338621,
+        "mmd_rbf": 0.022725787513160123,
+        "precision": 1.0,
+        "recall": 1.0,
+        "density": 0.9428571428571428,
+        "coverage": 1.0,
+        "real_diversity_median": 15.027518281080077,
+        "synthetic_diversity_median": 16.237258706584132,
+        "synthetic_to_real_diversity_ratio": 1.080501677181597
+      },
+      "bootstrap_repeats": 1000,
+      "test_accessed": false,
+      "claim_boundary": "The encoder is medical and frozen but belongs to the generation pipeline. These are learned-feature sensitivity metrics, not independent foundation-encoder validation or clinical realism proof."
+    },
+    "morphology": {
+      "status": "PASS_STEP16C_SUPPORT_AUDIT_REQUIRES_ANATOMICAL_INTERPRETATION",
+      "version": 2,
+      "n_real_train": 56,
+      "n_synthetic": 112,
+      "n_synthetic_sources": 56,
+      "analysis_unit": "source subject; two synthetic variants summarized by within-source median",
+      "support_definition": "Step16C frozen processed_image_anatomical_support_hist4096_v1; topology and shape on largest 26-connected component",
+      "support_threshold_fraction": 0.01,
+      "real_support_contract_recompute_max_abs": 8.326672684688674e-17,
+      "metrics": [
+        "support_volume_fraction",
+        "component_count_ge_min",
+        "largest_component_ratio",
+        "euler_characteristic",
+        "surface_area_proxy",
+        "compactness",
+        "left_right_symmetry_dice",
+        "center_of_mass_shift"
+      ],
+      "bootstrap_repeats": 10000,
+      "multiple_testing": "Holm adjustment across eight prespecified global-support metrics",
+      "test_accessed": false,
+      "segmentation_model_used": false,
+      "supersedes": "step21_morphology_topology (invalid obsolete >-0.95 support rule)",
+      "claim_boundary": "All morphology metrics evaluate Step16C generated images. The support mask is a frozen conditioning/evaluation support rule, not a model-predicted segmentation.",
+      "generator_under_evaluation": "Step16C Stage2"
+    },
+    "privacy": {
+      "status": "PASS_INTERNAL_SCREEN_REQUIRES_PRIVACY_INTERPRETATION",
+      "real_manifest_sha256": "5262C52D2039F88784909D38E23BB48116222DBE370C6B40EEDAC4C19889D11B",
+      "learned_features_sha256": "AF4713C71A7602D6234709542AF484EA9E62D1A112502DDE2576A2137FE67980",
+      "exact_image_hash_matches": 0,
+      "feature_spaces": [
+        {
+          "feature_space": "pooled_voxel_proxy",
+          "n_synthetic": 112,
+          "n_train": 56,
+          "n_val": 10,
+          "source_distance_median": 20.2367469480929,
+          "nearest_non_source_train_distance_median": 21.43008329311789,
+          "nearest_val_distance_median": 24.2213523003175,
+          "source_to_other_distance_ratio_median": 0.9710711237246105,
+          "source_is_nearest_train_fraction": 0.5267857142857143,
+          "matched_train_subset_size": 10,
+          "matched_non_source_train_nearest_median_ci95": [
+            24.286780247415404,
+            25.606231944626625
+          ],
+          "validation_nearest_median_ci95": [
+            24.2213523003175,
+            24.2213523003175
+          ],
+          "matched_distance_attack_auc_median": 0.5195711096938775,
+          "matched_distance_attack_auc_ci95": [
+            0.4911491549744898,
+            0.5503846460459183
+          ]
+        },
+        {
+          "feature_space": "frozen_medical_ae",
+          "n_synthetic": 112,
+          "n_train": 56,
+          "n_val": 10,
+          "source_distance_median": 4.4855257221740725,
+          "nearest_non_source_train_distance_median": 7.37338918315819,
+          "nearest_val_distance_median": 9.799924291543318,
+          "source_to_other_distance_ratio_median": 0.655093844438768,
+          "source_is_nearest_train_fraction": 0.8571428571428571,
+          "matched_train_subset_size": 10,
+          "matched_non_source_train_nearest_median_ci95": [
+            9.061031691468376,
+            10.079456571537948
+          ],
+          "validation_nearest_median_ci95": [
+            9.799924291543318,
+            9.799924291543318
+          ],
+          "matched_distance_attack_auc_median": 0.5011957908163265,
+          "matched_distance_attack_auc_ci95": [
+            0.46938775510204084,
+            0.5311862244897958
+          ]
+        }
+      ],
+      "subsample_repeats": 2000,
+      "test_accessed": false,
+      "external_data_used": false,
+      "claim_boundary": "This is an internal memorization screen, not a formal membership-inference benchmark or differential-privacy guarantee. Generated samples exist only for train sources, so heldout-conditioned attack calibration is unavailable. Train subsets exclude the known source and are size-matched to validation."
+    },
+    "stability": {
+      "status": "PASS_TWO_VARIANT_STABILITY_REQUIRES_INTERPRETATION",
+      "n_sources": 56,
+      "variants_per_source": 2,
+      "analysis_unit": "source subject",
+      "relative_difference_definition": "2*abs(v0-v1)/(abs(v0)+abs(v1))",
+      "summary": {
+        "learned_feature_l2": {
+          "median": 1.8001101498732066,
+          "iqr": [
+            1.4513606742712497,
+            2.2783728409330095
+          ],
+          "median_ci95": [
+            1.6286463850183166,
+            1.913669512717042
+          ],
+          "maximum_worst_case": 3.424104621410736
+        },
+        "intensity_mean_absdiff": {
+          "median": 0.004311914646533785,
+          "iqr": [
+            0.001803942068047834,
+            0.015834610002001384
+          ],
+          "median_ci95": [
+            0.0023999005319317313,
+            0.0078432786226868
+          ],
+          "maximum_worst_case": 0.07394019780215222
+        },
+        "intensity_mean_symmetric_relative_diff": {
+          "median": 0.013214228799622347,
+          "iqr": [
+            0.006076452691975463,
+            0.04694930383738117
+          ],
+          "median_ci95": [
+            0.009423543165848008,
+            0.030950138877949118
+          ],
+          "maximum_worst_case": 0.18753734898226077
+        },
+        "intensity_std_absdiff": {
+          "median": 0.0030786468408508516,
+          "iqr": [
+            0.0013124313425453005,
+            0.004700691268074569
+          ],
+          "median_ci95": [
+            0.00227547269385478,
+            0.0038294404137923853
+          ],
+          "maximum_worst_case": 0.027707496973069734
+        },
+        "intensity_std_symmetric_relative_diff": {
+          "median": 0.009534538755282818,
+          "iqr": [
+            0.004074133135688104,
+            0.0156348598624017
+          ],
+          "median_ci95": [
+            0.006863819960625638,
+            0.012359322984511945
+          ],
+          "maximum_worst_case": 0.10519672977749762
+        },
+        "gradient_energy_absdiff": {
+          "median": 0.0007344273884774648,
+          "iqr": [
+            0.00034220955268409684,
+            0.0021401468114764736
+          ],
+          "median_ci95": [
+            0.0005203097906468848,
+            0.0014293771534226313
+          ],
+          "maximum_worst_case": 0.012033327845291701
+        },
+        "gradient_energy_symmetric_relative_diff": {
+          "median": 0.019859806896833726,
+          "iqr": [
+            0.009296003904755204,
+            0.03854588637079586
+          ],
+          "median_ci95": [
+            0.012751835147293049,
+            0.028727484797102364
+          ],
+          "maximum_worst_case": 0.22856081723305488
+        },
+        "support_volume_fraction_absdiff": {
+          "median": 0.009530782699585016,
+          "iqr": [
+            0.003612995147705092,
+            0.014102458953857436
+          ],
+          "median_ci95": [
+            0.006690740585327121,
+            0.010724306106567383
+          ],
+          "maximum_worst_case": 0.027584552764892523
+        },
+        "support_volume_fraction_symmetric_relative_diff": {
+          "median": 0.020397841673215192,
+          "iqr": [
+            0.008247825772659477,
+            0.030533130829216142
+          ],
+          "median_ci95": [
+            0.01668362010917041,
+            0.024474592937294606
+          ],
+          "maximum_worst_case": 0.07874432407308112
+        },
+        "largest_component_ratio_absdiff": {
+          "median": 0.0012423651779302491,
+          "iqr": [
+            0.0005078125767491726,
+            0.0031076635855893375
+          ],
+          "median_ci95": [
+            0.0008578504598557024,
+            0.0019738754269974512
+          ],
+          "maximum_worst_case": 0.476591590978527
+        },
+        "largest_component_ratio_symmetric_relative_diff": {
+          "median": 0.0012476594325808036,
+          "iqr": [
+            0.0005088092987786269,
+            0.0031839212762327642
+          ],
+          "median_ci95": [
+            0.000848894357285896,
+            0.001980265399827613
+          ],
+          "maximum_worst_case": 0.6265730828984818
+        },
+        "euler_characteristic_absdiff": {
+          "median": 22.5,
+          "iqr": [
+            10.75,
+            34.0
+          ],
+          "median_ci95": [
+            14.5,
+            28.5
+          ],
+          "maximum_worst_case": 147.0
+        },
+        "euler_characteristic_symmetric_relative_diff": {
+          "median": 0.12582447892931667,
+          "iqr": [
+            0.0725532671602703,
+            0.29870877721423666
+          ],
+          "median_ci95": [
+            0.11606501436781609,
+            0.18265937096845947
+          ],
+          "maximum_worst_case": 1.937007874015748
+        },
+        "compactness_absdiff": {
+          "median": 0.0012025731355394505,
+          "iqr": [
+            0.0006104239336924247,
+            0.00305862988600765
+          ],
+          "median_ci95": [
+            0.0010039898991534499,
+            0.0021347987937547497
+          ],
+          "maximum_worst_case": 0.0668933311183465
+        },
+        "compactness_symmetric_relative_diff": {
+          "median": 0.08559328494669279,
+          "iqr": [
+            0.033957046900596394,
+            0.1510628922579427
+          ],
+          "median_ci95": [
+            0.04841737881571001,
+            0.1064696010185943
+          ],
+          "maximum_worst_case": 1.27945270140052
+        },
+        "left_right_symmetry_dice_absdiff": {
+          "median": 0.00866261757036918,
+          "iqr": [
+            0.003067237475504775,
+            0.012641033870610885
+          ],
+          "median_ci95": [
+            0.0040641237680273945,
+            0.010371964976592152
+          ],
+          "maximum_worst_case": 0.058178654128519636
+        },
+        "left_right_symmetry_dice_symmetric_relative_diff": {
+          "median": 0.00952961501721768,
+          "iqr": [
+            0.003441018641069884,
+            0.014582321335061646
+          ],
+          "median_ci95": [
+            0.004538134052009014,
+            0.011389338942054971
+          ],
+          "maximum_worst_case": 0.06132740752133836
+        },
+        "center_of_mass_shift_absdiff": {
+          "median": 0.0032270872246902473,
+          "iqr": [
+            0.0015610979640151975,
+            0.0061790042031097
+          ],
+          "median_ci95": [
+            0.0025222214806944468,
+            0.004302651066336299
+          ],
+          "maximum_worst_case": 0.032846920987640804
+        },
+        "center_of_mass_shift_symmetric_relative_diff": {
+          "median": 0.07199204287060715,
+          "iqr": [
+            0.03952403175210979,
+            0.18808940206446845
+          ],
+          "median_ci95": [
+            0.054633791315101835,
+            0.10516486370036768
+          ],
+          "maximum_worst_case": 1.4803054102797484
+        },
+        "lesion_abs_delta_absdiff": {
+          "median": 0.008694727994694555,
+          "iqr": [
+            0.0037110071289008575,
+            0.01887918132524292
+          ],
+          "median_ci95": [
+            0.005289880816675835,
+            0.01498438492982835
+          ],
+          "maximum_worst_case": 0.04692431144284771
+        },
+        "lesion_abs_delta_symmetric_relative_diff": {
+          "median": 0.07618746694933179,
+          "iqr": [
+            0.037536403144418626,
+            0.1794438394444343
+          ],
+          "median_ci95": [
+            0.05492064233553681,
+            0.11649839218742147
+          ],
+          "maximum_worst_case": 0.39900146593957764
+        },
+        "outside_abs_delta_absdiff": {
+          "median": 0.00010683206184940023,
+          "iqr": [
+            4.341838770054998e-05,
+            0.0003207600866699761
+          ],
+          "median_ci95": [
+            6.770057378775003e-05,
+            0.00021077030761070003
+          ],
+          "maximum_worst_case": 0.0013721815325657
+        },
+        "outside_abs_delta_symmetric_relative_diff": {
+          "median": 0.06472007680092753,
+          "iqr": [
+            0.031020282195772467,
+            0.12314313053902076
+          ],
+          "median_ci95": [
+            0.04836373566819119,
+            0.09008771560873498
+          ],
+          "maximum_worst_case": 0.4964815341423198
+        },
+        "condition_response_ratio_absdiff": {
+          "median": 7.5690604137880975,
+          "iqr": [
+            1.0411827814646728,
+            34.12585981583351
+          ],
+          "median_ci95": [
+            2.5718793126561383,
+            12.566219808845396
+          ],
+          "maximum_worst_case": 178.34085405885634
+        },
+        "condition_response_ratio_symmetric_relative_diff": {
+          "median": 0.09623517642295965,
+          "iqr": [
+            0.04822333696533358,
+            0.19696100172036507
+          ],
+          "median_ci95": [
+            0.07676658398510489,
+            0.17877444331697906
+          ],
+          "maximum_worst_case": 0.7683481417411513
+        },
+        "global_abs_delta_absdiff": {
+          "median": 0.0001050514223213,
+          "iqr": [
+            4.443377221275003e-05,
+            0.0002945266632403999
+          ],
+          "median_ci95": [
+            6.178457344715007e-05,
+            0.00018794825480809965
+          ],
+          "maximum_worst_case": 0.0039728911519714034
+        },
+        "global_abs_delta_symmetric_relative_diff": {
+          "median": 0.06342027375384661,
+          "iqr": [
+            0.028340150139820774,
+            0.13275811929990555
+          ],
+          "median_ci95": [
+            0.041624395158471265,
+            0.08722466513720002
+          ],
+          "maximum_worst_case": 0.4594693370375593
+        }
+      },
+      "bootstrap_repeats": 10000,
+      "test_accessed": false,
+      "claim_boundary": "Only two variants are available per source. Results quantify two-variant repeatability and must not be described as broad 5-10 seed robustness."
+    }
+  },
+  "morphology_comparison": [
+    {
+      "metric": "support_volume_fraction",
+      "real_median": "0.25069165229797363",
+      "synthetic_source_median": "0.44785046577453613",
+      "paired_median_difference": "0.21399641036987305",
+      "paired_median_difference_ci95_low": "0.18716907501220703",
+      "paired_median_difference_ci95_high": "0.2297574281692505",
+      "wasserstein_distance": "0.18699866533279422",
+      "standardized_mean_difference": "3.0828322960652654",
+      "wilcoxon_p": "7.547498213151496e-11",
+      "holm_adjusted_p": "6.036910671558032e-10"
+    },
+    {
+      "metric": "component_count_ge_min",
+      "real_median": "3.0",
+      "synthetic_source_median": "7.25",
+      "paired_median_difference": "2.75",
+      "paired_median_difference_ci95_low": "2.0",
+      "paired_median_difference_ci95_high": "5.75",
+      "wasserstein_distance": "3.973214285714286",
+      "standardized_mean_difference": "1.1070234648356958",
+      "wilcoxon_p": "1.1366822717322434e-07",
+      "holm_adjusted_p": "5.683411358661216e-07"
+    },
+    {
+      "metric": "largest_component_ratio",
+      "real_median": "0.9983916974516447",
+      "synthetic_source_median": "0.9976539548517374",
+      "paired_median_difference": "-0.0006031116380925683",
+      "paired_median_difference_ci95_low": "-0.0008630078986675005",
+      "paired_median_difference_ci95_high": "-1.882593762442264e-05",
+      "wasserstein_distance": "0.028793151478165302",
+      "standardized_mean_difference": "-0.4421199988598069",
+      "wilcoxon_p": "0.0640749247305605",
+      "holm_adjusted_p": "0.0640749247305605"
+    },
+    {
+      "metric": "euler_characteristic",
+      "real_median": "-1846.5",
+      "synthetic_source_median": "-146.75",
+      "paired_median_difference": "1715.75",
+      "paired_median_difference_ci95_low": "1285.0",
+      "paired_median_difference_ci95_high": "2153.5",
+      "wasserstein_distance": "1888.9285714285716",
+      "standardized_mean_difference": "2.7686551852670096",
+      "wilcoxon_p": "7.54613833944754e-11",
+      "holm_adjusted_p": "6.036910671558032e-10"
+    },
+    {
+      "metric": "surface_area_proxy",
+      "real_median": "134849.0",
+      "synthetic_source_median": "169613.0",
+      "paired_median_difference": "42111.5",
+      "paired_median_difference_ci95_low": "36679.5",
+      "paired_median_difference_ci95_high": "48441.5",
+      "wasserstein_distance": "41585.94642857143",
+      "standardized_mean_difference": "1.2127947755835504",
+      "wilcoxon_p": "1.197036161641241e-07",
+      "holm_adjusted_p": "5.683411358661216e-07"
+    },
+    {
+      "metric": "compactness",
+      "real_median": "0.011726083659114997",
+      "synthetic_source_median": "0.021038780914269938",
+      "paired_median_difference": "0.008379634754729345",
+      "paired_median_difference_ci95_low": "0.003115088021041122",
+      "paired_median_difference_ci95_high": "0.00955028312327401",
+      "wasserstein_distance": "0.009550911190229681",
+      "standardized_mean_difference": "0.989967963131933",
+      "wilcoxon_p": "2.7625849784053977e-07",
+      "holm_adjusted_p": "8.287754935216193e-07"
+    },
+    {
+      "metric": "left_right_symmetry_dice",
+      "real_median": "0.8816061806402407",
+      "synthetic_source_median": "0.9090120334549385",
+      "paired_median_difference": "0.02968965586815181",
+      "paired_median_difference_ci95_low": "0.018704201566448142",
+      "paired_median_difference_ci95_high": "0.0354078689588363",
+      "wasserstein_distance": "0.03015780976179202",
+      "standardized_mean_difference": "0.6941499384337871",
+      "wilcoxon_p": "1.5512107723617993e-06",
+      "holm_adjusted_p": "3.1024215447235986e-06"
+    },
+    {
+      "metric": "center_of_mass_shift",
+      "real_median": "0.07177347164418166",
+      "synthetic_source_median": "0.03904435594141992",
+      "paired_median_difference": "-0.02839691714649359",
+      "paired_median_difference_ci95_low": "-0.03180347556279372",
+      "paired_median_difference_ci95_high": "-0.01995673528190883",
+      "wasserstein_distance": "0.027137536430163162",
+      "standardized_mean_difference": "-0.9308675889666504",
+      "wilcoxon_p": "1.691748312076653e-10",
+      "holm_adjusted_p": "1.0150489872459919e-09"
+    }
+  ],
+  "two_variant_worst_sources": {
+    "intensity_mean_symmetric_relative_diff": {
+      "source_subject_id": "439",
+      "value": 0.18753734898226077
+    },
+    "gradient_energy_symmetric_relative_diff": {
+      "source_subject_id": "439",
+      "value": 0.22856081723305488
+    },
+    "largest_component_ratio_symmetric_relative_diff": {
+      "source_subject_id": "263",
+      "value": 0.6265730828984818
+    },
+    "euler_characteristic_symmetric_relative_diff": {
+      "source_subject_id": "309",
+      "value": 1.937007874015748
+    },
+    "compactness_symmetric_relative_diff": {
+      "source_subject_id": "378",
+      "value": 1.27945270140052
+    },
+    "center_of_mass_shift_symmetric_relative_diff": {
+      "source_subject_id": "309",
+      "value": 1.4803054102797484
+    },
+    "condition_response_ratio_symmetric_relative_diff": {
+      "source_subject_id": "355",
+      "value": 0.7683481417411513
+    }
+  },
+  "explicitly_not_performed": [
+    "independent external generalization",
+    "expert blinded review",
+    "downstream segmentation",
+    "additional generator training, epochs, seeds, or retuning",
+    "BONBID test reuse"
+  ],
+  "test_accessed_in_step21": false,
+  "production_conclusion": "Step16C Stage2 remains the successful and frozen final generator."
+}

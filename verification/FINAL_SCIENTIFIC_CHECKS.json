@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "sources": 56,
+  "final_generated_volumes": 224,
+  "baseline_generated_volumes": 224,
+  "paired_reconstructions": 112,
+  "reference_volumes": 168,
+  "export_manifest_hashes_match": true,
+  "all_source_supports_match_frozen_generator_conditions": true,
+  "tune_and_audit_diversity_match_accepted_records": true,
+  "new_random_samples": 0,
+  "locked_test_used": false,
+  "scope": "Internal source-assisted engineering and package correctness, not clinical validation"
+}

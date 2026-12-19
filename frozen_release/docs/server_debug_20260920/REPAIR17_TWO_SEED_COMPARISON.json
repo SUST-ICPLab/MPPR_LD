@@ -1,0 +1,88 @@
+{
+  "status": "DESCRIPTIVE_TWO_SEED_COMPARISON_NO_SELECTION",
+  "n_sources": 12,
+  "protocol_sha256": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+  "verification_sha256": {
+    "20260920": "2C38F71D7E35E56FE2A0D6BEBD04F3471D4E6449D57017081E2FC673B8EA2108",
+    "20260921": "39A522FF3824AD30268A9574039354843DE9ACCDB1DDFDE64DAC1DEF8C123061"
+  },
+  "comparisons": {
+    "paired": {
+      "B0": {
+        "global_l1": {
+          "second_over_first_median_ratio": 1.0,
+          "second_better": 0,
+          "second_worse": 0
+        },
+        "boundary_l1": {
+          "second_over_first_median_ratio": 1.0,
+          "second_better": 0,
+          "second_worse": 0
+        }
+      },
+      "B1_original": {
+        "global_l1": {
+          "second_over_first_median_ratio": 0.9934090501851167,
+          "second_better": 8,
+          "second_worse": 4
+        },
+        "boundary_l1": {
+          "second_over_first_median_ratio": 0.9792666319893493,
+          "second_better": 8,
+          "second_worse": 4
+        }
+      },
+      "B3_boundary": {
+        "global_l1": {
+          "second_over_first_median_ratio": 1.0118417941128781,
+          "second_better": 0,
+          "second_worse": 12
+        },
+        "boundary_l1": {
+          "second_over_first_median_ratio": 1.0351586881621397,
+          "second_better": 0,
+          "second_worse": 12
+        }
+      }
+    },
+    "generated": {
+      "B0": {
+        "independent_asd_vox": {
+          "second_over_first_median_ratio": 1.0,
+          "second_better": 0,
+          "second_worse": 0
+        },
+        "outer_absolute_error": {
+          "second_over_first_median_ratio": 1.0,
+          "second_better": 0,
+          "second_worse": 0
+        }
+      },
+      "B1_original": {
+        "independent_asd_vox": {
+          "second_over_first_median_ratio": 1.010241113208678,
+          "second_better": 1,
+          "second_worse": 11
+        },
+        "outer_absolute_error": {
+          "second_over_first_median_ratio": 0.9961392609438495,
+          "second_better": 7,
+          "second_worse": 5
+        }
+      },
+      "B3_boundary": {
+        "independent_asd_vox": {
+          "second_over_first_median_ratio": 0.9985204946397178,
+          "second_better": 10,
+          "second_worse": 2
+        },
+        "outer_absolute_error": {
+          "second_over_first_median_ratio": 1.0792816885240644,
+          "second_better": 1,
+          "second_worse": 11
+        }
+      }
+    }
+  },
+  "limits": "Same adaptive tune cases, candidate compared to its separately trained matched control for each seed. No independent generalization or optimizer-causality claim."
+}

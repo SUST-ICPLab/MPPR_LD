@@ -1,0 +1,368 @@
+{
+  "status": "FIT_ONLY_DIAGNOSTIC_NOT_CANDIDATE",
+  "n_fit_sources": 8,
+  "generated_variants_per_source": 1,
+  "metrics": {
+    "paired_baseline_asd": {
+      "median": 0.17929089946673513,
+      "min": 0.15237427448074722,
+      "max": 2.386879497209752
+    },
+    "paired_candidate_asd_ratio": {
+      "median": 0.8552239030791356,
+      "min": 0.8262355157111221,
+      "max": 0.9931904674965719
+    },
+    "paired_candidate_frozen_B0_threshold_asd_ratio": {
+      "median": 0.8552239030791356,
+      "min": 0.8262355157111221,
+      "max": 0.9931904674965719
+    },
+    "paired_otsu_threshold_change": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "paired_B0_threshold_vs_reference": {
+      "median": 0.0,
+      "min": -0.015625,
+      "max": 0.015625
+    },
+    "paired_support_threshold_change": {
+      "median": 0.00016675293445588858,
+      "min": 3.0739307403580135e-05,
+      "max": 0.0002133560180664247
+    },
+    "paired_support_baseline_delta": {
+      "median": 0.018845558166503906,
+      "min": 0.0030274391174316406,
+      "max": 0.026179790496826172
+    },
+    "paired_support_candidate_delta": {
+      "median": 0.023457050323486328,
+      "min": 0.006604194641113281,
+      "max": 0.02787160873413086
+    },
+    "paired_support_frozen_B0_threshold_delta": {
+      "median": 0.023531198501586914,
+      "min": 0.006855964660644531,
+      "max": 0.028009414672851562
+    },
+    "paired_candidate_boundary_l1_ratio": {
+      "median": 0.843426037526208,
+      "min": 0.737950227766349,
+      "max": 0.8849957129827406
+    },
+    "generated_baseline_asd": {
+      "median": 0.4672639760190175,
+      "min": 0.3984405158319412,
+      "max": 1.5742513908836075
+    },
+    "generated_candidate_asd_ratio": {
+      "median": 0.9689366723831992,
+      "min": 0.9645618965655338,
+      "max": 0.9906082272520745
+    },
+    "generated_candidate_frozen_B0_threshold_asd_ratio": {
+      "median": 0.9705498919566109,
+      "min": 0.9645618965655338,
+      "max": 0.9906082272520745
+    },
+    "generated_otsu_threshold_change": {
+      "median": 0.0,
+      "min": 0.0,
+      "max": 0.0078125
+    },
+    "generated_B0_threshold_vs_reference": {
+      "median": 0.0078125,
+      "min": -0.0234375,
+      "max": 0.0234375
+    },
+    "generated_support_threshold_change": {
+      "median": 0.000177846550941484,
+      "min": -0.0003101634979247869,
+      "max": 0.0008959627151489437
+    },
+    "generated_support_baseline_delta": {
+      "median": 0.03178977966308594,
+      "min": 0.00020170211791992188,
+      "max": 0.04144620895385742
+    },
+    "generated_support_candidate_delta": {
+      "median": 0.032755136489868164,
+      "min": 0.0004496574401855469,
+      "max": 0.04493379592895508
+    },
+    "generated_support_frozen_B0_threshold_delta": {
+      "median": 0.03495359420776367,
+      "min": 0.0012183189392089844,
+      "max": 0.046239376068115234
+    },
+    "generated_candidate_boundary_l1_ratio": {
+      "median": 0.9043966492075304,
+      "min": 0.8607805292608303,
+      "max": 0.9215223066739819
+    }
+  },
+  "normal_shift_summaries": {
+    "-1.0": {
+      "paired_boundary_l1": {
+        "median": 0.09568166863067462,
+        "min": 0.07236422839279631,
+        "max": 0.10337273743378729
+      },
+      "paired_boundary_l1_ratio": {
+        "median": 1.037305463652202,
+        "min": 0.9895818694878116,
+        "max": 1.2470309726102355
+      },
+      "paired_asd_ratio": {
+        "median": 1.028932845828641,
+        "min": 0.9125913969332023,
+        "max": 1.173338401356777
+      },
+      "generated_boundary_l1": {
+        "median": 0.15000878470789603,
+        "min": 0.1039427268664839,
+        "max": 0.160232917570721
+      },
+      "generated_boundary_l1_ratio": {
+        "median": 1.0005492206205122,
+        "min": 0.9683660576130155,
+        "max": 1.0437672780246139
+      },
+      "generated_asd_ratio": {
+        "median": 0.9959015899569474,
+        "min": 0.9684927313601118,
+        "max": 1.070217156025752
+      }
+    },
+    "-0.5": {
+      "paired_boundary_l1": {
+        "median": 0.09574352644879433,
+        "min": 0.07087268937529626,
+        "max": 0.10375917785589396
+      },
+      "paired_boundary_l1_ratio": {
+        "median": 1.0372796696574396,
+        "min": 0.9923258045552933,
+        "max": 1.160663656795231
+      },
+      "paired_asd_ratio": {
+        "median": 1.016992978895986,
+        "min": 0.892576148230154,
+        "max": 1.150440589661806
+      },
+      "generated_boundary_l1": {
+        "median": 0.14991516327335042,
+        "min": 0.1001910854445923,
+        "max": 0.16019991133124986
+      },
+      "generated_boundary_l1_ratio": {
+        "median": 0.9955068431948206,
+        "min": 0.968166584730178,
+        "max": 1.0060942183204737
+      },
+      "generated_asd_ratio": {
+        "median": 0.9979689418628876,
+        "min": 0.9688059642920982,
+        "max": 1.0605526204381601
+      }
+    },
+    "-0.25": {
+      "paired_boundary_l1": {
+        "median": 0.09486916440991827,
+        "min": 0.06680290805941007,
+        "max": 0.10374872989364278
+      },
+      "paired_boundary_l1_ratio": {
+        "median": 1.020605092676007,
+        "min": 0.9936198010991234,
+        "max": 1.0940139034686716
+      },
+      "paired_asd_ratio": {
+        "median": 0.9757651408185922,
+        "min": 0.8697688246115742,
+        "max": 1.1009786191233228
+      },
+      "generated_boundary_l1": {
+        "median": 0.14952768362687996,
+        "min": 0.09861959770189166,
+        "max": 0.16039646609141453
+      },
+      "generated_boundary_l1_ratio": {
+        "median": 0.9906662359836989,
+        "min": 0.9693544614854129,
+        "max": 0.9976261688491183
+      },
+      "generated_asd_ratio": {
+        "median": 0.9914555174500526,
+        "min": 0.9572069730775978,
+        "max": 1.0365720963797511
+      }
+    },
+    "0.0": {
+      "paired_boundary_l1": {
+        "median": 0.09225648253212312,
+        "min": 0.061062211227485605,
+        "max": 0.10200309043043686
+      },
+      "paired_boundary_l1_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "paired_asd_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "generated_boundary_l1": {
+        "median": 0.1504870185463787,
+        "min": 0.09958419760312964,
+        "max": 0.1654673006256424
+      },
+      "generated_boundary_l1_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "generated_asd_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "0.25": {
+      "paired_boundary_l1": {
+        "median": 0.11028856129934951,
+        "min": 0.06968001249822471,
+        "max": 0.1214194568628901
+      },
+      "paired_boundary_l1_ratio": {
+        "median": 1.2217715973655818,
+        "min": 1.112214735121753,
+        "max": 1.3286496560116623
+      },
+      "paired_asd_ratio": {
+        "median": 1.7102553938760034,
+        "min": 1.015161218333259,
+        "max": 2.130716743183623
+      },
+      "generated_boundary_l1": {
+        "median": 0.15978158374809487,
+        "min": 0.10665650398593683,
+        "max": 0.18086022184885356
+      },
+      "generated_boundary_l1_ratio": {
+        "median": 1.0738827931554318,
+        "min": 1.0472613922217366,
+        "max": 1.105907584816451
+      },
+      "generated_asd_ratio": {
+        "median": 1.0697733645716054,
+        "min": 1.011342463932067,
+        "max": 1.1162781308025842
+      }
+    },
+    "0.5": {
+      "paired_boundary_l1": {
+        "median": 0.11665128665921384,
+        "min": 0.07573535636391461,
+        "max": 0.1285267132722734
+      },
+      "paired_boundary_l1_ratio": {
+        "median": 1.3040036169494804,
+        "min": 1.1613384738438752,
+        "max": 1.4194033588758317
+      },
+      "paired_asd_ratio": {
+        "median": 1.8628253411113604,
+        "min": 1.0204567192481575,
+        "max": 2.2935261320130165
+      },
+      "generated_boundary_l1": {
+        "median": 0.16478775892409547,
+        "min": 0.11203570055977667,
+        "max": 0.18795496937819645
+      },
+      "generated_boundary_l1_ratio": {
+        "median": 1.121232194552886,
+        "min": 1.0733507610356416,
+        "max": 1.1442810888544004
+      },
+      "generated_asd_ratio": {
+        "median": 1.0970172395603268,
+        "min": 1.0142968832027848,
+        "max": 1.139706694837151
+      }
+    },
+    "1.0": {
+      "paired_boundary_l1": {
+        "median": 0.12183455105557645,
+        "min": 0.08230045951719062,
+        "max": 0.13407798299792367
+      },
+      "paired_boundary_l1_ratio": {
+        "median": 1.3672266417093422,
+        "min": 1.2038956192852748,
+        "max": 1.4597231834079398
+      },
+      "paired_asd_ratio": {
+        "median": 1.8658303108270933,
+        "min": 1.0218748693442263,
+        "max": 2.325319731928549
+      },
+      "generated_boundary_l1": {
+        "median": 0.16930622104763343,
+        "min": 0.1180094286524562,
+        "max": 0.1938132417960532
+      },
+      "generated_boundary_l1_ratio": {
+        "median": 1.1501235530449008,
+        "min": 1.0991717511471488,
+        "max": 1.1850216348858496
+      },
+      "generated_asd_ratio": {
+        "median": 1.1063757713204692,
+        "min": 1.0150324407590448,
+        "max": 1.1415850630574715
+      }
+    }
+  },
+  "paired_fit_selected_shared_shift": 0.0,
+  "selected_shift_metrics": {
+    "paired_boundary_l1": {
+      "median": 0.09225648253212312,
+      "min": 0.061062211227485605,
+      "max": 0.10200309043043686
+    },
+    "paired_boundary_l1_ratio": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "paired_asd_ratio": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "generated_boundary_l1": {
+      "median": 0.1504870185463787,
+      "min": 0.09958419760312964,
+      "max": 0.1654673006256424
+    },
+    "generated_boundary_l1_ratio": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "generated_asd_ratio": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 1.0
+    }
+  },
+  "protocol_sha256": "4BD428232A36D10686656736CD530D449E10C922962A6EED3B0A07534124BBBF",
+  "limits": "Uniform normal displacement is only one restricted mechanism. Reference MRI is used to score fit images. Automatic contours are not anatomy labels. Frozen thresholds decompose measurement and cannot replace native acceptance."
+}

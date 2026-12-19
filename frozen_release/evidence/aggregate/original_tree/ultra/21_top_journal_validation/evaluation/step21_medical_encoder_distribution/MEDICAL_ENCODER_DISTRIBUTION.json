@@ -1,0 +1,58 @@
+{
+  "status": "PASS_LEARNED_MEDICAL_SENSITIVITY_REQUIRES_INTERPRETATION",
+  "analysis_unit": "56 source-subject centroids; two variants averaged within each source",
+  "n_real_train": 56,
+  "n_real_val_encoded_for_internal_privacy_only": 10,
+  "n_synthetic": 112,
+  "n_synthetic_sources": 56,
+  "feature_definition": "deterministic mu from frozen Step19B/Step14C 3D ADC autoencoder; 4x4x4 adaptive pooling plus latent moments; real-train z-score and real-train PCA",
+  "projected_feature_dim": 32,
+  "checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+  "checkpoint_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+  "encoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+  "primary_source_clustered": {
+    "fid3d": 21.47475471242119,
+    "kid3d": 9.957438726792752,
+    "mmd_rbf": 0.01913603806435904,
+    "precision": 1.0,
+    "recall": 1.0,
+    "density": 0.9642857142857142,
+    "coverage": 1.0,
+    "real_diversity_median": 15.027518281080077,
+    "synthetic_diversity_median": 16.204442969790612,
+    "synthetic_to_real_diversity_ratio": 1.0783179675244385
+  },
+  "primary_case_clustered_ci95": {
+    "fid3d_ci95": [
+      16.253606281431566,
+      29.017762573091268
+    ],
+    "kid3d_ci95": [
+      -6.093511660208279,
+      33.957636272350285
+    ],
+    "mmd_rbf_ci95": [
+      0.008486578972688197,
+      0.03638465920629681
+    ],
+    "diversity_ratio_ci95": [
+      1.0310679795995856,
+      1.1259610998707639
+    ]
+  },
+  "secondary_all_variants_descriptive_only": {
+    "fid3d": 21.40552997268088,
+    "kid3d": 16.24279521338621,
+    "mmd_rbf": 0.022725787513160123,
+    "precision": 1.0,
+    "recall": 1.0,
+    "density": 0.9428571428571428,
+    "coverage": 1.0,
+    "real_diversity_median": 15.027518281080077,
+    "synthetic_diversity_median": 16.237258706584132,
+    "synthetic_to_real_diversity_ratio": 1.080501677181597
+  },
+  "bootstrap_repeats": 1000,
+  "test_accessed": false,
+  "claim_boundary": "The encoder is medical and frozen but belongs to the generation pipeline. These are learned-feature sensitivity metrics, not independent foundation-encoder validation or clinical realism proof."
+}

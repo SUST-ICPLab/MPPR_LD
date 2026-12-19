@@ -1,0 +1,15 @@
+{
+  "status": "PASS_PROXY_METRICS_REQUIRES_EXPERT_REVIEW",
+  "n_real": 56,
+  "n_synthetic": 224,
+  "feature_dim": 547,
+  "feature_definition": "deterministic pooled voxel/histogram/gradient proxy; not a clinical embedding",
+  "fid_proxy": 239.76377969264098,
+  "mmd_rbf_proxy": 0.25714043366353057,
+  "nearest_real_to_synthetic_median": 4.337197573805491,
+  "nearest_synthetic_to_real_median": 5.160109589872279,
+  "real_diversity_median": 19.7936334196228,
+  "synthetic_diversity_median": 11.99641405863452,
+  "paired_metrics_authorized": false,
+  "warning": "For a top-journal claim, repeat with a frozen 3D medical/self-supervised encoder and report this proxy as sensitivity analysis."
+}

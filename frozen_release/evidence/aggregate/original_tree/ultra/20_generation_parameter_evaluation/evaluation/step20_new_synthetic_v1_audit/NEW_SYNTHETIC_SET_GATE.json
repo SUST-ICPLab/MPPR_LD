@@ -1,0 +1,40 @@
+{
+  "schema_version": "step20_generation_parameter_evaluation_v1",
+  "gate": "step20_new_synthetic_set",
+  "status": "PASS",
+  "recorded_utc": "2026-07-29T09:29:09.827367+00:00",
+  "reviewer": "Jackey",
+  "note": "Reviewed all 21 axial, coronal and sagittal montage pages. All 224 samples passed numeric QC, and no systematic structural artifact was found. Subject 305 local response limitation was retained.",
+  "numeric_pass": true,
+  "manual_review": {
+    "all_21_montage_pages_reviewed": true,
+    "brain_contour_and_internal_anatomy": true,
+    "lesion_conditioning_and_annotation_alignment": true,
+    "lesion_null_plausibility": true,
+    "systematic_artifact_check": true
+  },
+  "audit_summary": {
+    "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/NEW_SYNTHETIC_AUDIT_SUMMARY.json",
+    "bytes": 8630,
+    "sha256": "4C2AE3A9FFBEB3F0337D62C08CB1EEBF7D3E48B28B99F2A0D96A027561C55F38"
+  },
+  "final_dataset_manifest": {
+    "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/FINAL_DATASET_MANIFEST.csv",
+    "bytes": 158366,
+    "sha256": "ADFFBC83007799D2EC15CEDD1D0D259DC4AABD523DB251637DA97FE6AFF1D263"
+  },
+  "final_dataset_qc": {
+    "path": "code/ultra/20_generation_parameter_evaluation/evaluation/step20_new_synthetic_v1_audit/FINAL_DATASET_QC.csv",
+    "bytes": 14869,
+    "sha256": "B6DFF9A80DDA8B151A79A35A7A7A20A93E7738F8C92E11B6AE2A73885E38B998"
+  },
+  "counts": {
+    "lesion_conditioned": 112,
+    "lesion_null": 112,
+    "total_qc_pass": 224
+  },
+  "lesion_annotation_semantics": "paired conditioning mask, not a model-predicted segmentation",
+  "downstream_use_authorized": true,
+  "step18_mainline_remains_frozen": true,
+  "test_used": false
+}

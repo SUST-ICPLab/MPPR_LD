@@ -1,0 +1,60 @@
+{
+  "status": "REGISTERED_AND_RUNNING_FIXED_SEED_COMPONENT_DIAGNOSIS",
+  "hashes": {
+    "implementation": "2292429B674F15046BC7544E13C54348DFEC643ACAD0E5C9CE2047973FA74B1E",
+    "architecture": "641E34E54514468FD31533DDA5BB8524FA0809DB9FE68A3AA0F3BAD36D476709",
+    "measurement": "59AFA4DB28C6644799CCE14C51EE69A5141EAF46CC375B6E80C4AE510716CCE5",
+    "summary": "94FA02C10F748C954049A49986A4B607C70F16E2F524A36028D3E93482623A7E",
+    "contour": "AA5D51DC8617DCCE603C71A94C3675953C11635477A00CF7202FF8CD22308D90",
+    "first_independent": "54FEF957FC0D46438CF766753943DB7F1A686ED78BC76938838603840D868448",
+    "second_independent": "164A546A7E448299871AADE6E358FEDAA90E706ECFD3A4E9CBB811BA8E335EA4",
+    "PROTOCOL.json": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+    "SECOND_SEED_COMPLETE.json": "BC4B7202D30E1ED6038309FF6C1C908EA319DDDB136F85606C7EE0EFCDB269B1",
+    "VERIFICATION.json": "2C38F71D7E35E56FE2A0D6BEBD04F3471D4E6449D57017081E2FC673B8EA2108",
+    "VERIFICATION_SEED20260921.json": "39A522FF3824AD30268A9574039354843DE9ACCDB1DDFDE64DAC1DEF8C123061",
+    "SUPPLEMENTAL_SAFETY.json": "FEAB96C1ACF0AA7037FCEE2207BB7D6A4C371707C1ADBB366A81C2487B3FCC0F",
+    "SUPPLEMENTAL_SAFETY_SEED20260921.json": "13B65DBA3A18AC870F56B1EB58C3C64F4DC29DA5E27703CF6AD0EA756E36D26D",
+    "B3_boundary_seed20260920/head.pt": "AFF5CE96EB57EABF20FDCF1E19CDF9B7AB64FB042A86194AF9272CE801F3ADB0",
+    "B3_boundary_seed20260921/head.pt": "B2879AAC7D61053BC867E5700F35D509C76024D3DBE02CEC2DD76029BC440454",
+    "B1_original_seed20260920/head.pt": "555165A707A51DD07E22E990F113123E8EE207DA39AD4ECB6388A323C1A8A704",
+    "B1_original_seed20260921/head.pt": "D53202C3DF065D349C797F7EC5424BD200ED8794396F6CBE9CB871AC9FA28192"
+  },
+  "paired_arms": [
+    "B0",
+    "control20",
+    "control21",
+    "seed20",
+    "seed21",
+    "seed21_residual20",
+    "seed20_residual21",
+    "seed21_zero_residual",
+    "seed20_zero_residual",
+    "seed21_inner_core20",
+    "seed21_outer20",
+    "seed21_control_intensity21"
+  ],
+  "generated_arms": [
+    "B0",
+    "control20",
+    "control21",
+    "seed20",
+    "seed21",
+    "seed21_inner_core20",
+    "seed21_outer20",
+    "seed21_control_intensity21"
+  ],
+  "generated_variants": [
+    0,
+    1
+  ],
+  "optimizer_updates": 0,
+  "coefficient_fits": 0,
+  "scale_search": false,
+  "replacements": "Both native seeds and matched controls; exchange paired residuals, remove either residual, replace21 inner core or outer branch by20, replace21 shared intensity by its own matched control. No averaging, refitting or warm start.",
+  "assertions": "Checkpoint tensors unchanged; every residual-only edit keeps generated/gate<=0 outputs exact; inner-core edit keeps gate<=0 exact; outer edit keeps gate>=0 exact. Original protection and single cap for all arms.",
+  "measurements": "Paired original AE/AE+boundary objective and global/boundary/outer L1 with inner/outer/protected contributions. Generated per-source median ASD/HD95/background and two-variant whole/band/interior diversity. Cross-seed same-input comparisons only.",
+  "decision": "Locate seed-sensitive component and distinguish residual usefulness from core/strong-control changes; counterfactual improvements alone do not prove a trainable fix.",
+  "limits": "Original16fit-check, seen by both models. No tune/audit images, clinical proof, null-condition screen, weight export, candidate selection or promotion. MRI targets used for scoring only.",
+  "n_fit_sources": 16,
+  "protocol_sha256": "CF808E5B9D75CD87418824A3B9A047336B966E0D987F2AAB2E0AC09EE9B702C9"
+}

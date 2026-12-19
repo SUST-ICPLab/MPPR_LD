@@ -1,0 +1,28 @@
+{
+  "status": "PASS_STEP16C_SUPPORT_AUDIT_REQUIRES_ANATOMICAL_INTERPRETATION",
+  "version": 2,
+  "n_real_train": 56,
+  "n_synthetic": 112,
+  "n_synthetic_sources": 56,
+  "analysis_unit": "source subject; two synthetic variants summarized by within-source median",
+  "support_definition": "Step16C frozen processed_image_anatomical_support_hist4096_v1; topology and shape on largest 26-connected component",
+  "support_threshold_fraction": 0.01,
+  "real_support_contract_recompute_max_abs": 8.326672684688674e-17,
+  "metrics": [
+    "support_volume_fraction",
+    "component_count_ge_min",
+    "largest_component_ratio",
+    "euler_characteristic",
+    "surface_area_proxy",
+    "compactness",
+    "left_right_symmetry_dice",
+    "center_of_mass_shift"
+  ],
+  "bootstrap_repeats": 10000,
+  "multiple_testing": "Holm adjustment across eight prespecified global-support metrics",
+  "test_accessed": false,
+  "segmentation_model_used": false,
+  "supersedes": "step21_morphology_topology (invalid obsolete >-0.95 support rule)",
+  "claim_boundary": "All morphology metrics evaluate Step16C generated images. The support mask is a frozen conditioning/evaluation support rule, not a model-predicted segmentation.",
+  "generator_under_evaluation": "Step16C Stage2"
+}

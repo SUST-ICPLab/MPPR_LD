@@ -1,0 +1,18 @@
+{
+  "status": "REDUCTION_REPRODUCTION_PROBE",
+  "completed_before_failure": 3,
+  "seed": 20260920,
+  "torch_minus_original_numpy": {
+    "actual_paired_boundary": 6.464747487333611e-11,
+    "actual_paired_global": -4.187360350821345e-09,
+    "whole_diversity_ratio": -2.384185791015625e-07
+  },
+  "same_numpy_minus_original": {
+    "actual_paired_boundary": 0.0,
+    "actual_paired_global": 0.0,
+    "whole_diversity_ratio": 0.0
+  },
+  "weights_updated": false,
+  "new_fits": 0,
+  "protocol_sha256": "ED894BE3CF120CD0CE41A5BD948EB142F2DAED62386523B7C959AB04C986A410"
+}

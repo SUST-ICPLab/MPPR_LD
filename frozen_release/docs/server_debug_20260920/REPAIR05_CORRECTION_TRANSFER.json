@@ -1,0 +1,269 @@
+{
+  "status": "FIT_ONLY_COUNTERFACTUAL_NOT_CANDIDATE",
+  "n_fit_sources": 8,
+  "generated_variants_per_source": 1,
+  "arms": {
+    "B0": {
+      "asd_vox": {
+        "median": 0.4672639760190175,
+        "min": 0.3984405158319412,
+        "max": 1.5742513908836075
+      },
+      "hd95_vox": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 9.539392014169456
+      },
+      "boundary_l1": {
+        "median": 0.1504870185463787,
+        "min": 0.09958419760312964,
+        "max": 0.1654673006256424
+      },
+      "outer_absolute_error": {
+        "median": 0.06524321566262087,
+        "min": 0.048895356731566204,
+        "max": 0.07688780299776057
+      },
+      "support_absdelta": {
+        "median": 0.03178977966308594,
+        "min": 0.00020170211791992188,
+        "max": 0.04144620895385742
+      },
+      "asd_vox_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "hd95_vox_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "boundary_l1_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "outer_absolute_error_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "support_absdelta_ratio": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "native_geometry": {
+      "asd_vox": {
+        "median": 0.45122373457459686,
+        "min": 0.3875354771757068,
+        "max": 1.5594663795723231
+      },
+      "hd95_vox": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 9.539392014169456
+      },
+      "boundary_l1": {
+        "median": 0.13754935153455783,
+        "min": 0.08986554603934194,
+        "max": 0.15128222382887038
+      },
+      "outer_absolute_error": {
+        "median": 0.043858079918346,
+        "min": 0.032377503802613936,
+        "max": 0.06076516485830833
+      },
+      "support_absdelta": {
+        "median": 0.032755136489868164,
+        "min": 0.0004496574401855469,
+        "max": 0.04493379592895508
+      },
+      "asd_vox_ratio": {
+        "median": 0.9689366723831992,
+        "min": 0.9645618965655338,
+        "max": 0.9906082272520745
+      },
+      "hd95_vox_ratio": {
+        "median": 1.0,
+        "min": 0.7071067811865475,
+        "max": 1.0
+      },
+      "boundary_l1_ratio": {
+        "median": 0.9043966492075304,
+        "min": 0.8607805292608303,
+        "max": 0.9215223066739819
+      },
+      "outer_absolute_error_ratio": {
+        "median": 0.673310693719199,
+        "min": 0.5626157052754421,
+        "max": 0.7903095483178024
+      },
+      "support_absdelta_ratio": {
+        "median": 1.044436573256697,
+        "min": 0.9758038996129598,
+        "max": 2.2293144208037825
+      }
+    },
+    "paired_predicted_delta": {
+      "asd_vox": {
+        "median": 0.44745589181475326,
+        "min": 0.3841361982714906,
+        "max": 1.5598861192330316
+      },
+      "hd95_vox": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 9.539392014169456
+      },
+      "boundary_l1": {
+        "median": 0.1374513652356309,
+        "min": 0.092652847968296,
+        "max": 0.15233828237346295
+      },
+      "outer_absolute_error": {
+        "median": 0.04693813882738934,
+        "min": 0.0371508368379432,
+        "max": 0.06495375592349555
+      },
+      "support_absdelta": {
+        "median": 0.033406734466552734,
+        "min": 0.00024318695068359375,
+        "max": 0.044341087341308594
+      },
+      "asd_vox_ratio": {
+        "median": 0.9631986442552302,
+        "min": 0.955522543928672,
+        "max": 0.9908748553542563
+      },
+      "hd95_vox_ratio": {
+        "median": 1.0,
+        "min": 0.7071067811865475,
+        "max": 1.0
+      },
+      "boundary_l1_ratio": {
+        "median": 0.9134692634172673,
+        "min": 0.8757153974423904,
+        "max": 0.9364699927964473
+      },
+      "outer_absolute_error_ratio": {
+        "median": 0.7223144454353092,
+        "min": 0.6455607077240104,
+        "max": 0.8841945802846608
+      },
+      "support_absdelta_ratio": {
+        "median": 1.0789049255522176,
+        "min": 0.9582484842209413,
+        "max": 1.2056737588652482
+      }
+    },
+    "paired_true_residual": {
+      "asd_vox": {
+        "median": 0.44146278054299104,
+        "min": 0.37450567823872166,
+        "max": 1.5566433927476668
+      },
+      "hd95_vox": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 9.539392014169456
+      },
+      "boundary_l1": {
+        "median": 0.12131373124332717,
+        "min": 0.07879348504866751,
+        "max": 0.13845176903876097
+      },
+      "outer_absolute_error": {
+        "median": 0.036002884650763484,
+        "min": 0.029023934203380543,
+        "max": 0.05794954926262563
+      },
+      "support_absdelta": {
+        "median": 0.038834571838378906,
+        "min": 0.002628326416015625,
+        "max": 0.055060386657714844
+      },
+      "asd_vox_ratio": {
+        "median": 0.9389124457458178,
+        "min": 0.9278859791744747,
+        "max": 0.9888150023319607
+      },
+      "hd95_vox_ratio": {
+        "median": 1.0,
+        "min": 0.7071067811865475,
+        "max": 1.0
+      },
+      "boundary_l1_ratio": {
+        "median": 0.8001727413358577,
+        "min": 0.7824065028439263,
+        "max": 0.8788783131256872
+      },
+      "outer_absolute_error_ratio": {
+        "median": 0.5848456227392771,
+        "min": 0.5043415734348444,
+        "max": 0.7536897531629753
+      },
+      "support_absdelta_ratio": {
+        "median": 1.2455274117829185,
+        "min": 0.6877967235038449,
+        "max": 13.030732860520095
+      }
+    },
+    "generated_true_residual": {
+      "asd_vox": {
+        "median": 0.35341553601183456,
+        "min": 0.3021135350708768,
+        "max": 1.534835633017156
+      },
+      "hd95_vox": {
+        "median": 1.0,
+        "min": 1.0,
+        "max": 9.539392014169456
+      },
+      "boundary_l1": {
+        "median": 0.08461726336200034,
+        "min": 0.04516383662906487,
+        "max": 0.10978930672544158
+      },
+      "outer_absolute_error": {
+        "median": 0.017060398783430658,
+        "min": 0.009032211941753698,
+        "max": 0.038156198969679755
+      },
+      "support_absdelta": {
+        "median": 0.03047966957092285,
+        "min": 0.003989696502685547,
+        "max": 0.04561567306518555
+      },
+      "asd_vox_ratio": {
+        "median": 0.7613197032173272,
+        "min": 0.7151181544276399,
+        "max": 0.9749622213486958
+      },
+      "hd95_vox_ratio": {
+        "median": 1.0,
+        "min": 0.7071067811865475,
+        "max": 1.0
+      },
+      "boundary_l1_ratio": {
+        "median": 0.5621034384694872,
+        "min": 0.453524130495635,
+        "max": 0.7178222792093982
+      },
+      "outer_absolute_error_ratio": {
+        "median": 0.2611453274414281,
+        "min": 0.1828159382202497,
+        "max": 0.4962581512543815
+      },
+      "support_absdelta_ratio": {
+        "median": 0.9450352592094746,
+        "min": 0.5769085032876407,
+        "max": 19.78014184397163
+      }
+    }
+  },
+  "protocol_sha256": "75F34FE8473A7A4D15BA48468842AD805655E522D6C6DD315127B53118475E8B",
+  "limits": "Paired features and source MRI are extra oracle information. Results do not establish a deployable solution or unique causal decomposition; native automatic contour is not anatomical truth."
+}

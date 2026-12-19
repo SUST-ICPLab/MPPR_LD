@@ -1,0 +1,25 @@
+{
+  "status": "PASS_NUMERIC_REQUIRES_EXPERT_INTERPRETATION",
+  "pairs": 112,
+  "unique_sources": 56,
+  "bootstrap_repeats": 10000,
+  "lesion_abs_delta_median": 0.10240282540745069,
+  "lesion_abs_delta_median_ci95": [
+    0.09849778023270833,
+    0.1087406632298013
+  ],
+  "outside_abs_delta_median": 0.0016710829913438342,
+  "outside_abs_delta_median_ci95": [
+    0.0011827974934236361,
+    0.0022994433961872982
+  ],
+  "condition_response_ratio_median": 58.80541587240437,
+  "condition_response_ratio_median_ci95": [
+    39.903203784295094,
+    95.87650768499346
+  ],
+  "fraction_response_ratio_gt_1": 1.0,
+  "fraction_response_ratio_gt_2": 1.0,
+  "annotation_semantics": "conditioning mask, not model-predicted segmentation",
+  "claim_boundary": "Measures counterfactual localization only; does not establish lesion realism or segmentation accuracy."
+}

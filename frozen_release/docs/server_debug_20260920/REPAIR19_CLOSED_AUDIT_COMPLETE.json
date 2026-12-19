@@ -1,0 +1,24 @@
+{
+  "status": "CLOSED_AUDIT_BOTH_SEEDS_PASS_PENDING_INDEPENDENT_CHECK_AND_INTEGRATION",
+  "all_gates_pass": true,
+  "n_sources": 12,
+  "seeds": [
+    20260920,
+    20260921
+  ],
+  "primary_seed": 20260920,
+  "failed_checks_by_seed": {
+    "20260920": [],
+    "20260921": []
+  },
+  "baseline_reference_exact_across_seeds": true,
+  "protocol_sha256": "5F0E6036E1AA24D7A6913FD2634BCCA946AF532842D3D1980F63C40B23757ACB",
+  "audit_protocol_sha256": "4021AC26D44ECB859E06D01155CA1172587771F02FD900985CE78635F782BEFA",
+  "selection_sha256": {
+    "20260920": "F845B26ED20EFEE0017ED81FAF6B1DE749A593528DBC1431DA03552B01199857",
+    "20260921": "24B9F11EBD98E78883EA14B61F7BB899620C2A569991988402FEFB9C32B76CB4"
+  },
+  "formal_model_replaced": false,
+  "full_goal_achieved": false,
+  "limits": "Same closed adaptation audit selected before repair training, disjoint from32fit/12tune. All were in historical model training; not independent pretraining or clinical generalization."
+}

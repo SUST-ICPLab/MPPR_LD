@@ -1,0 +1,207 @@
+{
+  "status": "FIT_ONLY_LOCAL_GRADIENT_DIAGNOSIS",
+  "n_fit_sources": 8,
+  "optimizer_updates": 0,
+  "models": {
+    "paired_only_control": {
+      "metrics": {
+        "paired_total_vs_generated_sum": {
+          "median": 0.7790864748005267,
+          "min": 0.33239225536959793,
+          "max": 0.9858157536852263
+        },
+        "paired_boundary_vs_generated_sum": {
+          "median": 0.756032820989347,
+          "min": 0.3745576247927135,
+          "max": 0.9937063048831831
+        },
+        "background_vs_structure": {
+          "median": 0.17905953335903055,
+          "min": -0.8896097128906217,
+          "max": 0.9514076069228606
+        },
+        "paired_total_loss": {
+          "median": 0.13302435725927353,
+          "min": 0.1071624830365181,
+          "max": 0.16674846410751343
+        },
+        "paired_boundary_loss": {
+          "median": 0.07806435599923134,
+          "min": 0.04981851577758789,
+          "max": 0.08735161274671555
+        },
+        "generated_background_loss": {
+          "median": 0.04138064384460449,
+          "min": 0.03234455734491348,
+          "max": 0.0455620251595974
+        },
+        "generated_structure_loss": {
+          "median": 0.0665026567876339,
+          "min": 0.05000275745987892,
+          "max": 0.08318336308002472
+        },
+        "paired_cap_fraction": {
+          "median": 0.009649681858718395,
+          "min": 0.003945776727050543,
+          "max": 0.015052471309900284
+        },
+        "paired_inner_correction_mean": {
+          "median": 0.003731891280040145,
+          "min": -0.0007810414535924792,
+          "max": 0.015797007828950882
+        },
+        "paired_inner_signed_remaining_error": {
+          "median": 0.0020696503343060613,
+          "min": -0.027084413915872574,
+          "max": 0.02173769474029541
+        },
+        "paired_outer_correction_mean": {
+          "median": -0.019507452845573425,
+          "min": -0.022903820499777794,
+          "max": -0.005619976669549942
+        },
+        "paired_outer_signed_remaining_error": {
+          "median": 0.010016250889748335,
+          "min": 0.0030126115307211876,
+          "max": 0.025329940021038055
+        },
+        "generated_cap_fraction": {
+          "median": 0.00956261856481433,
+          "min": 0.005443736910820007,
+          "max": 0.015426217578351498
+        },
+        "generated_inner_correction_mean": {
+          "median": 0.004603926558047533,
+          "min": 0.002041266532614827,
+          "max": 0.017048753798007965
+        },
+        "generated_inner_signed_remaining_error": {
+          "median": -0.010670097544789314,
+          "min": -0.025415293872356415,
+          "max": 0.03331151604652405
+        },
+        "generated_outer_correction_mean": {
+          "median": -0.016086802817881107,
+          "min": -0.0188902597874403,
+          "max": -0.00531131261959672
+        },
+        "generated_outer_signed_remaining_error": {
+          "median": 0.015606489032506943,
+          "min": 0.009876169264316559,
+          "max": 0.02875334955751896
+        }
+      },
+      "negative_cosine_source_counts": {
+        "paired_total_vs_generated_sum": 0,
+        "paired_boundary_vs_generated_sum": 0,
+        "background_vs_structure": 4
+      },
+      "cosine_of_mean_gradients": {
+        "paired_total_vs_generated_sum": 0.7109511352952891,
+        "paired_boundary_vs_generated_sum": 0.7162257467535018,
+        "background_vs_structure": 0.6996048448247272
+      }
+    },
+    "generated_candidate": {
+      "metrics": {
+        "paired_total_vs_generated_sum": {
+          "median": 0.8720369539382203,
+          "min": 0.31739540762790797,
+          "max": 0.9590068638247726
+        },
+        "paired_boundary_vs_generated_sum": {
+          "median": 0.887508578279185,
+          "min": 0.32729544492770246,
+          "max": 0.9763354203419133
+        },
+        "background_vs_structure": {
+          "median": 0.906915008368264,
+          "min": -0.540855583624704,
+          "max": 0.9637448188132044
+        },
+        "paired_total_loss": {
+          "median": 0.13587763160467148,
+          "min": 0.10985510051250458,
+          "max": 0.16684244573116302
+        },
+        "paired_boundary_loss": {
+          "median": 0.0777144692838192,
+          "min": 0.051404885947704315,
+          "max": 0.08805319666862488
+        },
+        "generated_background_loss": {
+          "median": 0.04029572941362858,
+          "min": 0.03214893117547035,
+          "max": 0.043315183371305466
+        },
+        "generated_structure_loss": {
+          "median": 0.06566675379872322,
+          "min": 0.05158717930316925,
+          "max": 0.07987117767333984
+        },
+        "paired_cap_fraction": {
+          "median": 0.011066857259720564,
+          "min": 0.0042126234620809555,
+          "max": 0.01663539931178093
+        },
+        "paired_inner_correction_mean": {
+          "median": -0.013734437059611082,
+          "min": -0.01782083325088024,
+          "max": 0.00026689140941016376
+        },
+        "paired_inner_signed_remaining_error": {
+          "median": -0.013247050344944,
+          "min": -0.03914136439561844,
+          "max": 0.0010330370860174298
+        },
+        "paired_outer_correction_mean": {
+          "median": -0.028844156302511692,
+          "min": -0.032096900045871735,
+          "max": -0.019224032759666443
+        },
+        "paired_outer_signed_remaining_error": {
+          "median": 0.0009705336415208876,
+          "min": -0.011571777984499931,
+          "max": 0.015836607664823532
+        },
+        "generated_cap_fraction": {
+          "median": 0.011388518381863832,
+          "min": 0.00653952918946743,
+          "max": 0.017239989712834358
+        },
+        "generated_inner_correction_mean": {
+          "median": -0.011187057942152023,
+          "min": -0.01711098477244377,
+          "max": 0.004363470710813999
+        },
+        "generated_inner_signed_remaining_error": {
+          "median": -0.02525473479181528,
+          "min": -0.041522808372974396,
+          "max": 0.012095985002815723
+        },
+        "generated_outer_correction_mean": {
+          "median": -0.025517145171761513,
+          "min": -0.028996212407946587,
+          "max": -0.01776319555938244
+        },
+        "generated_outer_signed_remaining_error": {
+          "median": 0.006239722948521376,
+          "min": -0.004632898140698671,
+          "max": 0.01936645619571209
+        }
+      },
+      "negative_cosine_source_counts": {
+        "paired_total_vs_generated_sum": 0,
+        "paired_boundary_vs_generated_sum": 0,
+        "background_vs_structure": 1
+      },
+      "cosine_of_mean_gradients": {
+        "paired_total_vs_generated_sum": 0.8359973097391645,
+        "paired_boundary_vs_generated_sum": 0.8620866181600734,
+        "background_vs_structure": 0.9324236694013469
+      }
+    }
+  },
+  "protocol_sha256": "FA365E03DA41289B968AB7C963D3C4028F61B48E256BD11C8F8287B6D7341DF2",
+  "limits": "Local parameter gradients and correction saturation; neither global infeasibility nor independent anatomical validity follows. Fit-only diagnostic, no candidate or threshold selection."
+}

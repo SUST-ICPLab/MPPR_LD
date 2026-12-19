@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-08-02",
+  "status": "STOPPED_NO_MEANINGFUL_PROMOTION_RETAIN_STEP16C",
+  "production_baseline": "Step16C Stage2",
+  "decisions": {
+    "engineering_smoke_passed": true,
+    "quality_promotion_established": false,
+    "formal_crossfit_authorized": false,
+    "second_seed_authorized": false,
+    "validation_access_authorized": false,
+    "test_access_authorized": false,
+    "additional_epochs_authorized": false,
+    "quality_claim_authorized": false
+  },
+  "data_boundary": {
+    "fit_cases": 4,
+    "heldout_cases": 2,
+    "official_validation_loaded": false,
+    "official_test_loaded": false,
+    "old_validation_is_independent_confirmation": false
+  },
+  "smoke": {
+    "epochs": 2,
+    "ema_tensors_updated": 142,
+    "ema_tensors_total": 142,
+    "all_finite": true,
+    "checkpoint_sha256": "1CD7FB580045286037C8D12B282865097AD34D531DF038E01C1690D2D59664EF"
+  },
+  "heldout_summary": {
+    "total": {"warm_start": 0.724627, "step19g": 0.722176},
+    "decoded_mae": {"warm_start": 0.033985, "step19g": 0.033870},
+    "decoded_gradient_l1": {"warm_start": 0.015143, "step19g": 0.015107},
+    "decoded_high_frequency_l1": {"warm_start": 0.010759, "step19g": 0.010732},
+    "oof_consistency": {"warm_start": 0.052724, "step19g": 0.052424}
+  },
+  "paired_cases": {
+    "subject015": {"warm_start_mae": 0.0342206, "step19g_mae": 0.0341076, "approx_relative_improvement_percent": 0.33},
+    "subject064": {"warm_start_mae": 0.0337490, "step19g_mae": 0.0336321, "approx_relative_improvement_percent": 0.35}
+  },
+  "oof_gradient_distance": {
+    "subject015": {"low_only": 0.0123972, "step19g": 0.00162388},
+    "subject064": {"low_only": 0.0114722, "step19g": 0.00142170}
+  },
+  "evidence_bindings": {
+    "step19f_closure_sha256": "DDFCF01C9827DCE226CE1A2EFD41C897752A6B3F0047022E44F93F48A3063DA7",
+    "step19g_checkpoint_sha256": "1CD7FB580045286037C8D12B282865097AD34D531DF038E01C1690D2D59664EF",
+    "step19g_training_summary_sha256": null,
+    "step19g_heldout_audit_sha256": null,
+    "null_hash_reason": "not_recomputed_due_to_windows_acl_read_failure_on_2026-08-02"
+  },
+  "reason": "Engineering smoke passed, but paired decoded-MAE gains were only about 0.3 percent and no formal warm-start OOF paired comparator was exported. Expansion is not justified after the negative Step19C-Step19F chain.",
+  "authorized_claim": "Step19G passed an engineering smoke test but did not establish meaningful quality promotion over Step16C.",
+  "forbidden_claim": "Step19G or Step19 outperforms Step16C in final random neonatal MRI generation quality."
+}

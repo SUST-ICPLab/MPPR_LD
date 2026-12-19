@@ -1,0 +1,11 @@
+{
+  "status": "PASS_PUBLIC_RELEASE_VERIFICATION",
+  "file_count": 1000,
+  "total_bytes": 5225840.0,
+  "forbidden_binary_files": [],
+  "oversized_files": [],
+  "identity_path_files": [],
+  "credential_files": [],
+  "invalid_json_files": []
+}
+

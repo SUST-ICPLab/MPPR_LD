@@ -1,0 +1,97 @@
+{
+  "status": "FIT_ONLY_COMPLETED_ADAPTER_DIAGNOSIS",
+  "n_fit_sources": 8,
+  "protocol_sha256": "8D5F7E494F87DE74CF08B2ADD78746A6EE03A0BC5FE0D2645EB3D5C629E6A74F",
+  "metrics": {
+    "inner_l1_ratio": {
+      "median": 1.0131618773447038,
+      "min": 0.9852504232347539,
+      "max": 1.02737469481657
+    },
+    "inner_base_signed_error": {
+      "median": -0.0051015515604889965,
+      "min": -0.036365466962200166,
+      "max": 0.008907515891804257
+    },
+    "inner_candidate_signed_error": {
+      "median": -0.028901809120679956,
+      "min": -0.050130767171012364,
+      "max": -0.014161871609928137
+    },
+    "inner_correction_mean": {
+      "median": -0.023045665584504604,
+      "min": -0.02775127813220024,
+      "max": -0.01091230008751154
+    },
+    "inner_error_correction_correlation": {
+      "median": 0.13799762501699253,
+      "min": 0.03279427652432449,
+      "max": 0.24524642984094516
+    },
+    "outer_l1_ratio": {
+      "median": 0.7547947584141772,
+      "min": 0.624295638830567,
+      "max": 0.8608861014187493
+    },
+    "outer_base_signed_error": {
+      "median": 0.045654196031300706,
+      "min": 0.013237922343232785,
+      "max": 0.05454401098030324
+    },
+    "outer_candidate_signed_error": {
+      "median": 0.026183234929228173,
+      "min": 0.005998074773020307,
+      "max": 0.03633447714482206
+    },
+    "outer_correction_mean": {
+      "median": -0.01910029537975788,
+      "min": -0.02135258913040161,
+      "max": -0.007239846512675285
+    },
+    "outer_error_correction_correlation": {
+      "median": 0.6157067112865624,
+      "min": 0.38409993321447067,
+      "max": 0.7480364319601693
+    },
+    "all_boundary_l1_ratio": {
+      "median": 0.9218824642135894,
+      "min": 0.8546689702852277,
+      "max": 0.9576433283915194
+    },
+    "all_boundary_base_signed_error": {
+      "median": 0.02460968229525725,
+      "min": -0.007829894554762842,
+      "max": 0.030341304083641003
+    },
+    "all_boundary_candidate_signed_error": {
+      "median": 0.0014370228497350241,
+      "min": -0.017841267282662547,
+      "max": 0.0164712268282184
+    },
+    "all_boundary_correction_mean": {
+      "median": -0.020805404521524906,
+      "min": -0.02384570799767971,
+      "max": -0.010011373087763786
+    },
+    "all_boundary_error_correction_correlation": {
+      "median": 0.28434506474382776,
+      "min": 0.1750407627029608,
+      "max": 0.39688679634385954
+    },
+    "saturated_editable_fraction": {
+      "median": 3.124199423897626e-06,
+      "min": 0.0,
+      "max": 6.104850812708265e-05
+    },
+    "editable_abs_correction_median": {
+      "median": 0.0134802907705307,
+      "min": 0.006250441074371338,
+      "max": 0.015719711780548096
+    },
+    "paired_boundary_gradient_l1_ratio": {
+      "median": 0.9695653668653138,
+      "min": 0.9365151977457626,
+      "max": 0.9945467708292868
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "gate": "decomposition_scale_visual",
+  "status": "PASS",
+  "selected_low_size": 16,
+  "reviewer": "jackey+Codex",
+  "note": "All six train-only cases were reviewed in sagittal, coronal, and axial views. Low16 preserves global neonatal brain contours, bilateral layout, and major low-frequency structures without empty brains, missing hemispheres, discontinuity, or global collapse. Its blockiness and blur are expected for the low-frequency stage; high-frequency boundaries and texture are assigned to the strict Q-residual Stage2. Low32 is sharper but is retained only as a scale reference.",
+  "recorded_utc": "2026-07-29T09:12:46.932360+00:00",
+  "manual_decision": true,
+  "dataset": "code/ultra/19b_external_anatomy_generation/dataset/step19b_multiscale_latents.pt",
+  "dataset_sha256": "D8F5F7EA1050164728096252E5E894A02D6066EBB979EC2E2070430CD9266DED",
+  "scale_audit_summary": "code/ultra/19b_external_anatomy_generation/audit/decomposition_scale/scale_audit_summary.json",
+  "scale_audit_summary_sha256": "76CC1A83496D4025BF3E43CF2A13A0CB02C0D9A99186CA2453142E0F21650954",
+  "scale_metrics": "code/ultra/19b_external_anatomy_generation/audit/decomposition_scale/scale_audit_metrics.csv",
+  "scale_metrics_sha256": "CA2A08E0E7F524E78EE84B2212C89C1C9658889AD5D9FED19BB92366E0140517",
+  "montage_sha256": {
+    "sagittal": "77879BC73FD9067CA1ADB9C36D6D3548FD662835177C6EC6433B7771B252E089",
+    "coronal": "606CA8DAE4D5168020BD16CEDC3D8FDE3E286C496E0E7DEE3BF611429EB45D55",
+    "axial": "40FEBBF42FA6DC3894FB83F199C9234E8CAA542BDE14DAF78C2AEAA8DB14FED3"
+  },
+  "numeric_audit_sha256": "29480140D2629D027F444965836F5FDF78ABB2C93004A1365BC2FF33CB869114",
+  "support_visual_gate_sha256": "6802A00B8464B10C633AC6A5CC046BB5E0E78F82F0F447C013EBF5FB2A28D597",
+  "autoencoder_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+  "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+  "latent_sha256": "B7CD44E5E781B34DB7E07B2E946CAE2DF8698842491785C80CD5B264B92469F2",
+  "subjects": [
+    "144",
+    "370",
+    "323",
+    "303",
+    "456",
+    "305"
+  ],
+  "interpretation": "PASS freezes the selected deterministic low-frequency scale before any diffusion result is observed; FAIL forbids Stage 1 training."
+}

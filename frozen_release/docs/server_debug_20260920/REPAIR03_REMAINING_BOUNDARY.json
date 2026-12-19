@@ -1,0 +1,79 @@
+{
+  "status": "FIT_ONLY_REMAINING_ERROR_LOCALIZATION",
+  "n_fit_sources": 8,
+  "generated_variants_per_source": 1,
+  "claim_boundary": "Intensity oracle uses source MRI; no deployable correction, no independent anatomical truth, no causal model-stage attribution.",
+  "protocol_sha256": "122956324F16602B8B2A430461B8DE396C667472CEAF7454861372E7972C0AFC",
+  "metrics": {
+    "B0_asd": {
+      "median": 0.4672639760190175,
+      "min": 0.3984405158319412,
+      "max": 1.5742513908836075
+    },
+    "B0_hd95": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 9.539392014169456
+    },
+    "B0_threshold_delta": {
+      "median": 0.0078125,
+      "min": -0.0234375,
+      "max": 0.0234375
+    },
+    "B0_surface_error_fraction_inside_gate": {
+      "median": 0.9128770531025762,
+      "min": 0.07557962910327343,
+      "max": 0.9820880866103197
+    },
+    "candidate_asd": {
+      "median": 0.45085141965651776,
+      "min": 0.3894905381487203,
+      "max": 1.5600726683608817
+    },
+    "candidate_hd95": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 9.539392014169456
+    },
+    "candidate_threshold_delta": {
+      "median": 0.0078125,
+      "min": -0.015625,
+      "max": 0.0234375
+    },
+    "candidate_surface_error_fraction_inside_gate": {
+      "median": 0.9109030409435586,
+      "min": 0.07029748875887297,
+      "max": 0.9803569366434465
+    },
+    "intensity_oracle_asd": {
+      "median": 0.35341553601183456,
+      "min": 0.3021135350708768,
+      "max": 1.534835633017156
+    },
+    "intensity_oracle_hd95": {
+      "median": 1.0,
+      "min": 1.0,
+      "max": 9.539392014169456
+    },
+    "intensity_oracle_threshold_delta": {
+      "median": 0.0078125,
+      "min": -0.015625,
+      "max": 0.0234375
+    },
+    "intensity_oracle_surface_error_fraction_inside_gate": {
+      "median": 0.8933255145573429,
+      "min": 0.057263268065618524,
+      "max": 0.9808966173747651
+    },
+    "candidate_asd_ratio": {
+      "median": 0.9725662927567649,
+      "min": 0.9618688603176958,
+      "max": 0.9909933555689809
+    },
+    "oracle_asd_ratio": {
+      "median": 0.7613197032173272,
+      "min": 0.7151181544276399,
+      "max": 0.9749622213486958
+    }
+  }
+}

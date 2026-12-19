@@ -1,0 +1,152 @@
+[
+  {
+    "group": "real_only",
+    "seed": 20260718,
+    "epochs_run": 100,
+    "best_epoch": 70,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.29667100186827455,
+    "test_dice": 0.3498048676279978,
+    "checkpoint_sha256": "CD3D664042CF67E13882F555A0F59BE98EBB174C9B689053498D97B067EA99B1"
+  },
+  {
+    "group": "real_only",
+    "seed": 20260719,
+    "epochs_run": 75,
+    "best_epoch": 45,
+    "selected_threshold": 0.2,
+    "best_val_soft_dice": 0.2616460124233299,
+    "test_dice": 0.28642130316688513,
+    "checkpoint_sha256": "995FCDDC44C01C02984358E969B8374755C7FA06DD38AB2626351DCC0DA06549"
+  },
+  {
+    "group": "real_only",
+    "seed": 20260720,
+    "epochs_run": 83,
+    "best_epoch": 53,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.29821108351760006,
+    "test_dice": 0.29625519137552564,
+    "checkpoint_sha256": "97895F2219DB2CCED57163B6C58570066610B1F94E2EE9E4E2F14C7A884E037A"
+  },
+  {
+    "group": "traditional",
+    "seed": 20260718,
+    "epochs_run": 63,
+    "best_epoch": 33,
+    "selected_threshold": 0.6,
+    "best_val_soft_dice": 0.2174731722250547,
+    "test_dice": 0.3161645083824009,
+    "checkpoint_sha256": "4CD2F9A48D79A463867917F03CBA395D4C413937C19F7DFFF759B75D71165B3E"
+  },
+  {
+    "group": "traditional",
+    "seed": 20260719,
+    "epochs_run": 115,
+    "best_epoch": 85,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.3327948890943982,
+    "test_dice": 0.31959511753338676,
+    "checkpoint_sha256": "0CAF9961387A1E4E473BA70B684FF2027CD6214E1FE177ECF27000DFDC478CFF"
+  },
+  {
+    "group": "traditional",
+    "seed": 20260720,
+    "epochs_run": 72,
+    "best_epoch": 42,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.26746312190911414,
+    "test_dice": 0.294388845472697,
+    "checkpoint_sha256": "D52724149BF3E094BA13C77677B85181E23854EF6035E3E0F978D9AE59D0404A"
+  },
+  {
+    "group": "copy_paste",
+    "seed": 20260718,
+    "epochs_run": 101,
+    "best_epoch": 71,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.2528866181457561,
+    "test_dice": 0.3052004205888106,
+    "checkpoint_sha256": "EB72BB5DEC3CF30CF93B2577E9B4E521683586E5B51336530C4902AD24CC9344"
+  },
+  {
+    "group": "copy_paste",
+    "seed": 20260719,
+    "epochs_run": 78,
+    "best_epoch": 48,
+    "selected_threshold": 0.35,
+    "best_val_soft_dice": 0.2689169286152296,
+    "test_dice": 0.27064880312691175,
+    "checkpoint_sha256": "F6F003385E89CB8069A14BEDA92B5F0FA854CC55BEFC55BED239A2625EDC0EDC"
+  },
+  {
+    "group": "copy_paste",
+    "seed": 20260720,
+    "epochs_run": 72,
+    "best_epoch": 42,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.2656218546864672,
+    "test_dice": 0.28539876773486106,
+    "checkpoint_sha256": "04A348185C62E63111BA1908C11C71A92A6D94E632C62011E50EC9D589C3045A"
+  },
+  {
+    "group": "step13",
+    "seed": 20260718,
+    "epochs_run": 77,
+    "best_epoch": 47,
+    "selected_threshold": 0.3,
+    "best_val_soft_dice": 0.24205162299158722,
+    "test_dice": 0.26892702790602646,
+    "checkpoint_sha256": "859E22F3A5BF592F0555BBDB1C149FB8CF5914C8B1B682703551044BECA4F535"
+  },
+  {
+    "group": "step13",
+    "seed": 20260719,
+    "epochs_run": 69,
+    "best_epoch": 39,
+    "selected_threshold": 0.2,
+    "best_val_soft_dice": 0.19278054452369103,
+    "test_dice": 0.24461309872667614,
+    "checkpoint_sha256": "A18C07959025BDC8139BD811B11CDD183A7CD2A2DA8017C4FC3BB935B55B1FBF"
+  },
+  {
+    "group": "step13",
+    "seed": 20260720,
+    "epochs_run": 77,
+    "best_epoch": 47,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.22168631072998762,
+    "test_dice": 0.28291380868924537,
+    "checkpoint_sha256": "44EAE66870DE15EBADD2204086FEEE61D3CA5B48BE1171CDFCDC8332DC345473"
+  },
+  {
+    "group": "step16c",
+    "seed": 20260718,
+    "epochs_run": 87,
+    "best_epoch": 57,
+    "selected_threshold": 0.4,
+    "best_val_soft_dice": 0.268400828934796,
+    "test_dice": 0.30472694097988673,
+    "checkpoint_sha256": "0EC7FB23886449460ABC839AA9460F936F43E3C92197BF229BB30EF6CD88145C"
+  },
+  {
+    "group": "step16c",
+    "seed": 20260719,
+    "epochs_run": 106,
+    "best_epoch": 76,
+    "selected_threshold": 0.1,
+    "best_val_soft_dice": 0.27944795182646825,
+    "test_dice": 0.31187037131714496,
+    "checkpoint_sha256": "37E11C6A6121021D723FFA55CC6AD3E0A983F1084168835074A28166145A6D2D"
+  },
+  {
+    "group": "step16c",
+    "seed": 20260720,
+    "epochs_run": 100,
+    "best_epoch": 70,
+    "selected_threshold": 0.15,
+    "best_val_soft_dice": 0.3620828075965472,
+    "test_dice": 0.3084251273230832,
+    "checkpoint_sha256": "A4A18AB2F520416117B46BC7938F068803289DBE4A13D1BD233D0570E5CE53EB"
+  }
+]

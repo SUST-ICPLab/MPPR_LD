@@ -1,0 +1,83 @@
+{
+  "status": "FIT_ONLY_GRADIENT_DIAGNOSIS_NO_UPDATES",
+  "n_fit_sources": 8,
+  "selection": "fit positions 0,4,8,12,16,20,24,28 fixed before gradient evaluation; two per lesion-size stratum",
+  "protocol_sha256": "D23F2ACEAA7196970421394770BB63947E49227A08EC20915F7D4C1B5FAB0C53",
+  "metrics": {
+    "lesion_grad_norm": {
+      "median": 1.9781452417373657,
+      "min": 0.7114158272743225,
+      "max": 6.307228088378906
+    },
+    "lesion_loss": {
+      "median": 0.04010234959423542,
+      "min": 0.020155716687440872,
+      "max": 0.08960521221160889
+    },
+    "boundary_cosine_lesion": {
+      "median": 0.3916493058204651,
+      "min": -0.6750830411911011,
+      "max": 0.7169293165206909,
+      "conflicting_cases": 3
+    },
+    "boundary_grad_norm": {
+      "median": 0.8482337296009064,
+      "min": 0.5817792415618896,
+      "max": 1.3226548433303833
+    },
+    "boundary_loss": {
+      "median": 0.09225647896528244,
+      "min": 0.06106221303343773,
+      "max": 0.10200309008359909
+    },
+    "far_grad_norm": {
+      "median": 2.6260958909988403,
+      "min": 1.637715458869934,
+      "max": 2.9208240509033203
+    },
+    "far_loss": {
+      "median": 0.011831594631075859,
+      "min": 0.004533797036856413,
+      "max": 0.023002617061138153
+    },
+    "boundary_cosine_far": {
+      "median": -0.04787968099117279,
+      "min": -0.6714168787002563,
+      "max": 0.9638891220092773,
+      "conflicting_cases": 4
+    },
+    "interior_grad_norm": {
+      "median": 1.5502254962921143,
+      "min": 0.4910840690135956,
+      "max": 5.161624431610107
+    },
+    "interior_loss": {
+      "median": 0.035897182300686836,
+      "min": 0.026298465207219124,
+      "max": 0.06764698773622513
+    },
+    "boundary_cosine_interior": {
+      "median": 0.6254246532917023,
+      "min": 0.001941600814461708,
+      "max": 0.8773428201675415,
+      "conflicting_cases": 0
+    },
+    "original_grad_norm": {
+      "median": 2.9151586294174194,
+      "min": 1.9866374731063843,
+      "max": 3.317065477371216
+    },
+    "original_loss": {
+      "median": 0.06553801149129868,
+      "min": 0.04967332258820534,
+      "max": 0.08446810394525528
+    },
+    "boundary_cosine_original": {
+      "median": 0.6417025029659271,
+      "min": -0.08183127641677856,
+      "max": 0.8129423260688782,
+      "conflicting_cases": 1
+    }
+  },
+  "interpretation": "Negative cosine means the infinitesimal boundary descent direction increases the other loss; not a finite-step efficacy claim."
+}

@@ -1,0 +1,143 @@
+{
+  "schema_version": "step19b_stage2_one_time_final_test_v1",
+  "status": "REGISTERED_BEFORE_TEST_ACCESS",
+  "registered_utc": "2026-07-31T04:48:11.523485+00:00",
+  "scientific_role": "single immutable final evaluation after all model selection",
+  "stage1_promotion": {
+    "path": "code/ultra/19b_external_anatomy_generation/evaluation/STAGE1_TWO_SEED_PROMOTION.json",
+    "sha256": "4D317CC5492C534548278A52B34F2E25280AAB3C038DA4048DF1D5C2C107B2F9"
+  },
+  "stage2_promotion": {
+    "path": "code/ultra/19b_external_anatomy_generation/evaluation/STAGE2_TWO_SEED_PROMOTION.json",
+    "sha256": "D115E02DFA9C839ED3A2171358E37F0CEA979C428E71E19A6577C46B3995BBA9"
+  },
+  "stage1_models": [
+    {
+      "training_seed": 20260730,
+      "path": "code/ultra/19b_external_anatomy_generation/outputs/step19b_stage1_low16_seed20260730/checkpoints/best.pt",
+      "sha256": "165740BC79BBBDD824AA9BDB3949F58685EF602FE7286B921BE2ECD9F44210D3"
+    },
+    {
+      "training_seed": 20260731,
+      "path": "code/ultra/19b_external_anatomy_generation/outputs/step19b_stage1_low16_seed20260731/checkpoints/best.pt",
+      "sha256": "B347C69E6BA2D99EA9D687369E84B42E1DD53005E8004AAE7259DE8D8C1FD6FB"
+    }
+  ],
+  "stage2_model": {
+    "training_seed": 20260732,
+    "path": "code/ultra/19b_external_anatomy_generation/outputs/step19b_stage2_qres64_bc40_seed20260732/checkpoints/best.pt",
+    "sha256": "1AA833B4984B8DC40C7BFEF277E5D6779F6038532E43C9D321931F507C03A078"
+  },
+  "autoencoder": {
+    "path": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+    "sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+    "latent_source": "deterministic_mu"
+  },
+  "train_validation_latents": {
+    "path": "code/ultra/19b_external_anatomy_generation/integration/reencoded_train_val/reencoded_latents.pt",
+    "sha256": "B7CD44E5E781B34DB7E07B2E946CAE2DF8698842491785C80CD5B264B92469F2",
+    "normalization_fit_split": "train",
+    "test_physically_excluded": true,
+    "content_opened_at_registration": false
+  },
+  "train_validation_dataset": {
+    "path": "code/ultra/19b_external_anatomy_generation/dataset/step19b_multiscale_latents.pt",
+    "sha256": "D8F5F7EA1050164728096252E5E894A02D6066EBB979EC2E2070430CD9266DED",
+    "test_physically_excluded": true
+  },
+  "metadata": {
+    "path": "data-new/BONBID_HIE/metadata.csv",
+    "sha256": "F442C1757BA3320555292A5BA1C0C63EF33622C1951EAE58B0307BE68B76E417",
+    "metadata_only": true
+  },
+  "canonical_split": {
+    "path": "code/ultra/18_downstream_validation/datasets/step18_split_final/holdout/subject_split.csv",
+    "sha256": "1DA3AA2E19692307C6CAE930BEF43C16DD63FA09C5889119454B56A5E4933582"
+  },
+  "test_manifest": {
+    "path": "code/ultra/19b_external_anatomy_generation/final_test/TEST_SUBJECT_MANIFEST.csv",
+    "sha256": "24096B4A86E27CEB6D760DA42D252DE432FE9642CF4CB66C8C4651514870BE52",
+    "subject_count": 16
+  },
+  "sampling": {
+    "stage1_ddim_steps": 100,
+    "stage1_guidance_scale": 1.5,
+    "stage2_ddim_steps": 100,
+    "stage2_guidance_scale": 1.0,
+    "precision": "fp32",
+    "stage1_sample_seeds": [
+      20261001,
+      20261002,
+      20261003,
+      20261004
+    ],
+    "stage2_oracle_sample_seeds": [
+      20261001,
+      20261002
+    ],
+    "stage2_end_to_end_sample_seeds": [
+      20261001,
+      20261002,
+      20261003,
+      20261004
+    ],
+    "stage1_generated_low_variants_per_subject": 4,
+    "stage2_oracle_samples_per_subject": 2,
+    "stage2_end_to_end_samples_per_subject": 4,
+    "stage2_lesion_null_samples_per_subject": 1
+  },
+  "thresholds": {
+    "q_residual_D_max_abs_exclusive": 1e-05,
+    "parent_low_preservation_max_abs_exclusive": 1e-05,
+    "manifold_rms_nn_train_max": 2.008244812488556,
+    "manifold_fraction_min": 0.9,
+    "memorization_rms_nn_train_min": 0.022590477466583252,
+    "diversity_rms_interval_inclusive": [
+      0.06497383117675781,
+      2.176494061946869
+    ],
+    "normalized_channel_abs_mean_max": 1.0,
+    "normalized_channel_std_interval_inclusive": [
+      0.25,
+      2.0
+    ],
+    "condition_response_ratio_median_min": 1.05,
+    "condition_response_fraction_gt_1_min": 0.6,
+    "decoded_gradient_interval_inclusive": [
+      0.016968884970992804,
+      0.052176497876644135
+    ],
+    "decoded_support_mae_max": 0.6319141387939453,
+    "own_support_mae_must_be_lower_than_shifted": true
+  },
+  "registered_outputs": {
+    "sample_output_dir": "code/ultra/19b_external_anatomy_generation/final_test/samples/step19b_stage2_final_test",
+    "sample_payload": "code/ultra/19b_external_anatomy_generation/final_test/samples/step19b_stage2_final_test/stage2_final_test_samples.pt",
+    "run_receipt": "code/ultra/19b_external_anatomy_generation/final_test/samples/step19b_stage2_final_test/RUN_RECEIPT.json",
+    "audit_output_dir": "code/ultra/19b_external_anatomy_generation/final_test/evaluation/step19b_stage2_final_test_gate",
+    "audit_summary": "code/ultra/19b_external_anatomy_generation/final_test/evaluation/step19b_stage2_final_test_gate/stage2_final_test_audit_summary.json",
+    "final_gate": "code/ultra/19b_external_anatomy_generation/final_test/evaluation/step19b_stage2_final_test_gate/STAGE2_FINAL_TEST_GATE.json"
+  },
+  "implementation_hashes": {
+    "common_sha256": "8886AF7EAA40F11D119F5E4D7FC34C3A99D7C08961B2257D39D846D9B7674D1D",
+    "stage1_common_sha256": "B3A20F81C61FB74D296F76E6E4458ECD7A79D4D0CAAA704E483B831113AF5730",
+    "stage2_common_sha256": "29B2792A72D69F3EC3E0F0D93879476007271E518F7D76FC22E301C03B81875D",
+    "train_stage1_low16_sha256": "15854DF068F309DD47F4FB2B0D47F46301B7ECF8054BA32905A0B713571B9750",
+    "train_stage2_residual_sha256": "1113F18DE0D95B20DE3AE0E6D7B689252DC4129119D1593C8564B1C5D3736A61",
+    "audit_stage1_low16_sha256": "6F95DB76CE806BCFDEF030E0B071D86228C19DAD932F9726749BEBD1BC623581",
+    "audit_stage2_validation_sha256": "005F4CB950701EA3DDF140A499CC338DA30C66E0530BC1458594271ACA3A8511",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "final_test_common_sha256": "F997263ECE83559B13A9B45E7003FACBD36E000602AF1CBA0790D4E454AFE94B",
+    "register_stage2_final_test_protocol_sha256": "7FFE316F72F843EF4B9C09FC35D2231B8485FF08DCF376B5BAD0B7334A095199",
+    "sample_stage2_final_test_sha256": "009CF658FDA37B079F76AC54B1267E99D3A5147B7BA583CE8498FCB31ADA65CD",
+    "audit_stage2_final_test_sha256": "C55B64E30CBF96D37FBC8B9D996063977D2E7B554F882CAB768492403D2CD5C3",
+    "record_stage2_final_test_gate_sha256": "5845396610AF48C4D5AC896A0FB92866AE9224042209F7618F8D02946E6B3DE9"
+  },
+  "test_access_authorized": true,
+  "test_used_at_registration": false,
+  "one_time_execution": true,
+  "rerun_after_fail_forbidden": true,
+  "test_driven_retuning_forbidden": true,
+  "random_generated_to_real_paired_metrics_forbidden": true,
+  "allowed_test_metrics": "distributional, structural, conditional-response and human visual assessment only"
+}

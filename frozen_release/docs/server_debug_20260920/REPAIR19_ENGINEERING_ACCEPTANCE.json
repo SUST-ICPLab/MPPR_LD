@@ -1,0 +1,476 @@
+{
+  "status": "PASS_FIXED_SOURCE_ASSISTED_REPAIR_ENGINEERING_ACCEPTANCE",
+  "primary_seed": 20260920,
+  "training_seeds": [
+    20260920,
+    20260921
+  ],
+  "all_quality_gates_pass": true,
+  "real_inference_integration_exact": true,
+  "native_parameters": 4056,
+  "trial_protocol_sha256": "5F0E6036E1AA24D7A6913FD2634BCCA946AF532842D3D1980F63C40B23757ACB",
+  "base_ae_sha256": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+  "frozen_stage2_sha256": "D9CC521F229B42DB390A79DACCEFB26E35EFC24DE0171EF73812D91F9104C7FD",
+  "normalization_dataset_sha256": "E229144749F57221FE5ED7A1D5FF8D64E0190258249FF528E4D68E194CBEC71A",
+  "quality": {
+    "tune": {
+      "20260920": {
+        "original_values": {
+          "boundary_vs_B0": 0.7728129353559675,
+          "boundary_vs_B1": 0.9057790485788654,
+          "global_vs_B0": 0.9225546769122649,
+          "lesion_vs_B0": 1.0,
+          "interior_vs_B0": 1.0,
+          "boundary_p90_vs_B0": 0.7678678754513206,
+          "generated_boundary_vs_B0": 0.1854936310903674,
+          "generated_support_vs_B0": 0.8928479235746218,
+          "generated_contrast_absolute_change": 0.0,
+          "diversity_ratio": 1.0,
+          "condition_lesion_ratio": 1.0,
+          "condition_outside_ratio": 0.9832475652883537
+        },
+        "expanded_values": {
+          "independent_asd_vox_ratio": 0.9442049922662316,
+          "independent_hd95_vox_ratio": 1.0,
+          "outer_absolute_error_ratio": 0.6725446985071811,
+          "paired_global_l1": {
+            "baseline_max": 0.0319960713672021,
+            "candidate_max": 0.0299514085975196,
+            "failure_threshold_B0_p90": 0.03180485418661266,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          },
+          "paired_lesion_l1": {
+            "baseline_max": 0.0746169390658419,
+            "candidate_max": 0.0746169390658419,
+            "failure_threshold_B0_p90": 0.05422714911785344,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "paired_boundary_l1": {
+            "baseline_max": 0.0724896677120299,
+            "candidate_max": 0.0572748607573176,
+            "failure_threshold_B0_p90": 0.07135470754254007,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          },
+          "paired_interior_l1": {
+            "baseline_max": 0.0673783158854672,
+            "candidate_max": 0.0673783158854672,
+            "failure_threshold_B0_p90": 0.0427933808134888,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "generated_independent_asd_vox": {
+            "baseline_max": 0.5566344472385905,
+            "candidate_max": 0.5336887878453431,
+            "failure_threshold_B0_p90": 0.5273483829545912,
+            "baseline_failures": 2,
+            "candidate_failures": 1
+          },
+          "generated_independent_hd95_vox": {
+            "baseline_max": 1.4142135623730951,
+            "candidate_max": 1.4142135623730951,
+            "failure_threshold_B0_p90": 1.4142135623730951,
+            "baseline_failures": 0,
+            "candidate_failures": 0
+          },
+          "generated_outer_absolute_error": {
+            "baseline_max": 0.0699593622593851,
+            "candidate_max": 0.0473354347849846,
+            "failure_threshold_B0_p90": 0.06073820355061191,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          }
+        },
+        "whole_diversity": {
+          "median": 0.9601903557777405,
+          "source_bootstrap_95ci": [
+            0.9577122926712036,
+            0.9633818864822388
+          ],
+          "min": 0.9561044573783875,
+          "max": 0.9699932932853699,
+          "n_sources": 12
+        },
+        "editable_band_diversity": {
+          "median": 0.8535378575325012,
+          "source_bootstrap_95ci": [
+            0.84086874127388,
+            0.8609168529510498
+          ],
+          "min": 0.7810384035110474,
+          "max": 0.8694668412208557,
+          "n_sources": 12
+        },
+        "latent_invariants": {
+          "status": "PASS",
+          "q_blockmean_maxabs": 3.91155481338501e-07,
+          "low_preservation_maxabs": 1.1920928955078125e-06,
+          "scope": "Actual unchanged conditioned and null latent inputs, two variants, evaluated split; not a decoded-image low-frequency invariance claim."
+        },
+        "all_checks_pass": true
+      },
+      "20260921": {
+        "original_values": {
+          "boundary_vs_B0": 0.7765776600022551,
+          "boundary_vs_B1": 0.9242005209919835,
+          "global_vs_B0": 0.9234104548871587,
+          "lesion_vs_B0": 1.0,
+          "interior_vs_B0": 1.0,
+          "boundary_p90_vs_B0": 0.7898860123060242,
+          "generated_boundary_vs_B0": 0.3007446363852701,
+          "generated_support_vs_B0": 0.8010710138202588,
+          "generated_contrast_absolute_change": 0.0,
+          "diversity_ratio": 1.0,
+          "condition_lesion_ratio": 1.0,
+          "condition_outside_ratio": 0.9841747072322229
+        },
+        "expanded_values": {
+          "independent_asd_vox_ratio": 0.9436076247531354,
+          "independent_hd95_vox_ratio": 1.0,
+          "outer_absolute_error_ratio": 0.6702172096388057,
+          "paired_global_l1": {
+            "baseline_max": 0.0319960713672021,
+            "candidate_max": 0.0301453133437081,
+            "failure_threshold_B0_p90": 0.03180485418661266,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          },
+          "paired_lesion_l1": {
+            "baseline_max": 0.0746169390658419,
+            "candidate_max": 0.0746169390658419,
+            "failure_threshold_B0_p90": 0.05422714911785344,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "paired_boundary_l1": {
+            "baseline_max": 0.0724896677120299,
+            "candidate_max": 0.0573691609621063,
+            "failure_threshold_B0_p90": 0.07135470754254007,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          },
+          "paired_interior_l1": {
+            "baseline_max": 0.0673783158854672,
+            "candidate_max": 0.0673783158854672,
+            "failure_threshold_B0_p90": 0.0427933808134888,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "generated_independent_asd_vox": {
+            "baseline_max": 0.5566344472385905,
+            "candidate_max": 0.5335275819479322,
+            "failure_threshold_B0_p90": 0.5273483829545912,
+            "baseline_failures": 2,
+            "candidate_failures": 1
+          },
+          "generated_independent_hd95_vox": {
+            "baseline_max": 1.4142135623730951,
+            "candidate_max": 1.4142135623730951,
+            "failure_threshold_B0_p90": 1.4142135623730951,
+            "baseline_failures": 0,
+            "candidate_failures": 0
+          },
+          "generated_outer_absolute_error": {
+            "baseline_max": 0.0699593622593851,
+            "candidate_max": 0.0472559881816403,
+            "failure_threshold_B0_p90": 0.06073820355061191,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          }
+        },
+        "whole_diversity": {
+          "median": 0.9613600969314575,
+          "source_bootstrap_95ci": [
+            0.9594631791114807,
+            0.9644708037376404
+          ],
+          "min": 0.9576794505119324,
+          "max": 0.9719107747077942,
+          "n_sources": 12
+        },
+        "editable_band_diversity": {
+          "median": 0.8583125174045563,
+          "source_bootstrap_95ci": [
+            0.8469904065132141,
+            0.8642906844615936
+          ],
+          "min": 0.7950279712677002,
+          "max": 0.8736698031425476,
+          "n_sources": 12
+        },
+        "latent_invariants": {
+          "status": "PASS",
+          "q_blockmean_maxabs": 3.91155481338501e-07,
+          "low_preservation_maxabs": 1.1920928955078125e-06,
+          "scope": "Actual unchanged conditioned and null latent inputs, two variants, evaluated split; not a decoded-image low-frequency invariance claim."
+        },
+        "all_checks_pass": true
+      }
+    },
+    "audit": {
+      "20260920": {
+        "original_values": {
+          "boundary_vs_B0": 0.7324947499041807,
+          "boundary_vs_B1": 0.91346250608509,
+          "global_vs_B0": 0.9088052534888544,
+          "lesion_vs_B0": 1.0,
+          "interior_vs_B0": 1.0,
+          "boundary_p90_vs_B0": 0.756392312842185,
+          "generated_boundary_vs_B0": 0.190722614320183,
+          "generated_support_vs_B0": 0.8110166536692943,
+          "generated_contrast_absolute_change": 0.0,
+          "diversity_ratio": 1.0,
+          "condition_lesion_ratio": 1.0,
+          "condition_outside_ratio": 0.9822470885925031
+        },
+        "expanded_values": {
+          "independent_asd_vox_ratio": 0.9254565377545364,
+          "independent_hd95_vox_ratio": 1.0,
+          "outer_absolute_error_ratio": 0.5606471060417031,
+          "paired_global_l1": {
+            "baseline_max": 0.0307492146333737,
+            "candidate_max": 0.0286755795611026,
+            "failure_threshold_B0_p90": 0.028572855424120622,
+            "baseline_failures": 2,
+            "candidate_failures": 1
+          },
+          "paired_lesion_l1": {
+            "baseline_max": 0.093439596427943,
+            "candidate_max": 0.093439596427943,
+            "failure_threshold_B0_p90": 0.06321042170881475,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "paired_boundary_l1": {
+            "baseline_max": 0.0939704104238166,
+            "candidate_max": 0.073173801971937,
+            "failure_threshold_B0_p90": 0.07588026715741812,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          },
+          "paired_interior_l1": {
+            "baseline_max": 0.0492385124794325,
+            "candidate_max": 0.0492385124794325,
+            "failure_threshold_B0_p90": 0.04350455778842737,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "generated_independent_asd_vox": {
+            "baseline_max": 0.5742320085077564,
+            "candidate_max": 0.5514030115237429,
+            "failure_threshold_B0_p90": 0.5251099668134164,
+            "baseline_failures": 2,
+            "candidate_failures": 1
+          },
+          "generated_independent_hd95_vox": {
+            "baseline_max": 1.4142135623730951,
+            "candidate_max": 1.4142135623730951,
+            "failure_threshold_B0_p90": 1.3935028842544406,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "generated_outer_absolute_error": {
+            "baseline_max": 0.0746544655309312,
+            "candidate_max": 0.0431955086015915,
+            "failure_threshold_B0_p90": 0.06425739888801889,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          }
+        },
+        "whole_diversity": {
+          "median": 0.9600928723812103,
+          "source_bootstrap_95ci": [
+            0.9583761394023895,
+            0.9634914398193359
+          ],
+          "min": 0.9578627347946167,
+          "max": 0.9690983295440674,
+          "n_sources": 12
+        },
+        "editable_band_diversity": {
+          "median": 0.8528257012367249,
+          "source_bootstrap_95ci": [
+            0.8451219797134399,
+            0.8540825247764587
+          ],
+          "min": 0.8292351365089417,
+          "max": 0.869993269443512,
+          "n_sources": 12
+        },
+        "latent_invariants": {
+          "status": "PASS",
+          "q_blockmean_maxabs": 6.07222318649292e-07,
+          "low_preservation_maxabs": 1.1920928955078125e-06,
+          "scope": "Actual unchanged conditioned and null latent inputs, two variants, evaluated split; not a decoded-image low-frequency invariance claim."
+        },
+        "all_checks_pass": true
+      },
+      "20260921": {
+        "original_values": {
+          "boundary_vs_B0": 0.7372931522033508,
+          "boundary_vs_B1": 0.9179378159434798,
+          "global_vs_B0": 0.9074652778020185,
+          "lesion_vs_B0": 1.0,
+          "interior_vs_B0": 1.0,
+          "boundary_p90_vs_B0": 0.7655455767244673,
+          "generated_boundary_vs_B0": 0.2824018831537131,
+          "generated_support_vs_B0": 0.7828641532971679,
+          "generated_contrast_absolute_change": 0.0,
+          "diversity_ratio": 1.0,
+          "condition_lesion_ratio": 1.0,
+          "condition_outside_ratio": 0.9828679753247552
+        },
+        "expanded_values": {
+          "independent_asd_vox_ratio": 0.9255134116955315,
+          "independent_hd95_vox_ratio": 1.0,
+          "outer_absolute_error_ratio": 0.5604058755228385,
+          "paired_global_l1": {
+            "baseline_max": 0.0307492146333737,
+            "candidate_max": 0.0287624103578829,
+            "failure_threshold_B0_p90": 0.028572855424120622,
+            "baseline_failures": 2,
+            "candidate_failures": 1
+          },
+          "paired_lesion_l1": {
+            "baseline_max": 0.093439596427943,
+            "candidate_max": 0.093439596427943,
+            "failure_threshold_B0_p90": 0.06321042170881475,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "paired_boundary_l1": {
+            "baseline_max": 0.0939704104238166,
+            "candidate_max": 0.0731252918534574,
+            "failure_threshold_B0_p90": 0.07588026715741812,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          },
+          "paired_interior_l1": {
+            "baseline_max": 0.0492385124794325,
+            "candidate_max": 0.0492385124794325,
+            "failure_threshold_B0_p90": 0.04350455778842737,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "generated_independent_asd_vox": {
+            "baseline_max": 0.5742320085077564,
+            "candidate_max": 0.5510560731634175,
+            "failure_threshold_B0_p90": 0.5251099668134164,
+            "baseline_failures": 2,
+            "candidate_failures": 1
+          },
+          "generated_independent_hd95_vox": {
+            "baseline_max": 1.4142135623730951,
+            "candidate_max": 1.4142135623730951,
+            "failure_threshold_B0_p90": 1.3935028842544406,
+            "baseline_failures": 2,
+            "candidate_failures": 2
+          },
+          "generated_outer_absolute_error": {
+            "baseline_max": 0.0746544655309312,
+            "candidate_max": 0.0439874529929263,
+            "failure_threshold_B0_p90": 0.06425739888801889,
+            "baseline_failures": 2,
+            "candidate_failures": 0
+          }
+        },
+        "whole_diversity": {
+          "median": 0.9615452289581299,
+          "source_bootstrap_95ci": [
+            0.9599204063415527,
+            0.9644906222820282
+          ],
+          "min": 0.9592310190200806,
+          "max": 0.9697849154472351,
+          "n_sources": 12
+        },
+        "editable_band_diversity": {
+          "median": 0.8572998344898224,
+          "source_bootstrap_95ci": [
+            0.8507876396179199,
+            0.859658807516098
+          ],
+          "min": 0.8325899243354797,
+          "max": 0.8728818297386169,
+          "n_sources": 12
+        },
+        "latent_invariants": {
+          "status": "PASS",
+          "q_blockmean_maxabs": 6.07222318649292e-07,
+          "low_preservation_maxabs": 1.1920928955078125e-06,
+          "scope": "Actual unchanged conditioned and null latent inputs, two variants, evaluated split; not a decoded-image low-frequency invariance claim."
+        },
+        "all_checks_pass": true
+      }
+    }
+  },
+  "source_assisted": true,
+  "paired_and_generated_purpose_required": true,
+  "baseline_weights_overwritten": false,
+  "limits": "Both fixed training seeds passed12adaptive tune and12closed adaptation audit with unchanged gates; all56 sources historically pretrained. Independent boundary uses automatic evaluation, not expert tissue annotations. Diversity evidence covers two variants and cross-source dispersion; editable-band variation decreases. No downstream segmentation benefit, external cohort, clinical validation or decoded-image low-frequency invariance claim.",
+  "model_files_sha256": {
+    "autoencoder": "F3D4968159F75A78EBDB4E5CF20C266089139C56835878CDDD4C45201C51C361",
+    "repair_head": "10C882B64CE78A1E717B62374075285B796D918CADE4EFCC96C77287B7F74F96"
+  },
+  "private_acceptance_sha256": "9557441A6046ABD15A86E4115EDD57021D47A507941DC3A9317B96EB9399836B",
+  "required_evidence_sha256": {
+    "PROTOCOL.json_0": "5F0E6036E1AA24D7A6913FD2634BCCA946AF532842D3D1980F63C40B23757ACB",
+    "SECOND_SEED_PROTOCOL.json_1": "50E07AB1318153BEE90274F48F654735E6E5FE478B3378A1C077518C42160CB0",
+    "SECOND_SEED_COMPLETE.json_2": "5145FF19C48E6E1D1B970E22F93922B65BD6D70A0BF450007397BF4EBD75799A",
+    "CLOSED_AUDIT_PROTOCOL.json_3": "4021AC26D44ECB859E06D01155CA1172587771F02FD900985CE78635F782BEFA",
+    "CLOSED_AUDIT_COMPLETE.json_4": "1B80228DF963A13553A842C46FDC015E9B46A92EAF00C38F1C9BC851F80FA50A",
+    "PROTOCOL.json_5": "1AF72B52EA4AA525991EB5276C9AFE8B3874301612BAD6636BBE04342F9FA17E",
+    "RESULT.json_6": "C319957F5528DC8E7CDE62590AABD087654F1A6EC7BC78B5F53ADC619CE3F261",
+    "REPAIR19_PIPELINE_EXIT.json_7": "0DB4F5DAADE9E982E11C4E82E2A03A7EC772A9B7B205E749727AF5F14FB81CC1",
+    "REPAIR19_REPLICATION_EXIT.json_8": "B78ACB99ACF015F80BC3E324F5F33324155316E2657C16517DCBC61E30CB6CF7",
+    "REPAIR19_CLOSED_AUDIT_EXIT.json_9": "85AA469E45E5973A405F3A1A0B4D2C92CC823713CD611EE6946BFA41D2922251",
+    "REPAIR19_INTEGRATION_EXIT.json_10": "2A06D9E217D9D744CCEEBBF1790766CF557227E17DE8BBA7820769A6AEE5A407",
+    "structure_repair_inference.py_11": "CB31E84D92228DC13CFC17B0EA87F32DA076E06CDB972C062F5848B6628A1D9B",
+    "load_verified_structure_repair.py_12": "DBCDD2C9712F54D58AD8B2C5031B65CBE4C31A1040FFB0E9654CE2F69FAFA424",
+    "accept_repair19_engineering.py_13": "5A7A06694BBA72AC10B22B327E8699053C44000A5F1F9B2655636C708D46846D",
+    "PAIRED_CASES.csv_14": "886A193405FCF83DD14E723EE99D9FF6559846110CE8DBA8D938A1EE1F21B2E6",
+    "GENERATED_CASES.csv_15": "067C16B8CE365B6C85E2FF68278C15A2D2B1026E5A9550939697C78D93F874F0",
+    "PROTECTION_CASES.csv_16": "92EEC1C1B5C4187DC14A4842CAD5886FA1DAC295E6518B2DCDA89ED2C85B73C3",
+    "COMPLETE.json_17": "055BEB3E86EE3892E015BD981D4ED97E20ED9B9D14C6AB3B8B675183AB48C3E8",
+    "LATENT_INVARIANTS.json_18": "97B3E3DE0F123A924D9BDE99FDB5E6B88DCBDB68DD6103CFC493C22222E8F090",
+    "SELECTION.json_19": "2879E058CA989BA585DE260A51EDBEAE1CABBC74A259178E173EA8630CB7F938",
+    "VERIFICATION.json_20": "766F1DFECCC00122FB1C6996F49F6114341C2AB7FA5BA9318FA3342274ED4AE6",
+    "SUPPLEMENTAL_SAFETY.json_21": "2BB1D35A084F9B228515B46B1740A63A31C9B21EC7AC87752D6D2C663882A9CF",
+    "REPAIR19_INDEPENDENT_RECORD_AUDIT.json_22": "A93C8A1F46B70DF87ABD4E29977C3A93B93217491ABBE2168DC16E1890A7B18C",
+    "PAIRED_CASES.csv_23": "FB0FB002F37A46CD011B7EEC7C1DF79E885D4E01B5B75AF5B9385BE1E6FFD795",
+    "GENERATED_CASES.csv_24": "DADFEF07AC535EA4EB5DDF47BA590E790E9C5036A0DC1BC2F766E580FBDACE0C",
+    "PROTECTION_CASES.csv_25": "92EEC1C1B5C4187DC14A4842CAD5886FA1DAC295E6518B2DCDA89ED2C85B73C3",
+    "COMPLETE.json_26": "063F5C39139F46479303D2FAC8F95FCE4F7238C4EE4948054977AED3C107E683",
+    "LATENT_INVARIANTS.json_27": "97B3E3DE0F123A924D9BDE99FDB5E6B88DCBDB68DD6103CFC493C22222E8F090",
+    "SELECTION_SEED20260921.json_28": "7D293E1D0CA5654EDBE16FD19F8F90CA109C43A1CF8924869C4831C7A4BD35DC",
+    "VERIFICATION_SEED20260921.json_29": "A92EABBDE1D233D6ACEAEA835EB315FCDCD49FA5692CC8C33E33FD77AA71482B",
+    "SUPPLEMENTAL_SAFETY_SEED20260921.json_30": "E5CF1C6EACEBC056396D21759A69C4EF3B0CDFC4E7BE8BC12F701FB511C014BF",
+    "REPAIR19_SECOND_SEED_INDEPENDENT_RECORD_AUDIT.json_31": "8392F60F2AB106CB42F1601C705BB14D87860C4C834376118B137CB839ED5945",
+    "PAIRED_CASES.csv_32": "34927F0E42F46A7FB8FECC7792A9888ADCEEFDE7794C52AC9C288B4E72114560",
+    "GENERATED_CASES.csv_33": "26B962A031BD06A2BA9D32758250135F303D57B809063BDE759ECD1FA63DEB4F",
+    "PROTECTION_CASES.csv_34": "9EDE398548FAE1D164A9B03080A1D537F06037F98D7655B4E7B946CE855DDE00",
+    "COMPLETE.json_35": "5FAD50A6AEEC25C39EAAA5233DABEBBC868A930C214B270B80D073B2E0DA24E0",
+    "LATENT_INVARIANTS.json_36": "74A694661D18B6F9489E666CAB998F41DAA5CE9F8560569B26EF12D54196CDD0",
+    "AUDIT_SELECTION_SEED20260920.json_37": "F845B26ED20EFEE0017ED81FAF6B1DE749A593528DBC1431DA03552B01199857",
+    "AUDIT_VERIFICATION_SEED20260920.json_38": "2B3AB05FD428E1F06FEA54BA1AA08F376A8DD1BC077FB921915D4C4C66AD462F",
+    "AUDIT_SUPPLEMENTAL_SAFETY_SEED20260920.json_39": "94E7F1839FCEA3981C0FA816AD5573F59E86FAD5C55EB12B9D5A104FC14DDDD0",
+    "REPAIR19_AUDIT_INDEPENDENT_SEED20260920.json_40": "421CF8B2B66B3E935C6B1A41FFB26E80C341A4F3402715267858F4279E28EAA9",
+    "PAIRED_CASES.csv_41": "58FC65EA4D13C49CD56E9D3258748171DA10735756359D8CFBEFA2A8A8EF5FD4",
+    "GENERATED_CASES.csv_42": "46EEE1637F3830512A5FF29702AC61ECAAB9B5BB520F88CA33E4168ACC4EFB47",
+    "PROTECTION_CASES.csv_43": "9EDE398548FAE1D164A9B03080A1D537F06037F98D7655B4E7B946CE855DDE00",
+    "COMPLETE.json_44": "DF2ECE41B40F4D0021AC45241ED48B4C20440DC28BA87D738B310C27ED857EBB",
+    "LATENT_INVARIANTS.json_45": "74A694661D18B6F9489E666CAB998F41DAA5CE9F8560569B26EF12D54196CDD0",
+    "AUDIT_SELECTION_SEED20260921.json_46": "24B9F11EBD98E78883EA14B61F7BB899620C2A569991988402FEFB9C32B76CB4",
+    "AUDIT_VERIFICATION_SEED20260921.json_47": "B1FDC8B747E316531E76704871E88DB6DEC09D53DD051C8155DAF76D9AF948B8",
+    "AUDIT_SUPPLEMENTAL_SAFETY_SEED20260921.json_48": "D67CDA54178B0CCD9D132D7E14725B50038091C3D08FB337BF6428B16FD299EE",
+    "REPAIR19_AUDIT_INDEPENDENT_SEED20260921.json_49": "33CA0B4F6EA1B43D689BB045B5D545B57244144C82925AFF1EAC30A7321828AD",
+    "head.pt_50": "10C882B64CE78A1E717B62374075285B796D918CADE4EFCC96C77287B7F74F96",
+    "TRAIN_COMPLETE.json_51": "40C9A2C85CD0669148F2094DD77CFB4BB55A630070ECC5CBBFB8DFD40429B4EB",
+    "TRAIN_LOG.csv_52": "3A8F6B3FB6935360D25D2209EED0FEC6A3D91B3A9503C7C33061E0864FF169F9",
+    "head.pt_53": "FC147B8C577A444A64903FE27E5E9385A38BFA3E6656C577E2C850AEA904A47A",
+    "TRAIN_COMPLETE.json_54": "537E9987145F37A07F7BE4C4C3A7162B515D6BFC5DB3D4F83301456C46FC0E4E",
+    "TRAIN_LOG.csv_55": "8088122F15F7216D0454BD83351D72961985A12951071593B68D49EE0D05285B"
+  }
+}

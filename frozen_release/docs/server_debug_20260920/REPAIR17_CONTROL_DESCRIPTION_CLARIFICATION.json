@@ -1,0 +1,11 @@
+{
+  "status": "CONTROL_DESCRIPTION_CLARIFICATION_NO_PROTOCOL_OR_RESULT_MUTATION",
+  "protocol_sha256": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+  "field": "loss.core_original13.generated_control",
+  "inherited_prose": "Earlier mixed-neighborhood width3/5 loss description",
+  "actual_control": "Historical repair07 B3, paired original AE + boundary L1 and generated outer L1 + same-side width3/5 normalized residual means. The historical tensors are exactly mapped to current intensity weights; all extra tensors are zero.",
+  "control_reference_protocol_sha256": "F2B19FD843923EE8E09092A9D6C6D5CB98A0948440CF781FBE67660BEFDE274C",
+  "control_reference_head_sha256": "90D9C786EF79CB173A2895CCE9BB629B8716AFE0DF2B40F29674B040908234CF",
+  "first_control_tensor_mapping_exact": true,
+  "impact": "Description only. No prior objective, checkpoint, score, criterion or historical protocol changed. Second seed trains the actual historical control method anew."
+}

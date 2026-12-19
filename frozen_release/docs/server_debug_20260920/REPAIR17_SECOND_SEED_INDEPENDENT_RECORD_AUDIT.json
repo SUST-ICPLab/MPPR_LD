@@ -1,0 +1,119 @@
+{
+  "status": "INDEPENDENT_RECORD_RECOMPUTATION_PASS_NOT_FULL_GOAL_COMPLETION",
+  "n_tune_sources": 12,
+  "seed": 20260921,
+  "protocol_sha256": "C43B8BDB416405FE4098CD594FAA3A4235AD0771BC3DFF876EED6FF0DC9D54CF",
+  "original_values": {
+    "boundary_vs_B0": 0.8124094177537071,
+    "boundary_vs_B1": 0.9977049650231302,
+    "global_vs_B0": 0.9432119001280099,
+    "lesion_vs_B0": 1.0,
+    "interior_vs_B0": 1.0,
+    "boundary_p90_vs_B0": 0.7836296689059467,
+    "generated_boundary_vs_B0": 0.19575578415640127,
+    "generated_support_vs_B0": 0.9622012316292863,
+    "generated_contrast_absolute_change": 0.0,
+    "diversity_ratio": 1.0,
+    "condition_lesion_ratio": 1.0,
+    "condition_outside_ratio": 0.9798675404198478
+  },
+  "expanded_values": {
+    "independent_asd_vox_ratio": 0.9401450856928046,
+    "independent_hd95_vox_ratio": 1.0,
+    "outer_absolute_error_ratio": 0.7677400672415846,
+    "paired_global_l1": {
+      "baseline_max": 0.0319960713672021,
+      "candidate_max": 0.0302019748309825,
+      "failure_threshold_B0_p90": 0.03180485418661266,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    },
+    "paired_lesion_l1": {
+      "baseline_max": 0.0746169390658419,
+      "candidate_max": 0.0746169390658419,
+      "failure_threshold_B0_p90": 0.05422714911785344,
+      "baseline_failures": 2,
+      "candidate_failures": 2
+    },
+    "paired_boundary_l1": {
+      "baseline_max": 0.0724896677120299,
+      "candidate_max": 0.0616170440880572,
+      "failure_threshold_B0_p90": 0.07135470754254007,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    },
+    "paired_interior_l1": {
+      "baseline_max": 0.0673783158854672,
+      "candidate_max": 0.0673783158854672,
+      "failure_threshold_B0_p90": 0.0427933808134888,
+      "baseline_failures": 2,
+      "candidate_failures": 2
+    },
+    "generated_independent_asd_vox": {
+      "baseline_max": 0.5566344472385905,
+      "candidate_max": 0.533304567375584,
+      "failure_threshold_B0_p90": 0.5273483829545912,
+      "baseline_failures": 2,
+      "candidate_failures": 1
+    },
+    "generated_independent_hd95_vox": {
+      "baseline_max": 1.4142135623730951,
+      "candidate_max": 1.4142135623730951,
+      "failure_threshold_B0_p90": 1.4142135623730951,
+      "baseline_failures": 0,
+      "candidate_failures": 0
+    },
+    "generated_outer_absolute_error": {
+      "baseline_max": 0.0699593622593851,
+      "candidate_max": 0.0506518074979162,
+      "failure_threshold_B0_p90": 0.06073820355061191,
+      "baseline_failures": 2,
+      "candidate_failures": 0
+    }
+  },
+  "failed_checks": [
+    "beats_equal_budget_control",
+    "every_source_whole_volume_diversity_preserved"
+  ],
+  "second_seed_all_gates_pass": false,
+  "full_goal_achieved": false,
+  "whole_diversity_ratio": {
+    "median": 0.955819696187973,
+    "source_bootstrap_95ci": [
+      0.9526050090789795,
+      0.9605239629745483
+    ],
+    "min": 0.9496880769729614,
+    "max": 0.970034658908844,
+    "n_sources": 12
+  },
+  "editable_band_diversity_ratio": {
+    "median": 0.8359715938568115,
+    "source_bootstrap_95ci": [
+      0.8184231519699097,
+      0.8505988717079163
+    ],
+    "min": 0.7813372611999512,
+    "max": 0.8553889393806458,
+    "n_sources": 12
+  },
+  "source_variant_order_exact": true,
+  "baseline_reproduction_exact": true,
+  "newly_trained_matching_control_verified": true,
+  "residual_transform_sha256": "50DCC34FB92ADB8C2DE5D9C0CB85635825E610E806CECA3549C84A4CB01DFAAE",
+  "diagnostic_coefficients_used": false,
+  "unchanged_acceptance_verified": true,
+  "historical13_core_native_maxabs_descriptive": {
+    "intensity.weight": 0.0015730420127511024,
+    "intensity.bias": 0.00019291392527520657,
+    "outer_transport.weight": 0.0025959471240639687,
+    "outer_transport.bias": 0.00042558228597044945,
+    "inner_transport.paired.weight": 0.20367568731307983,
+    "inner_transport.paired.bias": 0.0024826116859912872,
+    "inner_transport.generated.weight": 0.17587631940841675,
+    "inner_transport.generated.bias": 0.0007328465580940247
+  },
+  "historical13_bitwise_replay_required": false,
+  "training_runtime_seconds": 451.98545718193054,
+  "limits": "Record-level check independently recomputes original and expanded metrics from private per-source tables. Supplemental image statistics use the separately verified evaluator. Reused adaptive tune; not expert anatomy or independent generalization."
+}

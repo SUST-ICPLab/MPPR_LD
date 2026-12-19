@@ -1,0 +1,12 @@
+{
+  "created_at": "2026-06-24T21:55:29",
+  "num_selected_cases": 4,
+  "num_primary_comparisons": 20,
+  "failure_count": 1,
+  "overall": {
+    "localization_ratio_mean": 3.3943285589229233,
+    "interior_localization_ratio_mean": 4.062730272529986,
+    "pass_localization_fraction": 0.95,
+    "pass_interior_localization_fraction": 0.95
+  }
+}

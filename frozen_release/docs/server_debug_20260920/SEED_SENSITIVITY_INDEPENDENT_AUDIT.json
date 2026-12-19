@@ -1,0 +1,19 @@
+{
+  "status": "PASS_INDEPENDENT_SCALAR_RECOMPUTATION",
+  "sources": 16,
+  "paired_arms": 12,
+  "generated_arms": 8,
+  "recomputed_scalar_checks": 1164,
+  "source_scope_exact": true,
+  "boundary_partitions_verified": true,
+  "original_terminal_failure_preserved": true,
+  "aggregation_only_correction": true,
+  "optimizer_updates": 0,
+  "image_rescoring": false,
+  "closed_audit_unopened": true,
+  "result_sha256": "ABC703FC547A0402E0301F85299A5ABFF24C0BE2E7DF0D1EE4902401DA455A58",
+  "cases_sha256": "9FB2C7A5EB6E36290C4BCF838EAECCFD73E22A34FCB9FA76A54A3390CFDE31C4",
+  "protocol_sha256": "CF808E5B9D75CD87418824A3B9A047336B966E0D987F2AAB2E0AC09EE9B702C9",
+  "auditor_sha256": "EB2AC7F9BDFC8DA7328CA0823B10C826800DC485F43E3986AC207FC1FC0C16FE",
+  "limits": "Recomputes stored numeric evidence. Runtime tensor invariants rely on the reviewed immutable program reaching final aggregation after its assertions; this audit does not rerun image inference. Fit-only swaps are not trained candidates or clinical proof."
+}

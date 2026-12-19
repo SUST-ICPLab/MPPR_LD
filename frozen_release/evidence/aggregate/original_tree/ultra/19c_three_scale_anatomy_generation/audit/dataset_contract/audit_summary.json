@@ -1,0 +1,111 @@
+{
+  "status": "NUMERIC_PASS_READY_FOR_MID32_MODEL_SMOKE",
+  "flags": [],
+  "checks": {
+    "source_dataset_hash_frozen": true,
+    "low16_identical_to_step19b": true,
+    "low32_independently_recomputed": true,
+    "mid32_independently_recomputed": true,
+    "high64_independently_recomputed": true,
+    "condition64_identical_to_step19b": true,
+    "condition32_semantics_recomputed": true,
+    "condition16_semantics_recomputed": true,
+    "condition16_identical_to_step19b": true,
+    "mid_residual_in_Q2": true,
+    "high_residual_in_Q2": true,
+    "low32_identity_exact": true,
+    "three_scale_reconstruction_exact": true,
+    "test_physically_excluded": true,
+    "only_train_validation_splits": true,
+    "test_not_opened_by_step19c_builder": true,
+    "test_forbidden_for_model_selection": true,
+    "new_holdout_required_for_future_claim": true,
+    "design_bound_to_pre_test_train_only_evidence": true,
+    "mid_normalization_train_only_scale_only": true,
+    "high_normalization_train_only_scale_only": true,
+    "low32_normalization_train_only": true,
+    "low32_mean_mae_better_than_low16": true,
+    "low32_median_mae_better_than_low16": true,
+    "low32_gradient_ratio_better_than_low16": true
+  },
+  "dataset": "code/ultra/19c_three_scale_anatomy_generation/dataset/step19c_three_scale_latents.pt",
+  "dataset_sha256": "2D22C9F35018FA27C10AB2EA46DBD7E75DEB9C59ECFCF2A524AAA95AD78DAF62",
+  "source_dataset": "code/ultra/19b_external_anatomy_generation/dataset/step19b_multiscale_latents.pt",
+  "source_dataset_sha256": "D8F5F7EA1050164728096252E5E894A02D6066EBB979EC2E2070430CD9266DED",
+  "case_count": 66,
+  "split_counts": {
+    "train": 56,
+    "val": 10
+  },
+  "tensor_shapes": {
+    "low16_targets": [
+      66,
+      2,
+      16,
+      16,
+      16
+    ],
+    "mid_residual32_targets": [
+      66,
+      2,
+      32,
+      32,
+      32
+    ],
+    "low32_targets": [
+      66,
+      2,
+      32,
+      32,
+      32
+    ],
+    "high_residual64_targets": [
+      66,
+      2,
+      64,
+      64,
+      64
+    ],
+    "conditions_16": [
+      66,
+      3,
+      16,
+      16,
+      16
+    ],
+    "conditions_32": [
+      66,
+      3,
+      32,
+      32,
+      32
+    ],
+    "conditions_64": [
+      66,
+      3,
+      64,
+      64,
+      64
+    ]
+  },
+  "algebra": {
+    "mid_q_max_abs": 2.682209014892578e-07,
+    "high_q_max_abs": 5.364418029785156e-07,
+    "low32_identity_max_abs": 2.384185791015625e-07,
+    "reconstruction_max_abs": 4.76837158203125e-07
+  },
+  "deterministic_quality_upper_bound": {
+    "low16_mae_mean": 0.26965126395225525,
+    "low32_mae_mean": 0.19857841730117798,
+    "low16_mae_median": 0.2672657072544098,
+    "low32_mae_median": 0.19963951408863068,
+    "low16_gradient_ratio_mean": 0.23755821585655212,
+    "low32_gradient_ratio_mean": 0.4056817591190338,
+    "interpretation": "This is a deterministic train/validation representation upper bound, not generated-image quality."
+  },
+  "metrics": "code/ultra/19c_three_scale_anatomy_generation/audit/dataset_contract/three_scale_case_metrics.csv",
+  "metrics_sha256": "BAA2C3BF37581B8D4DDE13D5FFE5A68B7C68BDCFB0412E18FAFE81CADFC8DDB8",
+  "test_used": false,
+  "step19b_final_test_used_for_selection": false,
+  "next_step": "implement_and_run_mid32_residual_smoke_on_train_validation_only"
+}

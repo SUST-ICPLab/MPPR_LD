@@ -1,0 +1,27 @@
+{
+  "schema_version": "step19_external_anatomy_v1",
+  "gate": "paired_transfer_visual_review",
+  "status": "VISUAL_PASS",
+  "decision": "PASS",
+  "reviewer": "jackey",
+  "note": "逐例检查10例三视图。Transfer在脑轮廓、内部结构、病灶重建和边界保真度上总体优于scratch，未见系统性棋盘格、ringing、额外模糊或塌缩。病例178和234局部lesion contrast略差，但病灶L1与边界L1均改善，记录为局部残余风险。",
+  "recorded_utc": "2026-07-29T07:31:22.841980+00:00",
+  "checklist": {
+    "brain_contour_continuity": "pass",
+    "ventricular_cortical_structure": "pass",
+    "lesion_boundary_and_adc_contrast": "pass",
+    "no_new_systematic_artifact": "pass"
+  },
+  "numeric_audit": "code/ultra/19_external_anatomy_pretraining/evaluation/step19_transfer_ablation_seed20260729_val/numeric_audit.json",
+  "numeric_audit_sha256": "E33C0E6AC4E7F82674842DEFC18506B7D119ED76AF2E848D45B4F34661023267",
+  "montage_sha256": {
+    "paired_axial.png": "0D4F3C5F9EF2622BA33068553F412DC29B7E57BC3AE09D9361F6330B6C817F1B",
+    "paired_coronal.png": "F0185128366809503F7F943521DA3EAB9C4493F8DD1D1BD59E346FFC674DC16E",
+    "paired_sagittal.png": "58F9C4D1D8050D3B92A52740680859FCE2D272C74B7ECBF428BFF10E1259914D"
+  },
+  "finetune_seed": 20260729,
+  "manifest_sha256": "617DD8BEF07D7D62B3A080A4684CEA21F346F98B5E2A23F1BB4B9CC57F3293C1",
+  "test_used": false,
+  "automatic_winner_declared": false,
+  "next_required_step": "second_controlled_seed"
+}

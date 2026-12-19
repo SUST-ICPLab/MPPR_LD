@@ -1,0 +1,32 @@
+{
+  "status": "PASS_INDEPENDENT_RESIDUAL_CONDITIONING_RECOMPUTATION",
+  "protocol_sha256": "9CA4C07BF1C008C4A1CCB7A8E8A6F67655DF5D46248287802A34844C828C0526",
+  "result_sha256": "D444CD578FA2C5A2C84B3211B85F9481B6DEE42ECCACE9E7ADE9E3D7F877E989",
+  "matrix_sha256": "B2DF8728BFFB4E58B01B41B73473DEA02C5834B48671D3106BE25BE316D5DF35",
+  "n_fit_solve": 16,
+  "n_fit_check": 16,
+  "whitening_maxabs": 5.794031920913767e-12,
+  "mean_derivatives": {
+    "raw_original_derivative": -0.040032806492658536,
+    "conditioned_original_derivative": -0.04913706614456062,
+    "raw_boundary_derivative": -0.16864674456778034,
+    "conditioned_boundary_derivative": -0.206047465287258,
+    "raw_total_derivative": -0.2086795677885611,
+    "conditioned_total_derivative": -0.2551844487314038
+  },
+  "negative_counts": {
+    "raw_original_derivative": 16,
+    "conditioned_original_derivative": 16,
+    "raw_boundary_derivative": 16,
+    "conditioned_boundary_derivative": 16,
+    "raw_total_derivative": 16,
+    "conditioned_total_derivative": 16
+  },
+  "conditioned_more_negative_counts": {
+    "original": 14,
+    "boundary": 16,
+    "total": 16
+  },
+  "relative_mean_total_descent_gain": 0.222853063362497,
+  "limits": "Local gradients normalized by same input-space RMS; not an AdamW trajectory or model quality claim."
+}

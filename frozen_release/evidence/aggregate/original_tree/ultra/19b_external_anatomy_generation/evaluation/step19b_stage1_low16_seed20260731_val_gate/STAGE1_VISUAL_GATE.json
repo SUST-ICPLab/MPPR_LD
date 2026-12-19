@@ -1,0 +1,40 @@
+{
+  "gate": "step19b_stage1_low16_visual",
+  "status": "PASS",
+  "reviewer": "jackey+Codex",
+  "note": "All ten validation conditions and four fixed seeds were reviewed in sagittal, coronal, and axial views. Generated low16 samples preserve continuous neonatal brain contours, bilateral organization, and major low-frequency structures without empty brains, missing hemispheres, severe stretching, discontinuity, or exact cross-seed duplication. Expected low16 blockiness is present and is not interpreted as final MRI quality. Numeric audit passed all checks; lesion response is localized and decoded support matches each sample own condition better than shifted conditions.",
+  "recorded_utc": "2026-07-30T09:55:33.823175+00:00",
+  "manual_decision": true,
+  "training_seed": 20260731,
+  "checkpoint": "code/ultra/19b_external_anatomy_generation/outputs/step19b_stage1_low16_seed20260731/checkpoints/best.pt",
+  "checkpoint_sha256": "B347C69E6BA2D99EA9D687369E84B42E1DD53005E8004AAE7259DE8D8C1FD6FB",
+  "sample_payload": "code/ultra/19b_external_anatomy_generation/samples/step19b_stage1_low16_seed20260731_val_ddim100_g1p5/stage1_validation_samples.pt",
+  "sample_payload_sha256": "565ADCF2DEA4E92BC0ADEE8A9D73D3034A6E13305D85A73C83E03D9E284AC5F3",
+  "audit_summary": "code/ultra/19b_external_anatomy_generation/evaluation/step19b_stage1_low16_seed20260731_val_gate/stage1_audit_summary.json",
+  "audit_summary_sha256": "32923017EA357324E6FD77009EAE91F8C16CAA96F8147BACAD4ECE582BC08E13",
+  "audit_status": "NUMERIC_PASS_REQUIRES_STAGE1_VISUAL_REVIEW",
+  "montage_sha256": {
+    "sagittal": "0EDAD2F9B214E52A30F796496F4F967F0DCB2EBD127EAABD480D3D54B5C2DDE2",
+    "coronal": "322D0CEF90FA5E6DD3A415D6A095C380F7E56DCEA433A9EA7013F03C8F9836D4",
+    "axial": "57A7E4F4C6D5326066241009F0797BB47469F1923264F24D1018A4E916DE4A3A"
+  },
+  "phase_a_hashes": {
+    "dataset_sha256": "D8F5F7EA1050164728096252E5E894A02D6066EBB979EC2E2070430CD9266DED",
+    "numeric_audit_sha256": "29480140D2629D027F444965836F5FDF78ABB2C93004A1365BC2FF33CB869114",
+    "support_visual_gate_sha256": "6802A00B8464B10C633AC6A5CC046BB5E0E78F82F0F447C013EBF5FB2A28D597",
+    "support_montage_sha256": "4AE68A87D7D9EE456E7E1319F072FF4C372A7427DF2A8AD168CD28DBD2ACD9AB",
+    "scale_audit_summary_sha256": "76CC1A83496D4025BF3E43CF2A13A0CB02C0D9A99186CA2453142E0F21650954",
+    "scale_metrics_sha256": "CA2A08E0E7F524E78EE84B2212C89C1C9658889AD5D9FED19BB92366E0140517",
+    "scale_montage_sha256": {
+      "sagittal": "77879BC73FD9067CA1ADB9C36D6D3548FD662835177C6EC6433B7771B252E089",
+      "coronal": "606CA8DAE4D5168020BD16CEDC3D8FDE3E286C496E0E7DEE3BF611429EB45D55",
+      "axial": "40FEBBF42FA6DC3894FB83F199C9234E8CAA542BDE14DAF78C2AEAA8DB14FED3"
+    },
+    "scale_visual_gate_sha256": "49D402EC5F93614CC339A380F3294EEF212B85935DD05E7B7C37540C698B9D23",
+    "autoencoder_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+    "autoencoder_implementation_sha256": "87945CA54BABC85E59EFC2A8409C2FCEB46F7EB4C89646A6B24DB9C6ECE46434",
+    "latent_sha256": "B7CD44E5E781B34DB7E07B2E946CAE2DF8698842491785C80CD5B264B92469F2"
+  },
+  "test_used": false,
+  "interpretation": "PASS establishes Stage 1 generation quality for this training seed only. Two independent PASS seeds are required before cross-fitting; this does not authorize Stage 2 or test access."
+}

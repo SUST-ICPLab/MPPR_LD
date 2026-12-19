@@ -1,0 +1,7 @@
+{
+  "status": "PASS_ACTUAL_FAILED18_REPLICATION_BARRIER",
+  "second_seed_registration_created": false,
+  "candidate_training_started": false,
+  "audit_opened": false,
+  "implementation_sha256": "61D05978939220BFD462CFB9F9D22770AACC0ABC4F266356F46D223448EDE6B6"
+}

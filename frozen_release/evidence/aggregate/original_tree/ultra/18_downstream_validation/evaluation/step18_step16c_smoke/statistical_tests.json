@@ -1,0 +1,64 @@
+{
+  "step16c": {
+    "dice": {
+      "reference": "real_only",
+      "paired_subjects": 16,
+      "mean_difference": -0.008308899405730853,
+      "ci95_low": -0.019673378386675735,
+      "ci95_high": 0.0011331549011937723,
+      "sign_flip_p_two_sided": 0.16259765625,
+      "direction": "higher_is_better",
+      "holm_adjusted_p": 0.48779296875
+    },
+    "recall": {
+      "reference": "real_only",
+      "paired_subjects": 16,
+      "mean_difference": 0.049111033654084646,
+      "ci95_low": -0.009037051225484507,
+      "ci95_high": 0.10045090190090111,
+      "sign_flip_p_two_sided": 0.10260009765625,
+      "direction": "higher_is_better",
+      "holm_adjusted_p": 0.410400390625
+    },
+    "precision": {
+      "reference": "real_only",
+      "paired_subjects": 16,
+      "mean_difference": -0.019965874656364395,
+      "ci95_low": -0.03299580842652983,
+      "ci95_high": -0.00847009684781809,
+      "sign_flip_p_two_sided": 6.103515625e-05,
+      "direction": "higher_is_better",
+      "holm_adjusted_p": 0.0003662109375
+    },
+    "hd95": {
+      "reference": "real_only",
+      "paired_subjects": 16,
+      "mean_difference": -1.1841782276716704,
+      "ci95_low": -2.868516228335212,
+      "ci95_high": 0.31466572478342303,
+      "sign_flip_p_two_sided": 0.179656982421875,
+      "direction": "lower_is_better",
+      "holm_adjusted_p": 0.48779296875
+    },
+    "small_lesion_recall": {
+      "reference": "real_only",
+      "paired_subjects": 15,
+      "mean_difference": 0.05059393477657466,
+      "ci95_low": 0.011857707509881429,
+      "ci95_high": 0.10167898663535253,
+      "sign_flip_p_two_sided": 0.03125,
+      "direction": "higher_is_better",
+      "holm_adjusted_p": 0.15625
+    },
+    "large_lesion_dice": {
+      "reference": "real_only",
+      "paired_subjects": 7,
+      "mean_difference": -0.01531802132916851,
+      "ci95_low": -0.04026276929782949,
+      "ci95_high": 0.006202292336909608,
+      "sign_flip_p_two_sided": 0.296875,
+      "direction": "higher_is_better",
+      "holm_adjusted_p": 0.48779296875
+    }
+  }
+}

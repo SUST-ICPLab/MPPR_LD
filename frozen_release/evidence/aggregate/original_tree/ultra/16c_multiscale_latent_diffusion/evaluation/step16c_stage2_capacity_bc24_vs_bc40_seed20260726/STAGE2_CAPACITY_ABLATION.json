@@ -1,0 +1,111 @@
+{
+  "status": "CONTROLLED_SINGLE_SEED_CAPACITY_ABLATION_REQUIRES_HUMAN_VISUAL_REVIEW",
+  "scientific_role": "exploratory_single_seed_capacity_ablation_not_model_reselection",
+  "only_intended_model_difference": {
+    "base_channels": [
+      24,
+      40
+    ]
+  },
+  "training_seed": 20260726,
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "sampling_contract": {
+    "ddim_steps": 100,
+    "guidance_scale": 1.0,
+    "precision": "fp32",
+    "oracle_sample_seeds": [
+      20260901,
+      20260902
+    ],
+    "e2e_sample_seeds": [
+      20260901,
+      20260902,
+      20260903,
+      20260904
+    ]
+  },
+  "base24": {
+    "run": "<PROJECT_ROOT>/code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_seed20260726",
+    "audit": "<PROJECT_ROOT>/code/ultra/16c_multiscale_latent_diffusion/evaluation/step16c_stage2_qres64_bc24_seed20260726_val_gate_ablation",
+    "checkpoint_sha256": "8DECEEF7E81A955312ACF7C839A86C3A1F2820B04DB878DBB17CC1C3048E0D6E",
+    "metrics": {
+      "best_fixed_mixed_selection_score": 0.3126404542475939,
+      "best_epoch": 400.0,
+      "q_max_abs": 5.550682544708252e-07,
+      "oracle_manifold_fraction": 1.0,
+      "end_to_end_manifold_fraction": 1.0,
+      "minimum_generated_nn_train": 1.1848927736282349,
+      "within_condition_diversity_median": 0.889447808265686,
+      "lesion_response_ratio_median": 8.246180534362793,
+      "lesion_response_fraction_gt_1": 0.800000011920929,
+      "oracle_gradient_median": 0.02759634517133236,
+      "end_to_end_gradient_median": 0.027258971706032753,
+      "oracle_gradient_gap_to_true_full": 0.001310642808675766,
+      "end_to_end_gradient_gap_to_true_full": 0.0009732693433761597,
+      "oracle_support_mae_median": 0.24048852920532227,
+      "end_to_end_support_mae_median": 0.2599978446960449,
+      "end_to_end_support_dice_median": 0.6227739453315735,
+      "end_to_end_support_own_vs_shifted_mae_margin": 0.06552132964134216
+    }
+  },
+  "base40": {
+    "run": "<PROJECT_ROOT>/code/ultra/16c_multiscale_latent_diffusion/outputs/step16c_stage2_qres64_bc40_seed20260726",
+    "audit": "<PROJECT_ROOT>/code/ultra/16c_multiscale_latent_diffusion/evaluation/step16c_stage2_qres64_bc40_seed20260726_val_gate",
+    "checkpoint_sha256": "753C72A16E2092DC09158A96F5B3C84F762C12658D179E23C876E3CFE2D25B7D",
+    "metrics": {
+      "best_fixed_mixed_selection_score": 0.28527840580791236,
+      "best_epoch": 400.0,
+      "q_max_abs": 4.544854164123535e-07,
+      "oracle_manifold_fraction": 1.0,
+      "end_to_end_manifold_fraction": 1.0,
+      "minimum_generated_nn_train": 1.1816799640655518,
+      "within_condition_diversity_median": 0.8354939222335815,
+      "lesion_response_ratio_median": 7.980350494384766,
+      "lesion_response_fraction_gt_1": 0.800000011920929,
+      "oracle_gradient_median": 0.027408825233578682,
+      "end_to_end_gradient_median": 0.026535188779234886,
+      "oracle_gradient_gap_to_true_full": 0.0011231228709220886,
+      "end_to_end_gradient_gap_to_true_full": 0.00024948641657829285,
+      "oracle_support_mae_median": 0.24035263061523438,
+      "end_to_end_support_mae_median": 0.2576470375061035,
+      "end_to_end_support_dice_median": 0.6243346929550171,
+      "end_to_end_support_own_vs_shifted_mae_margin": 0.06588321924209595
+    }
+  },
+  "base40_minus_base24": {
+    "best_fixed_mixed_selection_score": -0.02736204843968154,
+    "best_epoch": 0.0,
+    "q_max_abs": -1.0058283805847168e-07,
+    "oracle_manifold_fraction": 0.0,
+    "end_to_end_manifold_fraction": 0.0,
+    "minimum_generated_nn_train": -0.0032128095626831055,
+    "within_condition_diversity_median": -0.05395388603210449,
+    "lesion_response_ratio_median": -0.26583003997802734,
+    "lesion_response_fraction_gt_1": 0.0,
+    "oracle_gradient_median": -0.00018751993775367737,
+    "end_to_end_gradient_median": -0.0007237829267978668,
+    "oracle_gradient_gap_to_true_full": -0.00018751993775367737,
+    "end_to_end_gradient_gap_to_true_full": -0.0007237829267978668,
+    "oracle_support_mae_median": -0.00013589859008789062,
+    "end_to_end_support_mae_median": -0.0023508071899414062,
+    "end_to_end_support_dice_median": 0.0015607476234436035,
+    "end_to_end_support_own_vs_shifted_mae_margin": 0.0003618896007537842
+  },
+  "random_generated_to_real_paired_error_computed": false,
+  "official_validation_used": true,
+  "test_access_authorized": false,
+  "test_used": false,
+  "automatic_winner_declared": false,
+  "next_gate": "Human paired review of all ten subjects in sagittal/coronal/axial montages."
+}

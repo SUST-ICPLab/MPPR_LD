@@ -1,0 +1,70 @@
+{
+  "status": "HIGH64_ORACLE_COMPARISON_READY_FOR_VISUAL_DIAGNOSIS",
+  "split": "validation_only",
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "groups": {
+    "generated_low32_only": {
+      "count": 20,
+      "gradient_energy_median": 0.022221393883228302,
+      "support_mae_median": 0.20723819732666016,
+      "support_soft_dice_median": 0.6706621180196248
+    },
+    "generated_low32_plus_high64": {
+      "count": 40,
+      "gradient_energy_median": 0.03324325382709503,
+      "support_mae_median": 0.20810794830322266,
+      "support_soft_dice_median": 0.6641740029976495
+    },
+    "oracle_true_low32_plus_high64": {
+      "count": 40,
+      "gradient_energy_median": 0.03318019211292267,
+      "support_mae_median": 0.2249143123626709,
+      "support_soft_dice_median": 0.6527718859938145
+    },
+    "real_ae": {
+      "count": 10,
+      "gradient_energy_median": 0.03027330059558153,
+      "support_mae_median": 0.21838092803955078,
+      "support_soft_dice_median": 0.6553253482838884
+    },
+    "true_low32_only": {
+      "count": 10,
+      "gradient_energy_median": 0.021607279777526855,
+      "support_mae_median": 0.22578883171081543,
+      "support_soft_dice_median": 0.6564815496940514
+    }
+  },
+  "high64_effect": {
+    "oracle_gradient_gain_median": 0.011572912335395813,
+    "full_chain_gradient_gain_median": 0.01102185994386673,
+    "oracle_support_dice_change_median": -0.0037096637002368427,
+    "full_chain_support_dice_change_median": -0.006488115021975327
+  },
+  "oracle_sample_payload": "code/ultra/19c_three_scale_anatomy_generation/samples/step19c_high64_oracle_true_low32_ddim100_g1p0/high64_oracle_true_low32_samples.pt",
+  "oracle_sample_payload_sha256": "2611D379176ED843DAE119C82E90BA48253610DD2E572987A49D607FBC9AF7A5",
+  "full_chain_sample_payload": "code/ultra/19c_three_scale_anatomy_generation/samples/step19c_high64_two_seed_full_val_ddim100_g1p0/high64_full_validation_samples.pt",
+  "full_chain_sample_payload_sha256": "6C65A4CFAEB2BB98C367784EF00B2A81E9361D5BE4B7829D11B10B3C55446C86",
+  "full_visual_gate": "code/ultra/19c_three_scale_anatomy_generation/evaluation/step19c_high64_two_seed_full_val_gate/HIGH64_FULL_VISUAL_GATE.json",
+  "full_visual_gate_sha256": "4FA752F5EFE87C76FA60FB5F5B7A8E2720A66D576936013FF68B9BD6D87A774C",
+  "autoencoder_checkpoint": "code/ultra/19b_external_anatomy_generation/integration/step19b_bonbid_autoencoder.pt",
+  "autoencoder_checkpoint_sha256": "DD4EAEBA767EE33253825BCEC3CA3066BB7780188F035E04B09FFCF6243C60E9",
+  "comparison_panels_per_subject": 6,
+  "random_generated_to_real_paired_error_computed": false,
+  "quality_claim_authorized": false,
+  "test_access_authorized": false,
+  "test_used": false,
+  "interpretation_rule": "If oracle true-low32 plus High64 is visually coherent but the full chain is not, Mid32 is the primary bottleneck. If oracle output is also incoherent, High64 itself fails.",
+  "next_gate": "Human review of all oracle and full-chain per-subject panels in all three views.",
+  "implementation_sha256": "6C0BCD0039FAD0A3FCDE976C4447D2BA65B0C0EA436FCACD53942C359753175B"
+}

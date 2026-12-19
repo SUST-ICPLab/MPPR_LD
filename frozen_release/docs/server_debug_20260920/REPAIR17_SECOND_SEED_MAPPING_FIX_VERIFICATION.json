@@ -1,0 +1,10 @@
+{
+  "status": "PASS_CAPTURED_HISTORICAL_CONTROL_CLASS",
+  "resume_protocol_sha256": "FE5E411AD4819313D0096641AB6707FB08D2A0792C7E7EB4A70268B5A81DD87B",
+  "parity_sha256": "32BEFF8234CCB1EBB5B59EB52887DDDDE29D66C1EF85D39AC5C9D8BD08D9093B",
+  "fit_sources": 4,
+  "purpose_variant_comparisons": 12,
+  "maxabs": 0.0,
+  "control_retrained": false,
+  "audit_access": false
+}

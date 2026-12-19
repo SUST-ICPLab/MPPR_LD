@@ -1,0 +1,33 @@
+{
+  "status": "SMOKE_AUDIT_PASS_READY_FOR_FORMAL_INPUT_INTEGRATION",
+  "flags": [],
+  "checks": {
+    "contract_is_smoke_only": true,
+    "stage_identity": true,
+    "smoke_status_not_formal": true,
+    "dataset_hash_bound": true,
+    "audit_hash_bound": true,
+    "dataset_audit_pass": true,
+    "test_isolated": true,
+    "formal_not_authorized_by_smoke": true,
+    "true_low_only_disclosed": true,
+    "history_finite": true,
+    "checkpoint_marked_nonformal": true,
+    "ema_state_loads_strictly": true,
+    "forward_shape": true,
+    "forward_finite": true,
+    "forward_projected_q2": true
+  },
+  "run_name": "step19c_mid32_q2_smoke_local_cpu",
+  "run_contract": "code/ultra/19c_three_scale_anatomy_generation/outputs/step19c_mid32_q2_smoke_local_cpu/run_contract.json",
+  "run_contract_sha256": "5E5BE1F21BDC6C45EB06246CDB2C40A29A2B34C8E5555CEE7B8DE96A6AFB99AF",
+  "checkpoint": "code/ultra/19c_three_scale_anatomy_generation/outputs/step19c_mid32_q2_smoke_local_cpu/checkpoints/best.pt",
+  "checkpoint_sha256": "3ADA4D694EFB3B8A0FE8756F5C343626EC4DA36DEEAEDF7F8793187F318A8D1B",
+  "dataset": "code/ultra/19c_three_scale_anatomy_generation/dataset/step19c_three_scale_latents.pt",
+  "dataset_sha256": "2D22C9F35018FA27C10AB2EA46DBD7E75DEB9C59ECFCF2A524AAA95AD78DAF62",
+  "q2_forward_max_abs": 3.8198777474462986e-11,
+  "test_used": false,
+  "quality_claim_authorized": false,
+  "formal_training_authorized": false,
+  "next_step": "integrate_frozen_step19b_oof_and_two_seed_validation_low16"
+}

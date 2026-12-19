@@ -1,0 +1,112 @@
+{
+  "status": "NUMERIC_PASS_REQUIRES_MID32_VISUAL_REVIEW",
+  "flags": [],
+  "checks": {
+    "all_sample_tensors_finite": true,
+    "all_mid_residuals_in_Q2": true,
+    "oracle_low16_preserved": true,
+    "end_to_end_low16_preserved": true,
+    "oracle_manifold_fraction_at_least_0p90": true,
+    "end_to_end_manifold_fraction_at_least_0p90": true,
+    "no_near_training_copy": true,
+    "end_to_end_diversity_not_collapsed": true,
+    "end_to_end_diversity_not_explosive": true,
+    "normalized_channel_means_plausible": true,
+    "normalized_channel_stds_plausible": true,
+    "lesion_condition_response_localized": true,
+    "lesion_condition_response_majority": true,
+    "deterministic_low32_has_more_gradient_than_low16": true,
+    "oracle_recovers_registered_mid_gradient": true,
+    "end_to_end_recovers_registered_mid_gradient": true,
+    "oracle_support_error_calibrated": true,
+    "end_to_end_support_error_calibrated": true,
+    "end_to_end_support_matches_own_better_than_shifted": true,
+    "official_validation_only": true,
+    "test_unused": true,
+    "random_paired_target_error_forbidden": true
+  },
+  "stage": "step19c_mid32_q2_residual_v1",
+  "training_seed": 20260734,
+  "checkpoint": "code/ultra/19c_three_scale_anatomy_generation/outputs/step19c_mid32_q2_bc40_seed20260734/checkpoints/best.pt",
+  "checkpoint_sha256": "351D45EC802FD77B33681E024D15A34430C6EE01E4AA1F64DBCEB5C1128D26B8",
+  "sample_payload": "code/ultra/19c_three_scale_anatomy_generation/samples/step19c_mid32_q2_seed20260734_val_ddim100_g1p0/mid32_validation_samples.pt",
+  "sample_payload_sha256": "B430554C4167F8827EE9E49A96BA5CAD3CCE2622E51E623F450E2A7D31119BF6",
+  "split": "validation_only",
+  "subjects": [
+    "014",
+    "101",
+    "109",
+    "178",
+    "234",
+    "290",
+    "336",
+    "373",
+    "440",
+    "447"
+  ],
+  "q2_contract": {
+    "sampled_residual_D2_max_abs": 1.4901161193847656e-07,
+    "oracle_low16_preservation_max_abs": 2.384185791015625e-07,
+    "end_to_end_low16_preservation_max_abs": 2.384185791015625e-07
+  },
+  "manifold": {
+    "validation_nn_train_median": 1.0372182130813599,
+    "registered_limit": 1.942031979560852,
+    "memorization_floor": 0.020744364261627197,
+    "oracle_nn_train_median": 0.9557547569274902,
+    "oracle_fraction": 1.0,
+    "end_to_end_nn_train_median": 1.0358976125717163,
+    "end_to_end_fraction": 1.0,
+    "minimum_generated_nn_train": 0.8730463981628418
+  },
+  "diversity": {
+    "within_condition_end_to_end_median": 0.5707368850708008,
+    "registered_lower": 0.06260743737220764,
+    "registered_upper": 2.151102125644684,
+    "generated_channel_mean": [
+      -1.7971615862144574e-10,
+      2.561137135703717e-10
+    ],
+    "generated_channel_std": [
+      1.0189913511276245,
+      0.9750135540962219
+    ]
+  },
+  "condition_response": {
+    "ratio_median": 4.690878391265869,
+    "fraction_gt_1": 0.800000011920929,
+    "valid_cases": 10
+  },
+  "gradient_recovery": {
+    "true_full_median": 0.03027330059558153,
+    "true_low16_median": 0.015968298073858023,
+    "true_low32_median": 0.02160728070884943,
+    "oracle_median": 0.02186651062220335,
+    "end_to_end_median": 0.022296239621937275,
+    "registered_lower": 0.017378043732605875,
+    "registered_upper": 0.0454099508933723
+  },
+  "decoded_support": {
+    "true_low16_support_mae_max": 0.41915416717529297,
+    "registered_limit": 0.6287312507629395,
+    "oracle_mae_median": 0.24294209480285645,
+    "end_to_end_mae_median": 0.20209956169128418,
+    "end_to_end_soft_dice_median": 0.6670961678700154,
+    "end_to_end_own_mae_mean": 0.22655593156814574,
+    "end_to_end_shifted_mae_mean": 0.29122122526168825
+  },
+  "montage_sha256": {
+    "sagittal": "5FA75444FB479F1AC93982B9938CF943C14C25CAFA0510A15B87B7D33EEEE654",
+    "coronal": "EA461B0A7CDD0259316FD300E96901943B2ECF2ACC6AD7F10D976A368759CAC1",
+    "axial": "FBC29436A0926ED1B088CEC76F6440605928D9D648C4F23194D1FE444FB9C3AD"
+  },
+  "implementation_hashes": {
+    "sampler_sha256": "CB0E9302A15A45CECA73DB5EA40D82F65E5675B94BE5C013CD30ACFD939982F2",
+    "auditor_sha256": "A88EF5E198222B85DDDB3A24FA4A31A3CC864426944446E41CC60827C9B26B52"
+  },
+  "official_validation_used": true,
+  "test_access_authorized": false,
+  "test_used": false,
+  "random_generated_to_real_paired_error_computed": false,
+  "next_gate": "Human must review all three Mid32 montages before recording a seed gate."
+}
